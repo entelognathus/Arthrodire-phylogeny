@@ -658,51 +658,55 @@ yes, as are taxa with dorsal nostrils.
 121.  Trunk ventral articular lamina develops into flange or condyle: (0) absent, continuous along the articular lamina of the anterior dorsolateral plate; (1) present, the articular lamina develops into distinctive flange or condyle.
 > Zhu *et al*. (2019), Character 5; Zhu Y. *et al*. (2021), Character 358; Zhu Y. *et al*. (2022), Character 563; Cui *et al*. (2023), Character 562; Zhu Y. *et al*. (2019), Character 375; Trinajstic *et al*. (2019), Character 16.
 
+> - In placoderms with a ginglymoid neck joint, including phlyctaeniids, brachythoracids, and *Qilinyu*, the anterior margin of the anterior dorsolateral plate is thickened to form an articular flange or condyle, which articulates with the cranial fossa of the skull roof. By contrast, in most placoderms with a sliding neck joint, including basally branching arthrodires, petalichthyids, acanthothoracids, and antiarchs, the anterior margin of the anterior dorsolateral plate is not thickened but bears a thin lamina overlapped by the posterior margin of the skull roof. However, a thickened anterior margin forming a flange- or condyle-like structure is also present in most ptyctodonts and *Eurycaraspis*, despite their sliding-type neck articulation. 
 > - Zhu *et al*. (2019): "Ventral articular lamina on the trunk shield develops into flange or condyle distinct from the rest of the anterior margin of ADL. The well-defined flange or condyle is present in *Qilinyu*, *Eurycaraspis*, ptyctodonts and many arthrodires and absent in *Entelognathus* and basal arthrodire *Bryantolepis*."
 > - **Character 557 in "early gnathostome phylogeny github".**
 
 122.  Skull roof and thoracic armour articulation: articulation medial (0); articulation laterally displaced (1). 
 >  Goujet (1984); Carr and Hlavin (2010), Character 90; Rücklin *et al*. (2015), Character 90; Zhu Y *et al*. (2016), Character 90; Dupret *et al*. (2009, 2017), Character 41; Jobbins *et al*. (2022, 2024), Character 90; Xue *et al*. (2025), Character 35.
 
+> -  In brachythoracids, including *Coccosteus*, *Dunkleosteus*, and *Gorgonichthys*, the cranial fossa is positioned ventral to the posterolateral corner of the skull roof. By contrast, in phlyctaeniids, such as *Dicksonosteus*, the cranial fossa is located closer to the midline of the skull roof. A similar condition is also present in basally branching arthrodires and other placoderms.
 > Dupret *et al*. (2009, 2017): Articular dermal condyle of anterior dorsolateral plates:close together (0); further apart (1).
 
 123.  Position of the skull roof and thoracic armour articulation: not close to posterolateral corner of the skull roof (0); close to posterolateral corner of the skull roof (1).
 > Zhu Y *et al*. (2016), Character 108; Xue *et al*. (2025), Character 52.
 
-> - This character is contingent on the state 1 of Character 35.
+> - Zhu et al. (2016) originally defined this character to describe the condition in heterostiids, in which the lateral corner of the skull roof is positioned close to its posterolateral corner, and the cranial fossa is located near the lateral and posterolateral corners. This condition is only present in heterostiids, including *Yinosteus*, *Heterostius*, and *Herasmius*. In the phylogenetic analysis of Zhu et al. (2016), this character was recovered as a synapomorphy of Heterostiidae.
 
 124.  Obstanic groove on the anterolateral margin of the trunk shield, formed by an extended anterior lamina curling laterally: absent (0), present (1). 
 > Zhu *et al*. (2019), Character 7.
-> - It is present only in *Qilinyu* and *Silurolepis*.
+> - This character is present only in *Qilinyu* and *Silurolepis*.
 
 125.  Obstantic margin of skull roof: (0) long; (1) short.
 > Zhu et al. (2016), Character 347; Zhu Y. et al. (2021), Character 314; Zhu Y. et al. (2022), Character 146. Cui et al. (2023), Character 146.
 
 >  - **Character 143 in "early gnathostome phylogeny github".**
->  - In some acanthoracids, *Brindabellaspis*, and *Xiushanosteus*, the obstantic margin is short.
+>  - In *Arabosteus*, *Tlamaspis*, *Brindabellaspis*, and *Xiushanosteus*, the obstantic margin is relatively short. By contrast, it is relatively long in other placoderms. In some placoderms, such as ptyctodonts and phyllolepids, the obstantic margin is absent. Accordingly, this character is scored as inapplicable in these taxa.
 
 ## Thoracic armour
 126.  Extrascapular plate: absent (0); present (1).
 > Dupret *et al*. (2009), Character 45; Dupret *et al*. (2017), Character 45; Zhu *et al*. (2010), Character 45;  Xue *et al*. (2025), Character 104.
 
+> - The extracapular plate is widely distributed among placoderms and is positioned between the skull roof and the trunk shield. It is present in *Xiushanosteus*, *Entelognathus*, most arthrodires, and *Eurycaraspis*. By contrast, the extracapular plate is absent in antiarchs, acanthothoracids, ptyctodonts, phyllolepids, *Qilinyu*, *Bianchengichthys*, and some brachythoracids.
 > - **Character 80 in "early gnathostome phylogeny github".** 80. Postnuchal plates: (0) absent; (1) present.
 
 127.  Number of the extrascapular: one (0); two (1).
-> - This character is contingent on Character 104.
+> - Zhu et al. (2009, Character 29), and references therein; Zhu et al. (2013), Character 167; Choo et al. (2017), Character 176; King et al. (2017), Character 191; Castiello (2018), Character 190; Zhu Y. et al. (2022), Character 209; Brazeau et al. (2023), Character 197. Cui et al. (2023), Character 209; Lu et al. (2026), Character 205; Zhu Y. et al. (2026), Character 205.
 
 > - **Character 205 in "early gnathostome phylogeny github".**
+> - Some arthrodires, including *Groenlandaspis*, *Holonema*, and coccosteomorphs, possess two pairs of extracapular plates. By contrast, other placoderms possess only a single pair of extracapular plates.
 
 128.  Number of median dorsal plates: (0) one; (1) two; (2) three.
 > King et al. (2017), Character 445; Castiello (2018), Character 434; Zhu Y. et al. (2022), Character 599; Brazeau et al. (2023), Character 450; Cui et al. (2023), Character 598; Trinajstic et al. (2019), character 3.
 
 >  -  **Character 593 in "early gnathostome phylogeny github".**
-> - Three median dorsal plates are present in *Campbellodus decipiens*, *Qilinyu*, and *Bianchengichthys*. Two median dorsal plate are present in *Rhamphodopsis*, *Xiushanosteus* and antiarchs. 
+> - Three median dorsal plates are present in *Campbellodus decipiens*, *Qilinyu*, and *Bianchengichthys*. Two median dorsal plates are present in *Rhamphodopsis*, and antiarchs. By contrast, other placoderms, including arthrodires, petalichthyids, phyllolepids, and most ptyctodonts, possess only a single median dorsal plate. Zhu et al. (2016) suggested that the posterior median dorsal plate is homologous to the only one median dorsal plate in other placoderm, becuase the 
 
 129.  Anterior median dorsal plate: (0) absent; (1) present.
 > Zhu et al. (2016), Character 358; Zhu Y. et al. (2021), Character 320; Zhu Y. et al. (2022), Character 571. Cui et al. (2023), Character 570.
 
 >  -  **Character 565 in "early gnathostome phylogeny github".**
->  -  Anterior median dorsal plate is present in *Xiushanosteus*, *Qilinyu*, and *Entelognathus*.
+>  -  Anterior median dorsal plate is present in *Qilinyu*, *Bianchengichthys*, and antiarchs. In other placoderm, the anterior median dorsal plate is absent. 
 
 130.  Median dorsal plate with a ventral ridge: a ventral thickening or ridge (0); posterior ridge with a posterior process, not spatulate (1); posterior process posterodorsally spatulate (2).
 > Dennis and Miles (1979a), Characters 4 and 18, modified; Carr (1991), Character 35; Lelièvre (1995), character  40, modified; Carr and Hlavin (2010), Character 35; Rücklin *et al*. (2015), Character 35; Zhu Y *et al*. (2016), Character 35; Jobbins *et al*. (2022, 2024), Character 35； Xue *et al*. (2025), Character 77.
