@@ -706,34 +706,34 @@ yes, as are taxa with dorsal nostrils.
 > Zhu et al. (2016), Character 358; Zhu Y. et al. (2021), Character 320; Zhu Y. et al. (2022), Character 571. Cui et al. (2023), Character 570.
 
 >  -  **Character 565 in "early gnathostome phylogeny github".**
->  -  Anterior median dorsal plate is present in *Qilinyu*, *Bianchengichthys*, and antiarchs. In other placoderm, the anterior median dorsal plate is absent. 
+>  -  Anterior median dorsal plate is present in *Qilinyu*, *Bianchengichthys*, and antiarchs. In other placoderm, the anterior median dorsal plate is absent.
 
 130.  Median dorsal plate with a ventral ridge: a ventral thickening or ridge (0); posterior ridge with a posterior process, not spatulate (1); posterior process posterodorsally spatulate (2).
 > Dennis and Miles (1979a), Characters 4 and 18, modified; Carr (1991), Character 35; Lelièvre (1995), character  40, modified; Carr and Hlavin (2010), Character 35; Rücklin *et al*. (2015), Character 35; Zhu Y *et al*. (2016), Character 35; Jobbins *et al*. (2022, 2024), Character 35； Xue *et al*. (2025), Character 77.
 
+>  -  This character describes variation in the morphology of the median dorsal plate among arthrodires. In phlyctaeniids, including *Dicksonosteus*, *Phlyctaenius*, and *Tiaraspis*, the ventral surface of the median dorsal plate bears a ridge extending along its midline. In brachythoracids, this ridge is thickened posteriorly to form a posterior process or a posteriorly spatulate expansion. By contrast, this ventral thickening is absent in basally branching arthrodires and most other placoderms; accordingly, this character is scored as inapplicable in these taxa. A similar thickened ridge is also present on the visceral surface of the median dorsal plate in tianchids and ptyctodonts.
 > - **Character 564 in "early gnathostome phylogeny github** Pronounced internal crista (keel) on median dorsal surface of shoulder girdle: (0) absent; (1) present.
 
-131.  Median dorsal plate shape (L/W ≤  OR > 1.0): short and broad to equidimensional (0); body of plate long and narrow, not including a posteriorly produced spine (1).
+131.  Median dorsal plate shape (L/W ≤  OR > 1.5): short and broad to equidimensional (0); body of plate long and narrow, not including a posteriorly produced spine (1).
 > Carr (1991), Character 36; Lelièvre (1995), character 38, modified; Carr and Hlavin (2010), Character 36; Rücklin *et al*. (2015), Character 36; Zhu Y *et al*. (2016), Character 36; Jobbins *et al*. (2022, 2024), Character 36； Xue *et al*. (2025), Character 78.
 
-> Based on the discussion of skeletal homologies by Zhu et al. (2016), the median dorsal plate of arthrodires and the posterior median dorsal plate of antiarchs may correspond to the second median dorsal plate in *Qilinyu* and *Bianchengichthys*, as all these plates share a posteriorly positioned ventral pit and process. Accordingly, the character was coded for the respective taxa in accordance with this proposed homology.
-> Dupret *et al*. (2009, 2017), Character 60：Length/width ratio (L/W) of median dorsal plate: L/W < 1.5 (0); L/W ≥ 1.5 (1).
-
-> - The coding of *Panjiangosteus eurycephala* is ?.
+> This character describes variation in the overall shape of the median dorsal plate among derived arthrodires. In most placoderms and basally branching arthrodires, the median dorsal plate is relatively short and broad. By contrast, in coccosteomorph arthrodires and phlyctaeniids, it is relatively long and narrow. Based on the discussion of skeletal homologies by Zhu et al. (2016), the median dorsal plate of arthrodires and the posterior median dorsal plate of antiarchs may be homologous to the second median dorsal plate in *Qilinyu* and *Bianchengichthys*, as all these plates share a posteriorly positioned ventral pit and process. Accordingly, this character is coded for the respective taxa based on this proposed homology. A similar character was also included in the phylogenetic matrices of Dupret et al. (2009, 2017) as Character 60, defined as ‘Length/width ratio (L/W) of median dorsal plate: L/W < 1.5 (0); L/W ≥ 1.5 (1)’.
 
 132.  Median dorsal plate has a straight or concave anterior margin: (0) present; (1) absent, has a median point.
 > Trinajstic et al. (2019), character 17.
 
+> In *Ptyctodopsis* and *Denisonodus*, the anterior margin of the median dorsal plate bears a small median point. 
+
 133.  Posterior border of the median dorsal plate: rounded (0); spinous or convex (1); depression or concave (2).
 > Jobbins *et al*. (2022, 2024), Character 37; Modified from Dennis and Miles (1979a), Character 18; Carr (1991), Character 37; Lelièvre (1995), character 39; Carr and Hlavin (2010), Character 37; Rücklin *et al*. (2015), Character 37; Zhu Y *et al*. (2016), Character 37; Xue *et al*. (2025), Character 79.
 
-> - Concave posterior border of the meidan dorsal plate is only present in *Amazichthys*.
+> - This character describes variation in the morphology of the posterior margin of the median dorsal plate. In most placoderms, the posterior margin is rounded. By contrast, in coccosteomorph arthrodires, it is spinous or convex. A distinctive condition occurs in some aspinothoracid arthrodires, including *Stenosteus*, *Hlavinichthys*, *Paramylostoma*, *Amazichthys*, and *Erromenosteus*, in which the posterior margin is depressed or concave.
 > - **Character 588 in "early gnathostome phylogeny github".** Posteriorly produced spine on MD plate: (0) absent; (1) present.
 
 134.  Posterior development of the posterior carinal process of the keel on the visceral surface of the median dorsal plate: posteriorly developed, beyond the posterior margin of the median dorsal plate in dorsal view (0); not posteriorly developed, not beyond the posterior margin of the median dorsal plate in dorsal view (1).
 > Zhu Y *et al*. (2016), Character 115; Xue *et al*. (2025), Character 94.
 
-> - In those taxa that the posterior carinal process is absent, this character is scored as 'not applicable'.
+> - In taxa lacking a posterior carinal process, this character is scored as 'inapplicable'. In dunkleosteioids, aspinothoracid arthrodires, heterostiids, and some homostiids, the posterior carinal process of the ventral thickened keel extends posteriorly beyond the posterior margin of the median dorsal plate in dorsal view. By contrast, in other brachythoracids, the posterior carinal process does not extend beyond the posterior margin of the median dorsal plate.
 
 135.  Ventral keel on internal side of median dorsal plate: absent (0); present (1).
 > Dupret *et al*. (2009), Character 42; Dupret *et al*. (2017), Character 42; Zhu *et al*. (2010), Character 42;  Xue *et al*. (2025), Character 101.
