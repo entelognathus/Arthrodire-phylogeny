@@ -816,29 +816,37 @@ yes, as are taxa with dorsal nostrils.
 150.  Anterior ventral corner or anterior ventral wing (sensu Carr, 1996) of the anterior lateral plate extends anterolaterally: not extending anterolaterally, the lateral profile of the anterior lateral plate is sub-triangular or rhomboid (0); extending anterolaterally, making the lateral profile of the anterior lateral plate ‘boomerang’-shaped (1).
 > Zhu Y *et al*. (2016), Character 118; Xue *et al*. (2025), Character 97.
 
+> - This character describes variation in the overall shape of the anterior lateral plate among brachythoracids. In basally branching brachythoracids and coccosteomorph arthrodires, the anterior lateral plate is subtriangular or rhomboid in shape, without an anterolateral extension. By contrast, in aspinothoracid arthrodires, dunkleosteioids, and heterostiids, the anterior lateral plate extends anterolaterally, resulting in a boomerang-shaped lateral profile. 
+
 151.  In those taxa that possess an anterolaterally extended anterior lateral plate, the extent of the extension: extended normally (0); extended into a rod-like structure (1).
 > Zhu Y *et al*. (2016), Character 119; Xue *et al*. (2025), Character 98.
 
->  - In those taxa that do not possess an anterolaterally extended anterior lateral plate, this character is scored as 'not applicable'.
+> - In those taxa that do not possess an anterolaterally extended anterior lateral plate, this character is scored as 'not applicable'. In heterostiids, including *Yinosteus*, *Heterostius*, and *Herasmius*, the anterior lateral plate bear a anterior rod-like structure. In Zhu et al. (2016), this character is recovering as a synapomorphy of heterostiids.
 
 152.  External surface of the anterior lateral plate quadrated by four ridges radiating from the ossification center of the plate: absent (0); present (1).
 > Zhu Y *et al*. (2016), Character 120; Xue *et al*. (2025), Character 99.
 
+> - In phlyctaeniids, basally branching arthrodires, and petalichthyids, the anterior lateral plate bears four ridges radiating from its centre of ossification. By contrast, these ridges are absent in other placoderms.
+
 153.  Anterior lateral plate/anterior ventrolateral plate contact: absent (0); present (1).
 > Carr (1991), Character 38; Carr and Hlavin (2010), Character 38; Rücklin *et al*. (2015), Character 38; Zhu Y *et al*. (2016), Character 38; Dupret *et al*. (2009, 2017), Character 51 modified; Jobbins *et al*. (2022, 2024), Character 38； Xue *et al*. (2025), Character 80.
 
-> Dupret *et al*. (2009, 2017), Character 51: Contact between anterior lateral and anterior ventrolateral plates behind pectoral fenestra: no (0); yes (1)
+> -  This character is applicable only to taxa possessing an anterior ventrolateral plate. In some camuropiscids, including *Camuropiscis*, *Fallocosteus*, *Tubonasus*, and *Rolfosteus*, the anterior lateral plate contacts the anterior ventrolateral plate posterior to the pectoral fenestra. A similar condition is also present in *Entelognathus* and *Qilinyu*. By contrast, in other placoderms, the anterior lateral plate is separated from the anterior ventrolateral plate by the spinal plate. A similar character was included in the phylogenetic matrices of Dupret et al. (2009, 2017) as Character 51, defined as ‘Contact between anterior lateral and anterior ventrolateral plates behind pectoral fenestra: no (0); yes (1)’.
 
 154.  External contact between anterior lateral plate and interolateral plate: absent (0); present (1).
 > Carr (1991), Character 39; Carr and Hlavin (2010), Character 39; Rücklin *et al*. (2015), Character 39; Zhu Y *et al*. (2016), Character 39; Jobbins *et al*. (2022, 2024), Character 39； Xue *et al*. (2025), Character 81.
 
+> - An external contact between the anterior lateral and interolateral plates is widely present in coccosteomorph arthrodires, *Holonema*, and *Elvaspis*. A similar condition occurs in ptyctodontids, in which the spinal plate is reduced and the anterior lateral plate makes an extensive external contact with the interolateral plate. By contrast, in other placoderms, the anterior lateral and interolateral plates are externally separated by the spinal plate.
+
 155.   Posterior lateral plate: absent (0); present (1).
 > Johnson *et al*. (2000), Character 38; Dupret *et al*. (2009), Character 47; Dupret *et al*. (2017), Character 47; Zhu *et al*. (2010), Character 47;  Xue *et al*. (2025), Character 105.
+
+> - The posterior lateral plate is widely present in placoderms, including *Xiushanosteus*, antiarchs, maxillate placoderms, most arthrodires, and petalichthyids. By contrast, it is absent in ptyctodontids and phyllolepids. In some derived arthrodires, such as *Homostius*, *Incisoscutum*, and *Rhachiosteus*, the posterior lateral plate may have been secondarily lost.
 
 156.  Posterior lateral plate and posterior dorsolateral plate overlap: simple overlap (0); insertion (1).
 >  Vézina (1988); Carr (1991), Character 42; Carr and Hlavin (2010), Character 42; Rücklin *et al*. (2015), Character 42; Zhu Y *et al*. (2016), Character 42; Jobbins *et al*. (2022, 2024), Character 42； Xue *et al*. (2025), Character 84.
 
-> - In those taxa that the posterior lateral plate or posterior dorsolateral plate is absent, this character is scored as 'not applicable'.
+> - In taxa lacking either the posterior lateral plate or the posterior dorsolateral plate, this character is scored as inapplicable. In dunkleosteioids, such as *Eastmanosteus*, *Kiangyousteus*, and *Dunkleosteus*, the posterior lateral plate inserts into the posterior dorsolateral plate. A similar condition is also present in *Plourdosteus*, *Gymnotrachelus*, and *Titanichthys*. By contrast, in other placoderms, the posterior lateral plate simply overlaps the posterior dorsolateral plate.
 
 > - **Character 585 in "early gnathostome phylogeny github".**
 
