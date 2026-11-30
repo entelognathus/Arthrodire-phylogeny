@@ -741,12 +741,12 @@ yes, as are taxa with dorsal nostrils.
 > - This character describes the condtion wide present in brachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Homostius*, in which the ventral surface of median dorsal plate thicken forming ventral keel. A similar condition is also present in some ptyctodontids, such as *Austroptyctodus* and *Materpiscis*. By contrast, the ventral keel of median dorsal plate is absent in other placoderms.
 
 136.  Unornamented (overlapped) area on anterior edge of median dorsal plate: absent (0); present (1).
-> Johnson *et al*. (2000), Character 25; Dupret *et al*. (2009), Character 43; Dupret *et al*. (2017), Character 43; Zhu *et al*. (2010), Character 43;  Xue *et al*. (2025), Character 102.
+> Johnson *et al*. (2000), Character 25; Dupret *et al*. (2004), Character 37; Dupret *et al*. (2017), Character 43; Zhu *et al*. (2010), Character 43;  Xue *et al*. (2025), Character 102.
 
 > - In some basally branching arthrodires, such as *Kujdanowiaspis*, *Erikaspis*, and *Actinolepis*, the anterior margin of the median dorsal plate bears a transverse, unornamented region that is overlapped by the extrascapular plates. A similar region is also present in *Eurycaraspis*. By contrast, this region is absent in other placoderms.
  
 137.  Condition of unornamented (overlapped) area on anterior edge of median dorsal plate: simple (0); double (1).
-> Dupret *et al*. (2009), Character 44; Dupret *et al*. (2017), Character 44; Zhu *et al*. (2010), Character 44;  Xue *et al*. (2025), Character 103.
+> Dupret *et al*. (2004), Character 38; Dupret *et al*. (2017), Character 44; Zhu *et al*. (2010), Character 44;  Xue *et al*. (2025), Character 103.
 
 > - This character describes variation in the configuration of the unornamented region along the anterior margin of the median dorsal plate. In *Eurycaraspis* and *Aleosteus*, only a single, continuous unornamented region is present. By contrast, other taxa bearing this region possess two separate unornamented areas. This difference may correspond to variation in the morphology of the posterior margin of the extrascapular plate. In *Eurycaraspis* and *Aleosteus*, the extrascapular plate has a convex posterior margin, corresponding to the single unornamented region on the median dorsal plate. By contrast, in taxa such as *Sigaspis*, the posterior margin of the extrascapular plate is deeply concave and bears two posterior processes. These processes produce two distinct areas of overlap on the median dorsal plate. A similar correspondence is observed in taxa with paired extrascapular plates, such as *Erikaspis*, which also possess two unornamented areas on the median dorsal plate.
 
@@ -756,50 +756,61 @@ yes, as are taxa with dorsal nostrils.
 > - A median crest on the dorsal surface of the median dorsal plate is widely present among placoderms, including some antiarchs, maxillate placoderms, ptyctodontids, basally branching arthrodires, and petalichthyids. By contrast, in brachythoracids and phyllolepids, the dorsal surface of the median dorsal plate is flat and lacks a median crest.
 
 139.  Length/height ratio (L/H) of anterior dorsolateral plate: length distinctly greater than height (0); subequal (1).
-> Modified from Dupret *et al*. (2009, 2017), Character 61.
+> Modified from Dupret et al. (2004), Character 51; Dupret *et al*. (2009, 2017), Character 61.
+
+> - This character was originally included by Dupret et al. (2004) to describe variation in the proportions of the anterior dorsolateral plate among arthrodires, particularly brachythoracids such as *Buchanosteus* and *Coccosteus*, in which the height of the anterior dorsolateral plate is subequal to its length. The character was originally defined as follows: ‘Length/height ratio (L/H) of anterior dorsolateral plate: L/H < 1 (0); L/H ≥ 1 (1)’. However, this definition does not adequately distinguish between taxa in which the plate is slightly longer than high but its dimensions remain approximately equal, and basally branching arthrodires in which the plate is distinctly longer than high. Under the original definition, both conditions would be assigned to the same state. To better distinguish these conditions, the character is redefined here with two states: length distinctly greater than height (0); length subequal to height (1). In brachythoracids, most phlyctaeniids, ptyctodontids, and some antiarchs, the height of the anterior dorsolateral plate is subequal to its length. By contrast, in basally branching arthrodires, petalichthyids, phyllolepids, *Xiushanosteus* and *Entelognathus*, the length distinctly greater than height.
 
 140.  Contact between anterior lateral and anterior dorsolateral plates a simple inverted V-shape: (0) present; (1) absent and has an M-shape.
 > Trinajstic et al. (2019), character 14.
 
+> - This character describes the condition in some ptyctodontids, including *Rhamphodopsis*, *Ptyctodopsis*, *Denisonodus*, and *Campbellodus*, in which the dorsal corner of the anterior lateral plate has an M-shaped profile.
+
 141.  Anterior dorsolateral plate and anterior lateral plate fused into one complex: not fused (0); fused (1).
 > Zhu Y *et al*. (2016), Character 117; Xue *et al*. (2025), Character 96.
 
+> - This character describes the condition in heterostiids, including *Heterosteus*, *Herasmius*, and *Yinosteus*, in which the anterior dorsolateral and anterior lateral plates are fused to form a single plate complex. In the phylogenetic analysis of Zhu et al. (2016), this fused condition was recovered as a synapomorphy of Heterostiidae.
+
 142.  Dorsolateral ridge originating from near the condyle of the anterior dorsolateral plate: absent (0), present (1).
-> Long (1995); Fitzpatrick *et al*. (2025), character 127.
+> Fitzpatrick *et al*. (2025), character 127.
+
+> -  In some phlyctaeniids, basally branching arthrodires, petalichthyids, maxillate placoderms, and some basally branching antiarchs, the anterior dorsolateral plate bears a longitudinal ridge extending from a point ventral to the condyle and continuing posterior onto the posterior dorsolateral plate.
 
 143.  Dermal contact between the anterior dorsolateral and posterior lateral plates: absent (0), present (1).
 > Fitzpatrick *et al*. (2025), character 125.
 
-144.  Anterior dorsolateral plate overlapped by the posterior lateral plate: absent(0); present(1).
-> Long et al. (2014).
+> - This character is applicable only to taxa possessing both anterior dorsolateral and posterior lateral plates. In brachythoracids, maxillate placoderms, and antiarchs, the anterior dorsolateral plate contacts the posterior lateral plate. By contrast, in basally branching arthrodires, petalichthyids, *Xiushanosteus*, and *Kosoraspis*, the anterior dorsolateral plate is separated from the posterior lateral plate by the contact between the posterior dorsolateral and anterior lateral plates.
 
-> - This character is possibly the synapomorphy of Parabuchanosteidae. This condition is also present in *Herasmius dayi*.
+144.  Anterior dorsolateral plate overlapped by the posterior lateral plate: absent(0); present(1).
+> (New Character)
+
+> - This character is applicable only to taxa in which the anterior dorsolateral plate contacts the posterior lateral plate. Long (2014) erected the family Parabuchanosteidae and identified the overlap of the anterior dorsolateral plate by the posterior lateral plate as a diagnostic character of this family. This condition may represent a synapomorphy of Parabuchanosteidae. Outside Parabuchanosteidae, a similar condition is also present in *Herasmius dayi*.
 
 145.  Posterior dorsolateral plate: absent (0); present (1).
 > Giles *et al*. (2015), Character 187; Choo *et al*. (2017), Character 308; King *et al*. (2017), Character 436; Castiello (2018), Character 425; Zhu Y. *et al*. (2022), Character 586; Andreev *et al*. (2022), Character 185; Brazeau *et al*. (2023), Character 441; Cui *et al*. (2023), Character 585.
 
-> - The posterior dorsolateral plate is present in almost all arthrodires except most phyllolepids. In phyllolepids, the posterior dorsolateral is only present in *Cowralepis*.
-> - The coding of *Rhachiosteus pterygiatus* is 0 ？ 
+> - The posterior dorsolateral plate is widely present among placoderms, including antiarchs, maxillate placoderms, acanthothoracids, and petalichthyids. By contrast, it is absent in ptyctodontids and phyllolepids, with the exception of *Cowralepis*. The posterior dorsolateral plate may also be absent in *Rhachiosteus pterygiatus*, a eubrachythoracid. However, it remains unclear whether its apparent absence in this taxon represents a genuine anatomical condition or is attributable to incomplete preservation. 
 > - **Character 580 in "early gnathostome phylogeny github".**
 
 146.  PDL plate visible externally: (0) present; (1) absent.
 > King et al. (2017), Character 439; Castiello (2018), Character 428; Zhu Y. et al. (2022), Character 593; Brazeau et al. (2023), Character 444. Cui et al. (2023), Character 592
 
 >  -  **Character 574 in "early gnathostome phylogeny github".**
->  -  State 1 is only present in *Cowralepis*. This is is an autapomorphy for *Cowralepis*.
+>  -  The posterior dorsolateral plate is absent in most phyllolepids. An exceptional condition occurs in *Cowralepis*, in which a plate is present ventral to the median dorsal plate. Ritchie (2004) identified this element as the posterior dorsolateral plate. This plate is restricted to the visceral surface of the median dorsal plate and is therefore not externally visible.In placoderms, this condition is only present in *Cowralepis* and represents an autapomorphy of this taxon.
 
 147.  Length/width ratio (L/W) of posterior dorsolateral plate: L/W > 2 (0), L/W ≤ 2 (1).
-> Johnson *et al*. (2000), Character 36; Dupret *et al*. (2009), Character 62; Dupret *et al*. (2017), Character 62; Zhu *et al*. (2010), Character 62; Xue *et al*. (2025), Character 113.
+> Johnson *et al*. (2000), Character 36; Dupret et al. (2004), Character 52; Dupret *et al*. (2009; 2017), Character 62; Zhu *et al*. (2010), Character 62; Xue *et al*. (2025), Character 113.
 
-> - **check definition, typo error, check codings in the matrix?** There exist systematic typo errors from Dupret *et al*. (2009) to Zhu *et al*. (2010) "Length/width ratio (L/W) of posterior dorsolateral plate: L/H < 2 (0); L/H > 2 (1)". The original definition in Johnson et al. (2000), L/W > 2 (0), L/W ≤ 2 (1).
-> - Johnson *et al*. (2000): "measured along the main lateral line canal (width) and posteror margin (ornamented area) equals less than 2. This ratio exceeds 2 only in *Actinolepis magna* (Mark-Kurik, 1973)."
+> - Johnson et al. (2000) originally introduced this character to describe the condition in *Actinolepis magna*, in which the length-to-width ratio (L/W) of the posterior dorsolateral plate exceeds 2. However, in the subsequent matrices of Dupret et al. (2004, 2009, 2017), *Actinolepis* was coded as state 0, whereas state 1 was assigned only to *Kujdanowiaspis*, *Heintzosteus*, and *Arctolepis*. Thus, the subsequent application of this character does not fully correspond to its original definition. In the present matrix, this character is retained to describe the elongation of the posterior dorsolateral plate in *Holonema*. 
 
 148.  Internal annular thickening of the posterior trunk plates (‘b.cpd’, Goujet 1984, fig. 61B): absent (0), present (1).  
 > Goujet (1984); Fitzpatrick *et al*. (2025), character 129.
 
+> - In phlyctaeniids, such as *Dicksonosteus*, *Heintzosteus*, and *Groenlandaspis*, the posterior margin of the trunk shield bears an internal annular thickening, which extends across the visceral surfaces of the posterior trunk plates. This structure may form a continuous ridge encircling the posterior part of the trunk shield. A similar condition is also present in antiarchs. An incomplete annular thickening is possbily also present on the ventral plates of some brachythoracids. By contrast, this thickening is absent in other placoderms.
+
 149.  Medial contact of the dorsolateral plates under the median dorsal plate: no contact (0); anterior dorsolateral plates (1); anterior and posterior dorsolateral plates (2).
 > Goujet (1984); Fitzpatrick *et al*. (2024), Character 128.
 
+> - In most placoderms, the paired dorsolateral plates do not meet medially beneath the median dorsal plate. By contrast, a medial contact between the paired dorsolateral plates is present in some phlyctaeniids. In *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the paired anterior dorsolateral plates meet medially beneath the median dorsal plate. In groenlandaspids, including *Mulgaspis*, *Turrisaspis*, *Tiaraspis*, *Groenlandaspis*, and *Africanaspis*, both the paired anterior and posterior dorsolateral plates meet medially.
 > - **Character 586 in "early gnathostome phylogeny github".** Left and right posterior dorsolateral plates contact below the median dorsal plate: (0) absent; (1) present.
 
 150.  Anterior ventral corner or anterior ventral wing (sensu Carr, 1996) of the anterior lateral plate extends anterolaterally: not extending anterolaterally, the lateral profile of the anterior lateral plate is sub-triangular or rhomboid (0); extending anterolaterally, making the lateral profile of the anterior lateral plate ‘boomerang’-shaped (1).
