@@ -738,16 +738,22 @@ yes, as are taxa with dorsal nostrils.
 135.  Ventral keel on internal side of median dorsal plate: absent (0); present (1).
 > Dupret *et al*. (2009), Character 42; Dupret *et al*. (2017), Character 42; Zhu *et al*. (2010), Character 42;  Xue *et al*. (2025), Character 101.
 
+> - This character describes the condtion wide present in brachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Homostius*, in which the ventral surface of median dorsal plate thicken forming ventral keel. A similar condition is also present in some ptyctodontids, such as *Austroptyctodus* and *Materpiscis*. By contrast, the ventral keel of median dorsal plate is absent in other placoderms.
+
 136.  Unornamented (overlapped) area on anterior edge of median dorsal plate: absent (0); present (1).
 > Johnson *et al*. (2000), Character 25; Dupret *et al*. (2009), Character 43; Dupret *et al*. (2017), Character 43; Zhu *et al*. (2010), Character 43;  Xue *et al*. (2025), Character 102.
 
-> - This unornamented area of median dorsal plate is overlapped by the extrascapular plates.
+> - In some basally branching arthrodires, such as *Kujdanowiaspis*, *Erikaspis*, and *Actinolepis*, the anterior margin of the median dorsal plate bears a transverse, unornamented region that is overlapped by the extrascapular plates. A similar region is also present in *Eurycaraspis*. By contrast, this region is absent in other placoderms.
  
 137.  Condition of unornamented (overlapped) area on anterior edge of median dorsal plate: simple (0); double (1).
 > Dupret *et al*. (2009), Character 44; Dupret *et al*. (2017), Character 44; Zhu *et al*. (2010), Character 44;  Xue *et al*. (2025), Character 103.
 
+> - This character describes variation in the configuration of the unornamented region along the anterior margin of the median dorsal plate. In *Eurycaraspis* and *Aleosteus*, only a single, continuous unornamented region is present. By contrast, other taxa bearing this region possess two separate unornamented areas. This difference may correspond to variation in the morphology of the posterior margin of the extrascapular plate. In *Eurycaraspis* and *Aleosteus*, the extrascapular plate has a convex posterior margin, corresponding to the single unornamented region on the median dorsal plate. By contrast, in taxa such as *Sigaspis*, the posterior margin of the extrascapular plate is deeply concave and bears two posterior processes. These processes produce two distinct areas of overlap on the median dorsal plate. A similar correspondence is observed in taxa with paired extrascapular plates, such as *Erikaspis*, which also possess two unornamented areas on the median dorsal plate.
+
 138.  Median dorsal plate elevated dorsally into a median crest: absent (0); present (1).
 > Zhu Y *et al*. (2016), Character 116; Xue *et al*. (2025), Character 95.
+
+> - A median crest on the dorsal surface of the median dorsal plate is widely present among placoderms, including some antiarchs, maxillate placoderms, ptyctodontids, basally branching arthrodires, and petalichthyids. By contrast, in brachythoracids and phyllolepids, the dorsal surface of the median dorsal plate is flat and lacks a median crest.
 
 139.  Length/height ratio (L/H) of anterior dorsolateral plate: length distinctly greater than height (0); subequal (1).
 > Modified from Dupret *et al*. (2009, 2017), Character 61.
