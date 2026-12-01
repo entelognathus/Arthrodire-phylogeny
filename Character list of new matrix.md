@@ -875,39 +875,47 @@ yes, as are taxa with dorsal nostrils.
 161.  RSp (=LSp borne by AVL/LSp): RSp < 60% (0); RSp ≥ 60% (1).
 > Johnson *et al*. (2000), Character 28; Dupret *et al*. (2009), Character 64; Dupret *et al*. (2017), Character 64; Zhu *et al*. (2010), Character 64; Xue *et al*. (2025), Character 114.
 
-> - RSp represents the ratio of length proportion of the spinal plate borne by the anterior ventrolateral plate (LSp borne by AVL) over total length of the spinal plate (LSp).
+> - This character is applicable only to taxa possessing a spinal plate. This character describes the ratio of the length of the spinal plate borne by the anterior ventrolateral plate (LSp borne AVL) to the total length of the spinal plate (LSp). In some phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the spinal plate is elongated, with the ratio being less than 0.6. A similar condition is also present in tianchids, including *Tianchia* and *Diandongpetalichthys*.
 
 162.  Spinal pit of the spinal plate : absent (0); present (1).
 > Gardiner and Miles (1990), Character 22.32; Carr (1991), Character 46; Carr and Hlavin (2010), Character 46; Rücklin *et al*. (2015), Character 46; Zhu Y *et al*. (2016), Character 46; Jobbins *et al*. (2022, 2024), Character 46； Xue *et al*. (2025), Character 88.
 
-> - Gardiner and Miles (1990): "Three subgroups of ‘coccosteids’ may be defined on spinal structure: (1) *Watsonosteus*, *Dickosteus*, *Coccosteus*, *Millerosteus*, *Plourdosteus*, *Harytoombsia* and *Torosteus* in which the spinal plate cavity is filled by the lateral prepectoral process. This is presumed to be the primitive condition. (2) *Camuropiscis* and *Holonema* both with long spinal plates without an internal cavity filled by endoskeleton. This type is termed ‘long pseudospinal’. (3) *Eastmanosteus*, *Dunkleosteus*, *Bullerichthys*, *Kendrickichthys* and *Homosteus* in which the spinal plate is very short and without any trace of an internal cavity. This type is termed ‘short pseudospinal’."
+> - This character is applicable only to taxa possessing a spinal plate. Gardiner and Miles (1990) recognised three types of brachythoracids based on the morphology of the spinal plate. In the first type, including *Watsonosteus*, *Dickosteus*, *Coccosteus*, *Millerosteus*, *Plourdosteus*, *Harrytoombsia*, and *Torosteus*, the cavity within the spinal plate is occupied by the lateral prepectoral process of the endoskeletal pectoral girdle. They regarded this condition as primitive. The second type, represented by *Camuropiscis* and *Holonema*, possesses elongate spinal plates without an internal cavity occupied by endoskeletal elements. Gardiner and Miles (1990) termed this condition ‘long pseudospinal’. The third type, including *Eastmanosteus*, *Dunkleosteus*, *Bullerichthys*, *Kendrickichthys*, and *Homosteus*, possesses very short spinal plates that lack any trace of an internal cavity. This condition was termed ‘short pseudospinal’.
 
 163.  Spinelets on mesial side of spinal plate: absent (0); present (1).
 > Johnson *et al*. (2000), Character 29; Dupret *et al*. (2009), Character 55; Dupret *et al*. (2017), Character 55; Zhu *et al*. (2010), Character 55; Xue *et al*. (2025), Character 112.
 
+> - This character is applicable only to taxa possessing a spinal plate. In most placoderms, including *Xiushanosteus*, maxillate placoderms, acanthothoracids, ptyctodontids, phyllolepids, and brachythoracids, the mesial side of the spinal plate lacks spinelets. By contrast, in some basally branching arthrodires, such as *Dicksonosteus*, *Kujdanowiaspis*, and *Actinolepis*, and petalichthyids, such as *Tianchia*, *Quasipetalichthys*, and *Lunaspis*, the mesial side of the spinal plate bears spinelets.
+
 164.  Distinct infraspinal lamina/process (‘pr.infsp’, Miles & Westoll 1968, fig. 40C; ‘la.spv’, Goujet 1984, fig. 66A) of the anterior ventrolateral plate: absent (0), present (1).
 > Fitzpatrick *et al*. (2024), Character 132.
+
+> - This character is applicable to taxa possessing an anterior ventrolateral plate. In *Xiushanosteus*, petalichthyids, and most arthrodires, the anterior ventrolateral plate bears a posterolaterally extending process that contacts the spinal plate. By contrast, this process is absent in dunkleosteioids, aspinothoracid arthrodires, some incisoscutoids, phyllolepids, acanthothoracids, and maxillate placoderms.
 
 165.  Lateral contact between interolateral plate and spinal plate: absent (0); present (1).
 > Carr (1991), Character 40; Carr and Hlavin (2010), Character 40; Rücklin *et al*. (2015), Character 40; Zhu Y *et al*. (2016), Character 40; Jobbins *et al*. (2022, 2024), Character 40； Xue *et al*. (2025), Character 82.
 
+> - In some camuropiscids, including *Camuropiscis*, *Fallocosteus*, *Tubonasus*, and *Rolfosteus*, the spinal plate is separated from the interolateral plate by the contact between the anterior lateral and anterior ventrolateral plates. By contrast, in other placoderms, the spinal plate makes direct external contact with the interolateral plate.
+
 166.  Angle between interolateral and spinal plates: angle < 110° (0); angle ≥ 110° (1).
-> Dupret *et al*. (2009, 2017), Character 63. **check codings**
+> Dupret et al. (2004), Character 53. Dupret *et al*. (2009, 2017), Character 63. **check codings**
 
-> - check state definition. an error exists in Dupret et al. (2017).
+> - This character described the angle between interolateral and spinal plates. 
 
-167.  Branchial lamina of the interolateral plate : absent (0); present (1).
+167.  Postbranchial lamina of the interolateral plate : absent (0); present (1).
 > Carr (1991), Character 47; Carr and Hlavin (2010), Character 47; Rücklin *et al*. (2015), Character 47; Zhu Y *et al*. (2016), Character 47; Jobbins *et al*. (2022, 2024), Character 47；Xue *et al*. (2025), Character 89.
 
-> - Also named as the postbranchial lamina. 
+> - In *Heintzichthys*, the postbranchial lamina of the interolateral plate is absent. By contrast, the interolateral plate bears a postbranchial lamina in other placoderms. The absence of this lamina represents an autapomorphy of *Heintzichthys*.
 
 168.  Ventral lamina of the interolateral plate: small or absent (0); developed with either an enlarged contact with the anterior median ventral plate, or an enlarged overlap with the anterior ventrolateral plate (1).
 > Carr (1991), Character 48; Carr and Hlavin (2010), Character 48; Rücklin *et al*. (2015), Character 48; Zhu Y *et al*. (2016), Character 48; Jobbins *et al*. (2022, 2024), Character 48；Xue *et al*. (2025), Character 90.
 
+> - In some eubrachythoracids, such as *Fallocosteus*, *Heintzichthys*, and *Camuropiscis*, the ventral lamina of the interolateral plate is well developed and has an extensive contact with the anterior median ventral plate. A similar condition is also present in ptyctodontids, in which the interolateral plate mainly forms ventral trunk shield. By contrast, in other placoderms, the ventral lamina of the interolateral plate is small or absent.
+
 169.  Ormantation of branchial lamina of interolateral plate: absent (0); present (1).
 > Carr (1991), Character 49; Lelièvre (1995), character 41, modified; Carr and Hlavin (2010), Character 49; Rücklin *et al*. (2015), Character 49; Zhu Y *et al*. (2016), Character 49; Jobbins *et al*. (2022, 2024), Character 49；Xue *et al*. (2025), Character 91.
 
-> - Also named as the postbranchial lamina. This character is contingent on Character 89.
+> - Ornamentation of the branchial lamina of the interolateral plate is widely present among placoderms. By contrast, the branchial lamina lacks ornamentation in some aspinothoracid arthrodires, including *Hlavinichthys*, *Bruntonichthys*, and *Bungartius*. A similar condition is also present in *Rolfosteus*.
 
 170.  Anteroventral plate: absent (0); present (1).
 > Miles (1973); Dupret *et al*. (2009), Character 50; Dupret *et al*. (2017), Character 50; Zhu *et al*. (2010), Character 50; Xue *et al*. (2025), Character 108; Fitzpatrick *et al*. (2024), character 133.
