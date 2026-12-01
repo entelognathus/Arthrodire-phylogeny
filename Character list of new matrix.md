@@ -831,7 +831,8 @@ yes, as are taxa with dorsal nostrils.
 153.  Anterior lateral plate/anterior ventrolateral plate contact: absent (0); present (1).
 > Carr (1991), Character 38; Carr and Hlavin (2010), Character 38; Rücklin *et al*. (2015), Character 38; Zhu Y *et al*. (2016), Character 38; Dupret *et al*. (2009, 2017), Character 51 modified; Jobbins *et al*. (2022, 2024), Character 38； Xue *et al*. (2025), Character 80.
 
-> -  This character is applicable only to taxa possessing an anterior ventrolateral plate. In some camuropiscids, including *Camuropiscis*, *Fallocosteus*, *Tubonasus*, and *Rolfosteus*, the anterior lateral plate contacts the anterior ventrolateral plate posterior to the pectoral fenestra. A similar condition is also present in *Entelognathus* and *Qilinyu*. By contrast, in other placoderms, the anterior lateral plate is separated from the anterior ventrolateral plate by the spinal plate. A similar character was included in the phylogenetic matrices of Dupret et al. (2009, 2017) as Character 51, defined as ‘Contact between anterior lateral and anterior ventrolateral plates behind pectoral fenestra: no (0); yes (1)’.
+> -  This character is applicable only to taxa possessing an anterior ventrolateral plate. In some camuropiscids, including *Camuropiscis*, *Fallocosteus*, *Tubonasus*, and *Rolfosteus*, the anterior lateral plate contacts the anterior ventrolateral plate anterior to the spinal plate. In *Entelognathus* and *Qilinyu*, the anterior lateral plate contacts the anterior ventrolateral plate posterior to the pectoral fenestra. By contrast, in other placoderms, the anterior lateral plate is separated from the anterior ventrolateral plate by the spinal plate. A similar character was included in the phylogenetic matrices of Dupret et al. (2009, 2017) as Character 51, defined as ‘Contact between anterior lateral and anterior ventrolateral plates behind pectoral fenestra: no (0); yes (1)’.
+> - Possibly modified this character as Anterior lateral plate/anterior ventrolateral plate contact anterior to the spinal plate and add: Contact between anterior lateral and anterior ventrolateral plates behind pectoral fenestra: no (0); yes (1)
 
 154.  External contact between anterior lateral plate and interolateral plate: absent (0); present (1).
 > Carr (1991), Character 39; Carr and Hlavin (2010), Character 39; Rücklin *et al*. (2015), Character 39; Zhu Y *et al*. (2016), Character 39; Jobbins *et al*. (2022, 2024), Character 39； Xue *et al*. (2025), Character 81.
@@ -853,20 +854,23 @@ yes, as are taxa with dorsal nostrils.
 157.  Posterior lateral plate forms part of closed pectoral fenestra: absent (0); present (1).
 > Carr (1991), Character 43; Carr and Hlavin (2010), Character 43; Rücklin *et al*. (2015), Character 43; Zhu Y *et al*. (2016), Character 43; Jobbins *et al*. (2022, 2024), Character 43； Xue *et al*. (2025), Character 85.
 
-> - In those taxa that the posterior lateral plate is absent, this character is scored as 'not applicable'.
+> - In taxa lacking the posterior lateral plate or possessing an open pectoral fenestra, this character is scored as inapplicable. This character describes the plates contributing to the formation of the closed pectoral fenestra. In some coccosteomorph arthrodires, such as *Harrytoombsia*, *Torosteus*, and *Plourdosteus*, the posterior lateral plate forms part of the closed pectoral fenestra. A similar condition is also present in *Holonema*, *Bryantolepis*, *Aethaspis*, and *Tianchia*. Among taxa in which the posterior lateral plate does not contribute to the closed pectoral fenestra, two conditions can be distinguished. In *Qilinyu* and *Entelognathus*, the anterior lateral plate contacts the anterior ventrolateral plate posterior to the pectoral fenestra, which is consequently formed by these two plates alone. By contrast, in a more widespread condition, present in taxa such as *Millerosteus*, *Fallocosteus*, and *Groenlandaspis*, the anterior lateral plate contacts the posterior ventrolateral plate, so that the closed pectoral fenestra is bounded by the anterior lateral, anterior ventrolateral, and posterior ventrolateral plates.
 
 158.  Ventral lamina of the posterior lateral plate: absent (0); present (1).
 > Gardiner & Miles (1990), Character 22.13; Carr (1991), Character ?; Carr and Hlavin (2010), Character 44; Rücklin *et al*. (2015), Character 44; Zhu Y *et al*. (2016), Character 44; Jobbins *et al*. (2022, 2024), Character 44； Xue *et al*. (2025), Character 86.
 
-> - In those taxa that the posterior lateral plate is absent, this character is scored as 'not applicable'.
+> - In taxa lacking the posterior lateral plate, this character is scored as inapplicable. In coccosteomorph arthrodires, such as *Coccosteus*, *Harrytoombsia*, and *Plourdosteus*, the posterior lateral plate bears a well-developed ventral lamina. A similar condition is also present in *Heintzichthys* and *Stenosteus*. By contrast, the ventral lamina is absent in other placoderms.
 
 159.  Pectoral dermal enclosure: fenestra (0); embayment open posteriorly (1).
 > Carr (1991), Character 41; Lelièvre (1995), character 34;  Carr and Hlavin (2010), Character 41; Rücklin *et al*. (2015), Character 41; Zhu Y *et al*. (2016), Character 41; Jobbins *et al*. (2022, 2024), Character 41； Xue *et al*. (2025), Character 83.
 
+> - This character describes variation in the dermal enclosure of the pectoral region. In some placoderms, including *Xiushanosteus*, acanthothoracids, ptyctodontids, and phyllolepids, the pectoral embayment remains open posteriorly. By contrast, in antiarchs, maxillate placoderms, petalichthyids, and basally branching arthrodires, the pectoral region is completely enclosed by dermal plates, forming a dermal fenestra. Both conditions are present among brachythoracids. Heterostiids, homostiids, dunkleosteioids, and aspinothoracid arthrodires possess an open pectoral embayment. By contrast, other brachythoracids, with the exception of *Incisoscutum*, possess a closed pectoral fenestra.
 > - **Character 562 in "early gnathostome phylogeny github** Pectoral fenestra completely encircled by dermal shoulder armour: (0) present; (1) absent.
 
 160.  Spinal plate : absent (0); present (1).
 > Stensiö (1959); Carr (1991), Character 44; Carr and Hlavin (2010), Character 45; Rücklin *et al*. (2015), Character 45; Zhu Y *et al*. (2016), Character 45; Jobbins *et al*. (2022, 2024), Character 45； Xue *et al*. (2025), Character 87.
+
+> - The spinal plate is widely present in placoderms, including *Xiushanosteus*, maxillate placoderms, acanthothoracids, phyllolepids, petalichthyids, and basally branching arthrodires. By contrast, it is absent in antiarchs, some ptyctodontids, and most aspinothoracid arthrodires.
 
 161.  RSp (=LSp borne by AVL/LSp): RSp < 60% (0); RSp ≥ 60% (1).
 > Johnson *et al*. (2000), Character 28; Dupret *et al*. (2009), Character 64; Dupret *et al*. (2017), Character 64; Zhu *et al*. (2010), Character 64; Xue *et al*. (2025), Character 114.
