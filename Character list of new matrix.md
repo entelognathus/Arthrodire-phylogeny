@@ -917,52 +917,63 @@ yes, as are taxa with dorsal nostrils.
 
 > - Ornamentation of the branchial lamina of the interolateral plate is widely present among placoderms. By contrast, the branchial lamina lacks ornamentation in some aspinothoracid arthrodires, including *Hlavinichthys*, *Bruntonichthys*, and *Bungartius*. A similar condition is also present in *Rolfosteus*.
 
-170.  Anteroventral plate: absent (0); present (1).
+170.  Anterior ventral plate: absent (0); present (1).
 > Miles (1973); Dupret *et al*. (2009), Character 50; Dupret *et al*. (2017), Character 50; Zhu *et al*. (2010), Character 50; Xue *et al*. (2025), Character 108; Fitzpatrick *et al*. (2024), character 133.
 
-> - Also termed as the anterior ventral plate.
-
+> - Denison (1958) divided dolichothoracid arthrodires into the subfamilies Actinolepinae and Phlyctaenaspinae based on the presence or absence of the anterior ventral plate, the shape of the median dorsal plate, and the type of neck joint. Miles (1973) and Denison (1978) followed this classification and regarded the presence of the anterior ventral plate as a synapomorphy of Actinolepidae. Goujet (1984b) further suggested that this character was a synapomorphy uniting Actinolepidae and *Wuttagoonaspis*. However, Denison (1984) interpreted the presence of the anterior ventral plate as a primitive character state, suggesting that this plate became fused with other plates in more derived arthrodires. Zhu (1991) adopted this interpretation and further noted the presence of an anterior ventral plate in some petalichthyids, including *Diandongpetalichthys* and *Quasipetalichthys*, supporting its interpretation as a plesiomorphic character state. Young and Goujet (2003) followed this view. Subsequently, the anterior ventral plate was also reported in some acanthothoracids, including *Romundina* (Young and Goujet, 2004) and *Holopetalichthys* (Vaškaninová and Ahlberg, 2017), as well as in *Entelognathus*.
 > - **Character 571 in "early gnathostome phylogeny github"**  
 
 171.  Anterior ventrolateral plates of both sides: (0) in contact; (1) separated. 
 > Zhu et al. (2016), Character 368; Zhu Y. et al. (2021), Character 328; Zhu Y. et al. (2022), Character 580. Cui et al. (2023), Character 579.
 
+> - This character describes the condition in antiarchs, in which the paired anterior ventrolateral plates meet along the midline. A similar condition is also present in *Bianchengichthys*, phyllolepids, *Eurycaraspis*, and some derived arthrodires, including *Camuropiscis*, *Fallacosteus*, and *Brachyosteus*. However, the midline contact in antiarchs differs anatomically from that in other placoderms. Antiarchs possess a single median ventral plate, whereas other placoderms generally possess paired anterior and posterior median ventral plates. In the latter, when the anterior and posterior median ventral plates meet along the midline, they separate the paired anterior ventrolateral plates. When these median ventral plates do not meet along the midline, the paired anterior ventrolateral plates can contact each other medially.
 >  -  **Character 574 in "early gnathostome phylogeny github".**
 
 172.  Pectoral notch of anterior ventrolateral plate: shallow (0); deep (1).
 > Johnson *et al*. (2000), Character 31; Dupret *et al*. (2009), Character 48; Dupret *et al*. (2017), Character 48; Zhu *et al*. (2010), Character 48;  Xue *et al*. (2025), Character 106.
 
+> - This character is applicable only to taxa possessing an anterior ventrolateral plate. In some basally branching arthrodires, such as *Baringaspis*, *Proaethaspis*, and *Bryantolepis*, the pectoral notch of the anterior ventrolateral plate is deep. A similar condition may also be present in *Guangxipetalichthys*. By contrast, in other placoderms, the pectoral notch of the anterior ventrolateral plate is shallow.
+
 173.  Prepectoral process of anterior ventrolateral plate: short (0); long (1).
 > Dupret *et al*. (2009), Character 49; Dupret *et al*. (2017), Character 49; Zhu *et al*. (2010), Character 49; Xue *et al*. (2025), Character 107.
 
-> - In those taxa that the prepectoral process is absent, this character is scored as 'not applicable'.
+> - In taxa lacking a prepectoral process, this character is scored as inapplicable. In some Spitsbergen phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the anterior ventrolateral plate bears a long, posterolaterally extending prepectoral process. A similar condition is also present in some petalichthyids, including *Guangxipetalichthys* and *Lunaspis*.
 
 174.  Posterior ventrolateral plate: absent (0); present (1).
+> (New Character)
 
-175.   Length/width ratio (L/W) of posterior ventrolateral plates: L/W < 1.5 (0); L/W ≥ 1.5 (1).
-> Dupret *et al*. (2009), Character 65; Dupret *et al*. (2017), Character 65; Zhu *et al*. (2010), Character 65; Xue *et al*. (2025), Character 115.
+> - In ptyctodontids, the ventral trunk shield is reduced and comprises only the paired interolateral plates and a single anterior median ventral plate, with no posterior ventrolateral plate. By contrast, the posterior ventrolateral plate is present in other placoderms. A distinctive condition occurs in some derived arthrodires, including homostiids and heterostiids, in which the posterior margin of the anterior ventrolateral plate is straight and lacks an overlapping area for the posterior ventrolateral plate. Heintz (1928, 1934) and Lelièvre (1984) suggested that the posterior ventrolateral plate is lost in these taxa.
+
+176.   Length/width ratio (L/W) of posterior ventrolateral plates: L/W < 1.5 (0); L/W ≥ 1.5 (1).
+> Dupret *et al*. (2004), Character 55; Dupret *et al*. (2009, 2017), Character 65; Zhu *et al*. (2010), Character 65; Xue *et al*. (2025), Character 115.
+
+> - This character is applicable only to taxa possessing a posterior ventrolateral plate. It was originally introduced by Dupret et al. (2004) to describe variation in the relative length of the posterior ventrolateral plate among arthrodires. In derived arthrodires, including phlyctaeniids and brachythoracids, the posterior ventrolateral plate is relatively longer than in basally branching arthrodires. An elongated posterior ventrolateral plate is also present in some maxillate placoderms, such as *Entelognathus* and *Qilinyu*, and derived antiarchs, such as *Bothriolepis* and *Asterolepis*. By contrast, the posterior ventrolateral plate is short in most basally branching arthrodires, petalichthyids, phyllolepids, and basally branching antiarchs.
 
 176.  Posterior ventrolateral plates mutually overlapping: simple overlapping (0); sinusoidal/double overlapping (1).
 > Goujet (1984); Dupret (2004); Dupret *et al*. (2009), Character 54; Dupret *et al*. (2017), Character 54; Zhu *et al*. (2010), Character 54; Xue *et al*. (2025), Character 111.
 
->  Fitzpatrick *et al*. (2024，, character 130）：  Median contact of the posterior ventrolateral plate: simple overlap (0); Sigmoidal/double overlapping (1).
+> -  In most phlyctaeniids, such as *Dicksonosteus*, *Groenlandaspis*, and *Mulgaspis*, the anterior part of the right posterior ventrolateral plate overlaps the left plate, whereas the posterior part of the left plate overlaps the right, resulting in a sinusoidal or double-overlapping arrangement.  
 
 177.  Posterior ventrolateral plate dorsolateral contact with the lateral thoracic armour: posterior lateral plate only (0); posterior lateral and anterior lateral plates (1).
 > Carr (1991), Character 50; Carr and Hlavin (2010), Character 50; Rücklin *et al*. (2015), Character 50; Zhu Y *et al*. (2016), Character 50; Jobbins *et al*. (2022, 2024), Character 50； Xue *et al*. (2025), Character 92.
 
-> - In those taxa that the posterior lateral plate is absent, this character is scored as 'not applicable'.
+> - In taxa lacking a posterior lateral plate, this character is scored as inapplicable. This character was originally defined by Carr (1991) to describe the condition in some coccosteomorph arthrodires, such as *Camuropiscis*, *Millerosteus*, and *Fallocosteus*, in which the posterior ventrolateral plate contacts both the posterior lateral and anterior lateral plates. The same condition is also present in *Bunchaosteus* and some phlyctaeniids, including *Elvaspis*, *Dicksonosteus*, and *Heintzosteus*. In some maxillate placoderms, including *Qilinyu* and *Bianchengichthys*, the anterior dorsolateral plate is broad, while the anterior lateral plate is positioned anteroventrally and contacts the anterior margin of the posterior ventrolateral plate.
 
 178.  Postpectoral lamina of the posterior ventrolateral plate: absent (0); small (1); large (2).
 > Gardiner and Miles (1990), Character 22.8; Carr (1991), Character 51; Carr and Hlavin (2010), Character 51; Rücklin *et al*. (2015), Character 51; Zhu Y *et al*. (2016), Character 51; Jobbins *et al*. (2022, 2024), Character 51; Xue *et al*. (2025), Character 93.
+
+> - This character is applicable only to taxa possessing a posterior ventrolateral plate. In some coccosteomorph arthrodires, such as *Harrytoombsia*, *Coccosteus*, and *Camuropiscis*, the posterior ventrolateral plate bears a well-developed postpectoral lamina. By contrast, the postpectoral lamina is absent in some aspinothoracid arthrodires, including *Stenosteus*, *Gymnotrachelus*, and *Rhiosteus*. This lamina is also absent in phyllolepids.
 
 179.  Median ventral plates: (0) absent; (1) present.
 > King et al. (2017), Character 447; Castiello (2018), Character 436; Zhu Y. et al. (2022), Character 601; Andreev et al. (2022), Character 289; Brazeau et al. (2023), Character 452. Cui et al. (2023), Character 600.
 
 >  -  **Character 593 in "early gnathostome phylogeny github".**
->  -  In some Ptyctodontids, including *Cambellodus*, *Austroptyctodus*, and *Rhamphodopsis*, median ventral plates are absent.
+>  - The median ventral plate is widely present among placoderms. By contrast, it is absent in some antiarchs, including *Sinolepis*, *Tubalepis*, and *Asperaspis*, as well as in the phyllolepid *Placolepis*.
 
-180.  Anterior medioventral plate: absent (0); present (1).
-> Johnson *et al*. (2000), Character 39, modified; Dupret *et al*. (2009), Character 52; Dupret *et al*. (2017), Character 52; Zhu *et al*. (2010), Character 52;  Xue *et al*. (2025), Character 109.
+180.  Anterior median ventral plate: absent (0); present (1).
+> Johnson *et al*. (2000), Character 39, modified; Dupret *et al*. (2007), Character 49; Dupret *et al*. (2009, 2017), Character 52; Zhu *et al*. (2010), Character 52;  Xue *et al*. (2025), Character 109.
+
+>  -  This character was originally defined by Dupret et al. (2007) to describe the condition in *Placolepis* and *Austrophyllolepis*, in which the anterior median ventral plate is absent. The anterior median ventral plate is widely present among placoderms. By contrast, it is absent in antiarchs.
 
 181.  Elongated anterior median ventral plate: (0) present; (1) absent.
 > Trinajstic et al. (2019), character 15.
@@ -972,20 +983,24 @@ yes, as are taxa with dorsal nostrils.
 182.  Posterior medioventral plate: absent (0); present (1).
 > Johnson *et al*. (2000), Character 39, modified; Dupret *et al*. (2009), Character 53; Dupret *et al*. (2017), Character 53; Zhu *et al*. (2010), Character 53;  Xue *et al*. (2025), Character 110.
 
+> - This character was originally defined by Dupret et al. (2007) to describe the condition in *Placolepis* and *Phyllolepis*, in which the posterior median ventral plate is absent. The posterior median ventral plate is widely present among placoderms, including most antiarchs, maxillate placoderms, arthrodires, and petalichthyids. By contrast, in ptyctodontids, the trunk shield is shortened and lacks both the posterior median ventral plate and the posterior ventrolateral plates. A similar condition is also present in some derived arthrodires, including homostiids and heterostiids.
+
 183.  Endoskeletal supports in pectoral fin: (0) multiple elements articulating with girdle; (1) single element ("humerus") articulating with girdle.
 > Zhu et al. (2009, Character 130), and references therein; Zhu et al., (2013), Character 250; Giles et al. (2015), Character 201; Choo et al. (2017), Character 233; King et al. (2017), Character 409; Castiello (2018), Character 398; Zhu Y. et al. (2022), Character 614; Brazeau et al. (2023), Character 414. Cui et al. (2023), Character 613.
 
 >  -  **Character 608 in "early gnathostome phylogeny github".**
->  -  In placoderm, state 1 is only present in *Romundina*.
+>  -  Among placoderms, a single endoskeletal articulation with the pectoral girdle is only present in *Romundina*.  A similar condition is widespread among sarcopterygians, such as *Youngolepis*, *Onychodus*, and *Osteolepis*.
 
 184.  Scapular process of shoulder endoskeleton: (0) absent; (1) present.
 > Coates & Sequeira (2001a, b); Zhu & Schultze (2001); Davis (2002); Brazeau (2009); Davis et al. (2012), Character 110; Choo et al. (2017), Character 106; King et al. (2017), Character 398; Castiello (2018), Character 387; Zhu Y. et al. (2022), Character 619; Andreev et al. (2022), Character 189; Brazeau et al. (2023), Character 403. Cui et al. (2023), Character 618.
 
 >  -  **Character 613 in "early gnathostome phylogeny github".**
+>  -  In some eubrachythoracids, such as *Incisoscutum*, *Eastmanosteus*, and *Compagopiscis*, the endoskeleton shoulder bears the scapular process. A similar condition is also present in ptyctodontids and *Romundina*. By contrast, in other placoderms, the scapular process is absent. Among crown gnathostomes, the scapular process is widely present in chondrichthyans.
 
 185.  Endoskeletal postbranchial lamina on scapular process: (0) present; (1) absent.
 > Brazeau (2009); Davis et al. (2012), Character 115; Choo et al. (2017), Character 111; King et al. (2017), Character 403; Castiello (2018), Character 392; Zhu Y. et al. (2022), Character 624; Andreev et al. (2022), Character 194; Brazeau et al. (2023), Character 408. Cui et al. (2023), Character 623.
 
+>  -  In some eubrachythoracids, such as *Incisoscutum*, *Eastmanosteus*, and *Compagopiscis*, the endoskeletal postbranchial lamina on the scapular process is present. A similar condition is also present in *Austroptyctodus*. By contrast, this lamina is absent in other placoderms.
 >  -  **Character 618 in "early gnathostome phylogeny github".**
 
 186.  Fin base articulation on scapulocoracoid: (0) deeper than wide (stenobasal); (1) wider than deep (eurybasal).
@@ -998,27 +1013,31 @@ yes, as are taxa with dorsal nostrils.
 > Zhu et al. (2012b); Zhu et al. (2013), Character 252; Choo et al. (2017), Character 239; King et al. (2017), Character 433; Castiello (2018), Character 422; Zhu Y. et al. (2022), Character 643; Andreev et al. (2022), Character 274; Brazeau et al. (2023), Character 438. Cui et al. (2023), Character 642; Trinajstic et al. (2019), character 28
 
 >  -  **Character 637 in "early gnathostome phylogeny github".**
+>  -  The pelvic girdle with a substantial dermal component is widely present in arthrodires and ptyctodontids, but absent in other placoderms.
 
 188.  Dermal pelvic clasper ossifications: (0) absent; (1) present.
 > Brazeau (2009); Davis et al. (2012), Character 123; Choo et al. (2017), Character 119; King et al. (2017), Character 396; Castiello (2018), Character 386; Andreev et al. (2022), Character 208; Zhu Y. et al. (2022), Character 644. Cui et al. (2023), Character 643.
 
 >  -  **Character 638 in "early gnathostome phylogeny github".**
+>  -  This character describes a condition restricted to placoderms. In acanthodids, diplacanthids, ischnacanthids (traditionally referred to as ‘acanthodians’), and some chondrichthyans, the pectoral girdle bears a separate anteroventral mineralisation. The possible homology of these structures is discussed in detail by Trinajstic et al. (2015). Among placoderms, dermal pelvic clasper ossifications are present only in some brachythoracids and ptyctodontids.
 
 189.  Number of dorsal fins, if present: (0) one; (1) two.
 > Coates & Sequeira (2001a, b); Brazeau (2009); Davis et al. (2012), Character 136; Choo et al. (2017), Character 132; King et al. (2017), Character 450; Castiello (2018), Character 439; Zhu Y. et al. (2022), Character 652; Andreev et al. (2022), Character 226; Brazeau et al. (2023), Character 455. Cui et al. (2023), Character 651.
 
 >  -  **Character 646 in "early gnathostome phylogeny github".**
->  -  *Austroptyctodus*, *Rhamphodopsis*, and *Xiushanosteus* possess two dorsal fins.
+>  -  *Austroptyctodus*, *Rhamphodopsis*, and *Xiushanosteus* possess two dorsal fins. By contrast, other placoderms only bear one dorsal fins.
 
 190.  Anal fin: (0) absent; (1) present.
 > Coates & Sequeira (2001a, b); Brazeau (2009); Davis et al. (2012), Character 137; Choo et al. (2017), Character 133; King et al. (2017), Character 466; Castiello (2018), Character 455; Andreev et al. (2022), Character 230; Zhu Y. et al. (2022), Character 659. Cui et al. (2023), Character 658.
 
 >  -  **Character 653 in "early gnathostome phylogeny github".**
+>  -  In placoderms, anal fin is only present in some eubrachythroacids, such as *Incisoscutum*, *Eastmanosteus*, and *Compagopiscis*, as well as *Entelognathus*.
 
 191.  Dorsal fin spine: (0) absent; (1) present.
 > Zhu et al. (2001); Zhu & Yu (2002); Friedman (2007); Brazeau (2009); Davis et al. (2012), Character 126; Choo et al. (2017), Character 122; King et al. (2017), Character 457; Castiello (2018), Character 446; Zhu Y. et al. (2022), Character 671; Andreev et al. (2022), Character 211; Brazeau et al. (2023), Character 462. Cui et al. (2023), Character 670.
 
 >  -  **Character 665 in "early gnathostome phylogeny github".**
+>  - A dorsal fin spine is present in *Remigolepis*, *Campbellodus*, *Austroptyctodus*, *Rhamphodopsis*, *Xiushanosteus*, and *Entelognathus*. By contrast, it is absent in arthrodires.
 
 192.  Shape of trunk scales: (0) rhombic; (1) small/round; (2) cycloid.
 > Cui et al. (2023), Character 691.
