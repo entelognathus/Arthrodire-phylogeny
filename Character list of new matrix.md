@@ -1043,11 +1043,13 @@ yes, as are taxa with dorsal nostrils.
 > Cui et al. (2023), Character 691.
 
 >  -  **Character 686 in "early gnathostome phylogeny github".**
+>  - Antiarchs, *Romundina*, *Jagorina*, and *Xiushanosteus* possess small, rounded trunk scales. By contrast, some arthrodires and ptyctodontids bear rhombic trunk scales. *Entelognathus* possesses both rhombic and cycloid scales.
 
 193.  Dermal ornament with tubercles on trunk scales: (0) absent; (1) present.
 > Cui et al. (2023), Character 694.
 
 >  -  **Character 689 in "early gnathostome phylogeny github".**
+>  - In *Parayunnanolepis*, *Kujdanowiaspis*, *Buchanosteus*, *Brindabellaspis*, *Romundina*, *Gemuendina*, and *Jagorina*, the trunk scales bear dermal ornament.
 
 194.  Dentinous external layer: (0) absent; (1) present.
 > Brazeau et al. (2023), Character 9
@@ -1058,64 +1060,77 @@ yes, as are taxa with dorsal nostrils.
 195.  Endoskeletal craniothoracic (sixth branchial) facet: (0) absent; (1) present.
 > Brazeau et al. (2023), Character 180.
 
->  -  **Character 703 in "early gnathostome phylogeny github".**
->  -  This character is shared by *Diandongpetalichthys* and *Dicksonosteus*.
+>  -  **Character 701 in "early gnathostome phylogeny github".**
+>  -  Endoskeletal craniothoracic facet is only present in *Brindabellaspis* and *Kolymaspis*.
 
 ## Cheek and palatoquadrate
 196.  Consolidated cheek plates: (0) absent; (1) present.
 > Davis (2002); Brazeau (2009); Davis et al. (2012), Character 24; Choo et al. (2017), Character 23; King et al. (2017), Character 157; Castiello (2018), Character 156; Zhu Y. et al. (2022), Character 211; Andreev et al. (2022), Character 53; Brazeau et al. (2023), Character 161. Cui et al. (2023), Character 211.
 
 >  - **Character 207 in "early gnathostome phylogeny github".**
->  - In ptyctodonts, consolidated cheek plates are absent.
+>  - Consolidated cheek plates are absent in ptyctodontids. A similar condition may also be present in phyllolepids, in which the suborbital plate is absent. Long (1984) interpreted a small bone lateral to the postorbital plate in the cheek region of *Austrophyllolepis* as a reduced suborbital plate. A similar element was subsequently identified in *Cowralepis*, although it is positioned ventral to the postorbital plate. Ritchie (2005) revisited the interpretation of this element and argued that its strongly convex shape, complete lack of ornamentation, and position rule out a dermal origin. He cited Gavin Young's suggestion (pers. comm.) that the element may represent a small perichondral ossification of the visceral skeleton, possibly belonging to the hyoid arch given its position near the mandibular joint. 
 
 197.  Suborbital dermal laminal: absent (0); present (1).
 > Dennis and Miles (1979a), Character 17; Carr (1991), Character 52; Carr and Hlavin (2010), Character 52; Rücklin *et al*. (2015), Character 52; Zhu Y *et al*. (2016), Character 52; Jobbins *et al*. (2022, 2024), Character 52; Xue *et al*. (2025), Character 116.
 
-198.  Suborbital plate overlaps postorbital plate: absent (0); resent (1).
+>  - This character was originally introduced to describe the condition in *Holonema*, in which the suborbital plate is triangular, with its dorsal corner forming part of the orbital margin. Consequently, the suborbital dermal lamina is absent. By contrast, a suborbital dermal lamina is widely present among placoderms. A distinctive condition occurs in antiarchs, in which the orbital fenestra is entirely surrounded by the skull roof, and the suborbital plate does not contribute to the orbital margin.
+
+198.  Suborbital plate overlaps postorbital plate: absent (0); present (1).
 > Gariner and Miles (1990), Character 22.9; Carr (1991), Character 53; Lelièvre (1995), character 27; Carr and Hlavin (2010), Character 53; Rücklin *et al*. (2015), Character 53; Zhu Y *et al*. (2016), Character 53; Jobbins *et al*. (2022, 2024), Character 53; Xue *et al*. (2025), Character 117.
+
+>  - This character describes the condition in some brachythoracids, such as *Coccosteus*, *Camuropiscis*, and *Titanichthys*, in which the suborbital plate overlaps the postorbital plate. By contrast, in other brachythoracids, such as *Harrytoombsia*, *Eastmanosteus*, and *Enseosteus*, the postorbital plate is separated from the suborbital plate by either the marginal plate or the spiracular notch. Consequently, the suborbital plate does not overlap the postorbital plate.
 
 199.  Suborbital contact with preorbital: absent (0); lateral contact (1).
 > Carr (1991), Character 54; Carr and Hlavin (2010), Character 54; Rücklin *et al*. (2015), Character 54; Zhu Y *et al*. (2016), Character 54; Jobbins *et al*. (2022, 2024), Character 54; Xue *et al*. (2025), Character 118.
 
+>  - This character describes the condition in some incisoscutoids, such as *Incisoscutum*, *Compagopiscis*, and *Rolfosteus*, in which the postnasal plate forms part of the orbital margin, separating the preorbital and suborbital plates. By contrast, in other eubrachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Titanichthys*, the preorbital and suborbital plates contact each other, excluding the postnasal plate from the orbital margin. In basally branching arthrodires, the preorbital plate is separated from the suborbital plate by either the postnasal plate or the postorbital plate, as in *Kujdanowiaspis* and *Actinolepis*. A distinctive condition occurs in *Wuttagoonaspis*, in which the postnasal plate is elongated and has an extensive contact with the suborbital plate.
+
 200.  Suborbital and marginal plates in contact: absent (0); present (1).
 > Gariner and Miles (1990), Character 22.28; Carr (1991), Character 55; Carr and Hlavin (2010), Character 55; Rücklin *et al*. (2015), Character 55; Zhu Y *et al*. (2016), Character 55; Jobbins *et al*. (2022, 2024), Character 55; Xue *et al*. (2025), Character 119.
 
+>  - This character is applicable only to taxa possessing a suborbital plate. In camuropiscids, including *Camuropiscis*, *Fallocosteus*, *Tubonasus*, and *Rolfosteus*, the submarginal plate is small and positioned posterior to the suborbital plate, allowing the suborbital plate to contact the marginal plate. A similar condition is also present in some aspinothoracid arthrodires, including *Brachyosteus*, *Belosteus*, and *Hardosteus*. By contrast, in most other placoderms, the submarginal plate separates the suborbital and marginal plates. A peculiar condition occurs in heterostiids and homostiids, in which the suborbital plate is elongated and contacts the marginal plate.
+
 201.  Spiracular notch: absent (0); present (1).
      
-> - The spiracular notch between the postorbital plate and the dorsal margin of suborbital plate is present in some Incisoscutoidea, such as *Torosteus*, *Harrytoombsia*, and *Mcnamaraspis*. The spiracular notch of *Mcnamaraspis* is closed by short contact between the suborbital and postorbital plates. The spiracular notch is also present in *Qilinyu*, but it is positioned between the anterior postorbital, jugal (suborbital), postmarginal and opecular (submarginal) plates. 
+> - The spiracular notch between the postorbital plate and the dorsal margin of suborbital plate is present in some Incisoscutoidea, such as *Torosteus*, *Harrytoombsia*, and *Mcnamaraspis*. The spiracular notch of *Mcnamaraspis* is closed by short contact between the suborbital and postorbital plates. The spiracular notch is also present in *Qilinyu*, but it is positioned between the anterior postorbital, jugal (suborbital), postmarginal and opecular (submarginal) plates. In some antiarchs, 
 
 202.  Suborbital plate with a contact face for the PSG on the linguiform process: absent (0); present (1).
 > Carr (1991), Character 56; Carr and Hlavin (2010), Character 56; Rücklin *et al*. (2015), Character 56; Zhu Y *et al*. (2016), Character 56; Jobbins *et al*. (2022, 2024), Character 56; Xue *et al*. (2025), Character 120.
 
+> This character describes a condition present only in some brachythoracids, including *Plourdosteus*, *Eastmanosteus calliaspis*, *Dunkleosteus terrelli*, and *Draconichthys*, in which the linguiform process of suborbital plate contacts the posterior supragnathal plate. By contrast, in other placoderms, the suborbital plate does not contact the posterior supragnathal plate.
+
 203.  Palatoquadrate ossification: ossified as a single unit (0); autopalatine and quadrate ossifications (1).
 > Dennis and Miles (1979a), Character 21; Carr (1991), Character 57; Lelièvre (1991), character 15; Carr and Hlavin (2010), Character 57; Rücklin *et al*. (2015), Character 57; Zhu Y *et al*. (2016), Character 57; Jobbins *et al*. (2022, 2024), Character 57; Xue *et al*. (2025), Character 121.
 
+> -  In eubrachythoracids, ptyctodontids, and phyllolepids, the palatoquadrate comprises two separate ossified units: the autopalatine and the quadrate. By contrast, in non-eubrachythoracid arthrodires, *Romundina*, and *Entelognathus*, the palatoquadrate is ossified as a single unit.
 > - **Character 332 in "early gnathostome phylogeny github".**  Autopalatine and quadrate: (0) comineralized; (1) separate mineralizations.
 
 204.  Detent process on quadrate: absent (0); present (1).
 > Gardiner and Miles (1990), Character 22.1; Carr (1991), Character 58; Carr and Hlavin (2010), Character 58; Rücklin *et al*. (2015), Character 58; Zhu Y *et al*. (2016), Character 58; Jobbins *et al*. (2022, 2024), Character 58; Xue *et al*. (2025), Character 122.
 
+> -  The detent process of the quadrate is widely present in coccosteomorph arthrodires, such as *Coccosteus*, *Harrytoombsia*, and *Camuropiscis*. In other brachythoracids, this process is present only in *Eastmanosteus calliaspis* and *Heintzichthys*. A similar condition is also present in *Campbellodus*. By contrast, the quadrate lacks a detent process in other placoderms.
+
 205. Postsuborbital plate (Quadratojugal): (0) present; (1) absent.
 > King et al. (2017), Character 276; Castiello (2018), Character 270; Zhu Y. et al. (2022), Character 106; Brazeau et al. (2023), Character 281. Cui et al. (2023), Character 106; Lu et al. (in review), Character 104; Zhu Y. et al. (in review), Character 104.
 
 > - **Character 104 in "early gnathostome phylogeny github".**
+> - The postsuborbital plate is absent in ptyctodontids, *Remigolepis*, and possibly phyllolepids. By contrast, this plate is present in arthrodires, petalichthyids, and *Entelognathus*.
 
 206.  Submarginal plate closely associated with the hyomandibular (epihyal): absent (0); present, indicated by the presence of perichondral bone or the presence of an internal depression (1).
 > Carr (1991), Character 59; Carr and Hlavin (2010), Character 59; Rücklin *et al*. (2015), Character 59; Zhu Y *et al*. (2016), Character 59; Jobbins *et al*. (2022, 2024), Character 59; Xue *et al*. (2025), Character 123.
 
-> Miles (1971), in comparing the hyomandibula of placoderms and elasmobranchs, suggested that the cartilaginous element supporting the submarginal plate in placoderms was the hyomandibular. This interpretation has been accepted by many subsequent authors (Goujet, 1984; Forey and Gardiner, 1986; Zhu, 1991). However, Young (1986) considered that the same cartilage in placoderms was opercular cartilage and proposed a separate hyomandibula (=epihyal) attached close to the opercular cartilage on the visceral surface of the submarginal plate. Trinajstic *et al.* (2012) described the hyoid arch elements of *Materpiscis*; the presence of both a separate epihyal and an opercular cartilage in this taxon supports Young's interpretation. Hu *et al.* followed this interpretation in their describation of a buchanosteid arthrodire (ANU V244). Because the homology of the cartilage supporting the submarginal plate remains debated, we here retain both interpretations and refer to this element as the hyomandibular (epihyal), following previous usage (e.g. Young, 1986; Hu et al., 2022). 
+> Miles (1971), in comparing the hyomandibula of placoderms and elasmobranchs, suggested that the cartilaginous element supporting the submarginal plate in placoderms was the hyomandibular. This interpretation has been accepted by many subsequent authors (Goujet, 1984; Forey and Gardiner, 1986; Zhu, 1991). However, Young (1986) considered that the same cartilage in placoderms was opercular cartilage and proposed a separate hyomandibula (=epihyal) attached close to the opercular cartilage on the visceral surface of the submarginal plate. Trinajstic *et al.* (2012) described the hyoid arch elements of *Materpiscis*; the presence of both a separate epihyal and an opercular cartilage in this taxon supports Young's interpretation. Hu *et al.* followed this interpretation in their describation of a buchanosteid arthrodire (ANU V244). Because the homology of the cartilage supporting the submarginal plate remains debated, we here retain both interpretations and refer to this element as the hyomandibular (epihyal), following previous usage (e.g. Young, 1986; Hu et al., 2022). This character is widely present in arthrodires, petalichthyids, and ptyctodontids. By contrast, in other placoderms, the submarginal plate is not associated with the hyomandibular.
 
 207.  Shape of submarginal plate: broad (0); elongate (1).
 > Carr (1991), Character 60; Lelièvre (1995), character 26, modified; Carr and Hlavin (2010), Character 60; Rücklin *et al*. (2015), Character 60; Zhu Y *et al*. (2016), Character 60; Jobbins *et al*. (2022, 2024), Character 60; Xue *et al*. (2025), Character 124.
 
-> - Lelièvre (1995): Shape of submarginal plate: large (0); enlongated; small and square (2).
-
 > - **Character 227 in "early gnathostome phylogeny github"** Shape of opercular (submarginal) ossification: (0) broad plate that tapers towards its proximal end; (1) narrow, rod-shaped.
-
-> - The narrow, rob-shaped submarginal plate is present in some barchythoracids and ptyctodontids (e.g. *Rhampbodopis threiplandi* and *Austroptyctodus gardineri*). 
+> -  A narrow, rod-shaped submarginal plate is present in some brachythoracids and ptyctodontids, such as *Coccosteus* and *Austroptyctodus gardineri*. A similar condition is also present in *Entelognathus* and *Qilinyu*. By contrast, in other placoderms, including antiarchs, acanthothoracids, basally branching arthrodires, and petalichthyids, the submarginal plate is broad and forms a movable operculum.
 
 208.  Length of cheek and skull roof contact: long (0); short, measured as the contact being less than one third of the length measured from the anterior suborbital plate to the posterior cheek/skull roof contact (1).
 > Carr (1991), Character 61; Lelièvre (1995), character 25; Carr and Hlavin (2010), Character 61; Rücklin *et al*. (2015), Character 61; Zhu Y *et al*. (2016), Character 61; Jobbins *et al*. (2022, 2024), Character 61; Xue *et al*. (2025), Character 125.
+
+> - This character desc
 
 209.  Development of cheek/skull roof overlap: loose contact (0); well-bound contact, indicated by the interdigitation of plates or their complete fusion (1).
 > Carr (1991), Character 62; Carr and Hlavin (2010), Character 62; Rücklin *et al*. (2015), Character 62; Zhu Y *et al*. (2016), Character 62; Jobbins *et al*. (2022, 2024), Character 62; Xue *et al*. (2025), Character 126.
