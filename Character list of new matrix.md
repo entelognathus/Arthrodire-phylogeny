@@ -1130,10 +1130,12 @@ yes, as are taxa with dorsal nostrils.
 208.  Length of cheek and skull roof contact: long (0); short, measured as the contact being less than one third of the length measured from the anterior suborbital plate to the posterior cheek/skull roof contact (1).
 > Carr (1991), Character 61; Lelièvre (1995), character 25; Carr and Hlavin (2010), Character 61; Rücklin *et al*. (2015), Character 61; Zhu Y *et al*. (2016), Character 61; Jobbins *et al*. (2022, 2024), Character 61; Xue *et al*. (2025), Character 125.
 
-> - This character desc
+> - This character describes the condition in some selenosteids, such as *Pachyosteus*, *Walterosteus*, and *Rhinosteus*, in which the orbit is enlarged, resulting in a short contact between the cheek bone and the skull roof. By contrast, in other placoderms, the cheek bone has an extensive contact with the anterior lateral margin of the skull roof.
 
 209.  Development of cheek/skull roof overlap: loose contact (0); well-bound contact, indicated by the interdigitation of plates or their complete fusion (1).
 > Carr (1991), Character 62; Carr and Hlavin (2010), Character 62; Rücklin *et al*. (2015), Character 62; Zhu Y *et al*. (2016), Character 62; Jobbins *et al*. (2022, 2024), Character 62; Xue *et al*. (2025), Character 126.
+
+> - In some brachythoracids, including camuropiscids, selenosteids, *Tapinosteus*, and *Pholidosteus*, the cheek bone has an extended overlapping region beneath the skull roof, resulting in an extensive contact between the two. A similar condition is also present in some erromenosteids, including *Parabelosteus* and *Cyrtosteus*. By contrast, in other placoderms, the cheek bone has only a limited contact with the skull roof.
 
 ## Parasphenoid and gnathal elements
 210.  Infragnathal with a developed blade portion: absent (0); present (1).
