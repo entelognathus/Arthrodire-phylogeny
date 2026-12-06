@@ -1141,45 +1141,60 @@ yes, as are taxa with dorsal nostrils.
 210.  Infragnathal with a developed blade portion: absent (0); present (1).
 > Dennis and Miles (1979a), Character 13; Carr (1991), Character 63; Lelièvre (1995), character 31; Carr and Hlavin (2010), Character 63; Rücklin *et al*. (2015), Character 63; Zhu Y *et al*. (2016), Character 63; Jobbins *et al*. (2022, 2024), Character 63; Xue *et al*. (2025), Character 127.
 
+> - In most brachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Gorgonichthys*, the infragnathal plate comprises two distinct parts: an anterior oral division and a posterior blade division, which serves as an attachment area for the adductor musculature. A similar condition is also present in some basally branching arthrodires, including *Dicksonosteus* and *Actinolepis*. By contrast, the infragnathal plate does not exhibit this differentiation into oral and blade divisions in other placoderms, such as ptyctodontids, phyllolepids, and antiarchs.
+
 211.  The groove on the mesial surface of the infragnathal blade: absent (0); present (1).
-> - In Coccosteomorphi, on the mesial surface of the blade, a groove running subparallel to its lower edge is possibly for the path of the ramus mandibularis internus VII, such as in the *Coccosteus cuspidatus* (Miles, 1979), *Xiantingosteus gracilis*, and *Camuropiscis concinnus* (Dennis and Miles, 1979).
+> (New Character)
+
+> - In coccosteomorphs, the lingual surface of the blade division of the infragnathal plate bears a groove running subparallel to its ventral margin. This groove may have accommodated the ramus mandibularis internus VII, as reported in *Coccosteus cuspidatus*, *Xiantingosteus gracilis*, and *Camuropiscis concinnus*.
 
 212.  Infragnathal anterior dental field developed anteriorly of the cusp region: absent (0); present (1), indicated by a projection of the infragnathal anterior to the dorsal functional region.
 > Carr (1991), Character 64; Carr and Hlavin (2010), Character 64; Rücklin *et al*. (2015), Character 64; Zhu Y *et al*. (2016), Character 64; Jobbins *et al*. (2022, 2024), Character 64; Xue *et al*. (2025), Character 128.
 
+> - Carr (1991) originally introduced this character to describe the condition in some aspinothoracid arthrodires, such as *Stenosteus*, *Gymnotrachelus*, and *Enseosteus*, in which the oral division bears small cusps anteriorly. 
+
 213.  Adsymphysial (anterior dental field) denticles: absent (0); present (1).
 > Carr (1991), Character 65; Carr and Hlavin (2010), Character 65; Rücklin *et al*. (2015), Character 65; Zhu Y *et al*. (2016), Character 65; Jobbins *et al*. (2022, 2024), Character 65; Xue *et al*. (2025), Character 129.
+
+> - In most brachythoracids, such as *Coccosteus*, *Xiantingosteus*, and *Stenosteus*, the adsymphyseal region of the infragnathal plate bears a series of vertically arranged denticles. By contrast, adsymphyseal denticles are absent in basally branching arthrodires and other placoderms.
 
 214.  Infragnathal with a secondary thickened ridge in the occlusal region, which may be associated with a secondary cusp: absent (0); present (1).
 > Carr and Hlavin (2010), Character 89; Rücklin *et al*. (2015), Character 89; Zhu Y *et al*. (2016), Character 89; Jobbins *et al*. (2022, 2024), Character 89; Xue *et al*. (2025), Character 141.
 
+> - In some dunkleosteioids, including *Dunkleosteus terrelli*, *Golshanichthys*, and *Elmosteus*, the lingual surface of the intermediate odontoid (secondary cusp) bears a vertical ridge that separates a pair of lingual fossae. In other placoderms, this ridge is absent.
+
 215.  Shape of the infragnathal plate, defined by the depth of the occlusal portion and posterior blade portion, respectively: blade portion significantly deeper (0); occlusal portion deeper, or nearly equal between these two parts of the infragnathal plate (1).
 > Zhu Y *et al*. (2016), Character 110; Xue *et al*. (2025), Character 143.
+
+> - This character is applicable only to taxa in which the infragnathal plate comprises distinct oral and blade divisions. In dunkleosteioids and some aspinothoracid arthrodires, such as *Dunkleosteus*, *Gorgonichthys*, and *Belosteus*, the oral division (occlusal portion) is deeper than or subequal in depth to the blade division of the infragnathal plate. By contrast, in some aspinothoracid and coccosteomorph arthrodires, such as *Stenosteus*, *Harrytoombsia*, and *Coccosteus*, the blade division is deeper than the oral division.
 
 216.  Tritural lower tooth plates: (0) present; (1) absent.
 > Trinajstic et al. (2019), character 11.
 
-217.  Ventral process on the lower toothplate: (0) absent; (1) present.
+> The tritural lower tooth plate is present in some ptyctondonts, including *Ptyctodopsis*, *Denisonodus*, *Campbellodus*, and *Materpiscis*. 
+
+217.  Ventral process on the lower tooth plate: (0) absent; (1) present.
 > Trinajstic et al. (2019), character 27.
-> This character is present in *Ctenurella*, *Austroptyctodu*, *Kimbryanodus*, and *Meeksiella*.
+
+> The ventral process of lower tooth plate is present in some ptyctondonts, including *Ctenurella*, *Austroptyctodu*, *Kimbryanodus*, and *Meeksiella*.
 
 218.  Pair of tooth plates (anterior supragnathals or vomers) on ethmoidal plate: (0) absent; (1) present.
 > Giles et al. (2015), Character 91; Choo et al. (2017), Character 287; King et al. (2017), Character 367; Castiello (2018), Character 357; Zhu Y. et al. (2022), Character 274; Andreev et al. (2022), Character 91; Brazeau et al. (2023), Character 372. Cui et al. (2023), Character 274.
 
 >  - **Character 270 in "early gnathostome phylogeny github".**
->  - Stated 1 is shared by arthrodires and *Romundina*.
+>  - The anterior supragnathal plate is present in arthrodires, phyllolepids, and *Romundina*. In other placoderms, the anterior supragnathal plate is absent.
 
 219.  Fused anterior supragnathals: (0) absent; (1) present.
 > King et al. (2017), Character 372; Castiello (2018), Character 361; Zhu Y. et al. (2022), Character 275; Brazeau et al. (2023), Character 377. Cui et al. (2023), Character 275.
 
 >  - **Character 271 in "early gnathostome phylogeny github".**
->  - This character is only present in groenlandaspids.
+>  - The fused anterior supranthal plate is only present in some groenlandaspids, such as *Turrisaspis*, *Groenlandaspis*, and *Africanaspis*.
 
 220.  Deep, high supragnathal bone with durophagous occlusal surface: (0) absent; (1) present.
 > Long et al. (2015), Character 257; Choo et al. (2017), Character 249; Castiello (2018), Character 354. King et al. (2017), Character 364; Zhu Y. et al. (2022), Character 247; Brazeau et al. (2023), Character 369; Cui et al. (2023), Character 247; Trinajstic et al. (2019), character 6.
 
 >  - **Character 243 in "early gnathostome phylogeny github".**
->  - This character is a synapomorphy of ptyctodontids.
+>  - This character described the morphology of supragnathal plate in ptyctodontids. 
 
 221.  Anterior supragnathal cusps: none (0); lateral (1); lateral and anterior (2).
 > Carr (1991), Character 66; Lelièvre (1995), character 29, modified; Carr and Hlavin (2010), Character 66; Rücklin *et al*. (2015), Character 66; Zhu Y *et al*. (2016), Character 66; Jobbins *et al*. (2022, 2024), Character 66; Xue *et al*. (2025), Character 130.
