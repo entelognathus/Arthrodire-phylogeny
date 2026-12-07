@@ -1251,72 +1251,80 @@ yes, as are taxa with dorsal nostrils.
 231.  Median hypophysial vein foramen: absent (0); present (1).
 > Gardiner and Miles (1990), Character 22.7; Carr (1991), Character 73; Carr and Hlavin (2010), Character 73; Rücklin *et al*. (2015), Character 73; Zhu Y *et al*. (2016), Character 73; Jobbins *et al*. (2022, 2024), Character 73; Xue *et al*. (2025), Character 137.
 
->  - Gardiner and Miles, 1994: "Primitively the arthrodiran parasphenoid consisted of a short dermal tooth plate perforated by the paired opening for the buccohypophysial foramen (*Kujdanowiasps*, *Dicksonosteus*, *Pholidosteus*). In *Buchanosteus* and the cladistically less derived Gogo arthrodires the parasphenoid has a well-developed ventral groove and a rostrocaudal canal which reaches from the hind margin to the hypophysial fossa. In the more derived forms such as *Bullerichthys* (Dennis & Miles, 1980: fig. 9A), *Dunkleosteus*, *Heintzichthys* (Stensio, 1963: figs 114B, D) this canal is missing. It is also missing in *Eastmanosteus calliaspis* Dennis-Bryan.
+>  - Gardiner and Miles (1990) described a rostrocaudal canal on the visceral surface of the parasphenoid in some Gogo arthrodires, such as *Torosteus*, *Harrytoombsia*, and *McNamaraspis*. This canal extends along the midline of the posthypophysial shelf. A similar condition is also present in some dunkleosteioids and aspinothoracid arthrodires, such as *Eastmanosteus calliaspis*, *Bullerichthys*, and *Melanosteus*. By contrast, this canal is absent in basally branching arthrodires and phyllolepids, which also lack a median hypophysial vein foramen.
 
 232.  Parasphenoid ventromedian crest: absent (0); present (1).
 > Gardiner and Miles (1990), Character 22.27; Carr (1991), Character 74; Carr and Hlavin (2010), Character 74; Rücklin *et al*. (2015), Character 74; Zhu Y *et al*. (2016), Character 74; Jobbins *et al*. (2022, 2024), Character 74; Xue *et al*. (2025), Character 138.
 
+>  - Gardiner and Miles (1990) suggested that the presence of a ventromedian crest on the parasphenoid represents a synapomorphy of coccosteomorph arthrodires. However, Dennis and Miles did not mention this feature in their descriptions of *Camuropiscis* (Dennis and Miles, 1979a), *Rolfosteus*, or *Tubonasus* (Dennis and Miles, 1979b). A similar crest is also present in *Eastmanosteus*, *Kiangyousteus*, *Bullerichthys*, and *Alienacanthus*. By contrast, this crest is absent in other placoderms.
+
 233.  Anterior supragnathal articulation with parasphenoid: absent (0); present, indicated by either articular facets or a thickened contact face (1).
 > Dunkle and Bungart (1946); Carr and Hlavin (2010), Character 86; Rücklin *et al*. (2015), Character 86; Zhu Y *et al*. (2016), Character 86; Jobbins *et al*. (2022, 2024), Character 86; Xue *et al*. (2025), Character 139.
+
+>  - In some dunkleosteioids, including *Kiangyousteus* and *Dunkleosteus*, the anterior supragnathal plate articulates with the parasphenoid. By contrast, in other placoderms possessing a parasphenoid, the anterior supragnathal plate does not articulate with it.
 
 234.  Parasphenoid anterior contact: thickened anterolateral contact facet (0); transverse articular facets (1).
 > Carr and Hlavin (2010), Character 87; Rücklin *et al*. (2015), Character 87; Zhu Y *et al*. (2016), Character 87; Jobbins *et al*. (2022, 2024), Character 87;  Xue *et al*. (2025), Character 140.
 
-> - In taxa lacking a parasphenoid–gnathal contact, this character is scored as ‘not applicable’.
+> - In taxa lacking contact between the parasphenoid and the gnathal plates, this character is scored as inapplicable. This character describes variation in the morphology of the anterior contact between the parasphenoid and the gnathal plates. In *Dunkleosteus amblyodoratus*, the anterior contact facet is thickened and positioned anterolaterally. By contrast, in *Dunkleosteus terrelli*, *Dunkleosteus raveri*, and *Kiangyousteus*, the contact is formed by transverse articular facets.
 
 235.  Parasphenoid thickened around the buccohypophysial foramen: absent (0); present (1).
 > Zhu Y *et al*. (2016), Character 111; Xue *et al*. (2025), Character 144.
 
+> - This character describes variation in the thickness of the parasphenoid around the buccohypophysial foramen. In eubrachythoracids, such as *Dunkleosteus*, *Coccosteus*, and *Heintzichthys*, the parasphenoid is thickened around the buccohypophysial foramen. By contrast, in other placoderms, such as *Buchanosteus*, *Dicksonosteus*, and *Austrophyllolepis*, the parasphenoid is thin and lacks thickening around the buccohypophysial foramen.
+
 236.  Stem-like prehypophysial region of the parasphenoid: absent (0); present (1).
 > Zhu Y *et al*. (2016), Character 112; Xue *et al*. (2025), Character 145.
+
+> - In some aspinothoracid arthrodires, including *Stenosteus*, *Gymnotrachelus*, and *Melanosteus*, the parasphenoid bears a stem-like prehypophysial region. Zhu et al. (2016) coded *Trematosteus fontanellus* as possessing this condition because its prehypophysial region is considerably narrower than the posthypophysial region, although it is unusual in being considerably elongated and anteriorly broadened into a sword-shaped structure. A similarly elongated and relatively narrow prehypophysial region is also present in *Erromenosteus*. These conditions differ markedly from the short, stem-like prehypophysial region in *Stenosteus*, *Gymnotrachelus*, and *Melanosteus*. Therefore, *Trematosteus fontanellus* is coded as lacking a stem-like prehypophysial region in the present matrix.
 
 237.  Parasphenoid (Median dermal bone of palate): absen t(0); present (1).
 > Gardiner (1984); Brazeau (2009); Davis et al. (2012), Character 55; Choo et al. (2017), Character 54; King et al. (2017), Character 131; Castiello (2018), Character 130; Zhu Y. et al. (2022), Character 279; Andreev et al. (2022), Character 109; Brazeau et al. (2023), Character 135.
 
 >  - **Character 275 in "early gnathostome phylogeny github".**
->  - In placoderms, parasphenoid is present in arthrodires and *Shearsbyaspis*.
+>  - Among placoderms, parasphenoid is only present in arthrodires, petalichthyids and phyllolepids. By contrast, in other placoderms, this parasphenoid is absent.
 
 238.  Buccohypophysial canal in parasphenoid: single (0); paired (1).
 > Giles et al. (2015), Character 114; Choo et al. (2017), Character 292; King et al. (2017), Character 74; Castiello (2018), Character 76; Zhu Y. et al. (2022), Character 280; Andreev et al. (2022), Character 113; Brazeau et al. (2023), Character 78. Cui et al. (2023), Character 280.
 
 >  - **Character 275 in "early gnathostome phylogeny github".**
->  - This character is widely present in eubrachythoracids.
+>  - In eubrachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Heintzichthys*, the parasphenoid bears paired buccohypophysial canals. A similar condition is also present in *Arctolepis*. By contrast, in other placoderms, such as *Dicksonosteus*, *Parabuchanosteus*, *Shearsbyaspis*, and *Cowralepis*, the parasphenoid bears a single buccohypophysial canal.
 
 239.  Anterior portion of parasphenoid (pre-buccohypophyseal foramen) of greater length than posterior portion (post-foramen): absent (0); present (1).
 > Coates et al. (2018), Character 99; Zhu Y. et al. (2022), Character 289. Cui et al. (2023), Character 289.
 
 >  - **Character 275 in "early gnathostome phylogeny github".**
+>  - In some eubrachythoracids, such as *Incisoscutum*, *Eastmanosteus calliaspis*, and *Trematosteus*, the prehypophysial region of the parasphenoid is distinctly longer than the posthypophysial region. 
 
 240.  Maxilla and premaxilla sensu lato (upper gnathal plates lateral to jaw cartilage): absent (0); present (1).
 > Zhu et al. (2016), Character 331; Coates et al. (2018), Character 92; Zhu Y. et al. (2022), Character 262. Cui et al. (2023), Character 262.
 
 >  - **Character 258 in "early gnathostome phylogeny github".**  
->  - This character is shared by maxillate placoderms and crownward gnathostomes.
+>  - The maxilla and premaxilla sensu lato are present only in maxillate placoderms and crownward gnathostomes.
 
 ## Sensory canal system
 241.  External morphology of sensory line system: canals with external pores (0); grooves (1).
 > Dupret *et al*. (2009, 2017), Character 14; Zhu *et al*. (2010), Character 14; Xue *et al*. (2025), Character 157; Modified from Trinajstic et al. (2019), character2.
 
+> - In antiarchs, maxillate placoderms, acanthothoracids, phyllolepids, and arthrodires, the sensory line system is preserved as open grooves on the dermal bones. By contrast, in petalichthyids and ptyctodontids, the sensory line system runs through canals enclosed within the dermal bones.
 > - Sensory line network: (0) preserved as open grooves; (1) pass through canals enclosed within dermal bones. **Character 55 in "early gnathostome phylogeny github".**
 
 242.  Sensory canals/grooves: contained within the thickness of dermal bones (0); contained in prominent ridges on visceral surface of bone (1).
 > Giles *et al*. (2015), Character 31; Choo *et al*. (2017), Character 266; King *et al*. (2017), Character 301; Castiello (2018), Character 292; Zhu Y. *et al*. (2022), Character 58; Andreev *et al*. (2022), Character 31; Brazeau *et al*. (2023), Character 306. Cui *et al*. (2023), Character 58.
 
+> - In most placoderms, including maxillate placoderms, acanthothoracids, phyllolepids, ptyctodontids, petalichthyids, and basally branching arthrodires, the dermal plates are thin, and the sensory lines are accommodated in prominent ridges on their visceral surfaces. By contrast, in antiarchs and brachythoracids, the dermal plates are thickened, and the sensory lines are enclosed within the plates.
 > - **Character 56 in "early gnathostome phylogeny github".**
 
 243.  Transverse external groove behind pineal opening: absent (0); present (1).
 > King et al. (2016), Character 255; Brazeau et al. (2023), Character 260.
 
 >  -  **Character 703 in "early gnathostome phylogeny github".**
->  -  Castiello (2018): "A transverse groove behind the pineal opening is present in *Dicksonosteus* (Goujet 1984a) and *Diandongpetalichthys* (Zhu 1991), but it is difficult to assess if this feature represents an anatomical or taphonomic groove".
+>  - A transverse external groove posterior to the pineal opening is present in *Dicksonosteus* and *Diandongpetalichthys*. Castiello (2018) noted that it is difficult to determine whether this feature represents an anatomical structure or a taphonomic groove.
 
 244.  Cutaneous sensory organ on skull roof posterior to orbits: absent (0); present (1).
 > King et al. (2017), Character 242; Castiello (2018), Character 242; Zhu Y. et al. (2022), Character 85; Brazeau et al. (2023), Character 247. Cui et al. (2023), Character 85.
 
-> King et al. (2007): The Cu.s.o in *Romundina* (Ørvig 1975). A much smaller cu.s.o was described in a similar position in *Brindabellaspis* (Young 1980), but these are variably developed, and are no wider than the sensory line canals. Since the sensory lines are variably developed as canals or grooves in *Brindabellaspis* it is not clear that these ‘cutaneous sensory organs’ are not continuations of the sensory lines, so this character is scored as unknown in *Brindabellaspis*. A cluster of Cu.s.o pits is also labelled in a posterior region in *Eurycaraspis* (Liu 1991). Since these are a cluster in an unusual position *Eurycaraspis* is currently scored as unknown for this character.
-
-> - This character is only present in *Romundina* and *Kolymaspis*.
-
+> - Cutaneous sensory organs on the skull roof posterior to the orbits are present only in *Romundina* and *Kolymaspis*. A much smaller cutaneous sensory organ was described in a similar position in *Brindabellaspis* (Young, 1980). However, these structures are variably developed and are no wider than the sensory line canals. King et al. (2017) noted that, because the sensory lines in *Brindabellaspis* are variably developed as canals or grooves, it is unclear whether these supposed cutaneous sensory organs are distinct structures or merely continuations of the sensory lines. Accordingly, this character is scored as unknown in *Brindabellaspis*. A cluster of cutaneous sensory organ pits was also labelled in the posterior region of the skull roof in *Eurycaraspis* (Liu, 1991). Because these pits occur as a cluster in an unusual position, King et al. (2017) also scored this character as unknown in *Eurycaraspis*.
 > - **Character 83 in "early gnathostome phylogeny github".**
 
 245.  Ethmoid commissure: absent (0); present (1).
