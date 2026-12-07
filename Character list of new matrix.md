@@ -1210,12 +1210,17 @@ yes, as are taxa with dorsal nostrils.
 > Dennis and Miles (1979a), Character 22; Carr (1991), Character 68; Lelièvre (1995), character 28; Carr and Hlavin (2010), Character 68; Rücklin *et al*. (2015), Character 68; Zhu Y *et al*. (2016), Character 68; Jobbins *et al*. (2022, 2024), Character 68; Xue *et al*. (2025), Character 132.
 
 > -  **Character 274 in "early gnathostome phylogeny github".**
+> - In taxa lacking an anterior supragnathal plate, this character is scored as inapplicable. In eubrachythoracids, such as **Coccosteus*, *Dunkleosteus*, and *Heintzichthys*, the anterior supragnathal plate bears a posterior process contact with the posterior supragnathal plate. By contrast, in nonbrachythoracid placoderms, including basally branching arthrodires, phyllolepids, and *Romundina*, the posterior process is absent. 
 
 224.  Dorsal process of the anterior supragnathal plate forms an open ring: ring open, measured as greater than 90° (0); ring forms a ~90° angle (1); ring closed, measured angle less than 90° (2).
 > Lelièvre *et al*. (1981), Character 4; Carr (1991), Character 69; Carr and Hlavin (2010), Character 69; Rücklin *et al*. (2015), Character 69; Zhu Y *et al*. (2016), Character 69; Jobbins *et al*. (2022, 2024), Character 69;  Xue *et al*. (2025), Character 133.
 
+> - This character describes variation in the angle formed by the dorsal process of the anterior supragnathal plate. In some dunkleosteioids, such as *Eastmanosteus* and *Dunkleosteus*, the dorsal process forms an approximately 90° angle. By contrast, in other brachythoracids bearing a dorsal process, including coccosteomorphs and most aspinothoracid arthrodires, the angle is greater than 90°. A peculiar condition occurs in *Bungartius*, in which the dorsal process forms a closed ring with an angle of less than 90°.
+
 225.  Lateral face of anterior supragnathal with an occlusal shelf posterior to the lateral cusp: absent (0); present (1).
 > Carr and Hlavin (2010), Character 88; Rücklin *et al*. (2015), Character 88; Zhu Y *et al*. (2016), Character 88; Jobbins *et al*. (2022, 2024), Character 88;  Xue *et al*. (2025), Character 141.
+
+> - In some aspinothoracid arthrodires, including *Hadrosteus*, *Dinichthys*, *Gorgonichthys*, *Heintzichthys*, and *Bungartius*, the lateral surface of the anterior supragnathal plate bears an occlusal shelf posterior to the lateral cusp. By contrast, the occlusal shelf is absent in other placoderms possessing an anterior supragnathal plate.
 
 226.  Posterior supragnathal with vertical pipe-like ridges: (0) absent; (1) present.
 > King et al. (2017), Character 373; Castiello (2018), Character 362; Zhu Y. et al. (2022), Character 248; Brazeau et al. (2023), Character 378; Cui et al. (2023), Character 248; Trinajstic et al. (2019), character 6.
@@ -1226,16 +1231,22 @@ yes, as are taxa with dorsal nostrils.
 227.  Posterior supragnathal plate with a dorsal proces: absent (0); large (1); small (2).
 > Dennis and Miles (1979a), Character 22; Carr (1991), Character 70; Carr and Hlavin (2010), Character 70; Rücklin *et al*. (2015), Character 70; Zhu Y *et al*. (2016), Character 70; Jobbins *et al*. (2022, 2024), Character 70;  Xue *et al*. (2025), Character 134.
 
->  -  Lelièvre *et al.* (1987): A monophyletic group includes Pachyosteus, Rhinosteus, and Melanosteus. The synapomorphy retained is the loss of the dorsal process of the posterior superognathal plate (Character 10, Fig. 6).
+>  - In most eubrachythoracid arthrodires, including coccosteomorphs, dunkleosteioids, and most aspinothoracid arthrodires, the posterior supragnathal plate bears a well-developed dorsal process. In some aspinothoracid arthrodires, including *Hadrosteus* and *Titanichthys*, this process is relatively small. By contrast, the dorsal process is absent in some selenosteids, including *Pachyosteus*, *Rhinosteus*, and *Melanosteus*. Lelièvre et al. (1987) regarded the loss of this process as a synapomorphy of these three genera. In other placoderms, the dorsal process of the posterior supragnathal plate is also absent.
 
 228.  Upper tooth plates have an anterior dorsal process (state 2 is here defined as when the dorsal process is more than twice the height of the median height of the tooth plate): (0) absent; (1) present short and thick; (2) present high.
 > Modified from character 13 of Johnson and Elliott (1996); Trinajstic et al. (2019), character 10.
 
+> - In ptyctodontids, the upper tooth plates bear an anterior dorsal process, which is absent in other placoderms. Among ptyctodontids, *Rhamphodopsis*, *Denisonodus*, and *Campbellodus* possess a tall anterior dorsal process. By contrast, in other ptyctodontids, this process is short and thick.
+
 229.  Width/length ratio for the parasphenoid pre- and posthypophysial shelf: prehypophysial shelf width greater than length, posthypophysial shelf width greater than length (0); prehypophysial shelf width less than length, posthypophysial shelf width greater than length (1); prehypophyial shelf width greater than length, posthypopysial shelf width less than length (2); pehypophysial shelf width less than length, posthyophysial shelf width less than length (3).
 > Carr (1991), Character 71; Carr and Hlavin (2010), Character 71; Rücklin *et al*. (2015), Character 71; Zhu Y *et al*. (2016), Character 71; Jobbins *et al*. (2022, 2024), Character 71;  Xue *et al*. (2025), Character 135.
 
+> - This character describes variation in the overall shape of the parasphenoid among placoderms. In *Incisoscutum*, *Compagopiscis*, *Eastmanosteus*, *Trematosteus*, *Bullerichthys*, *Pachyosteus*, *Melanosteus*, *Buchanosteus*, and *Parabuchanosteus*, the parasphenoid bears a narrow prehypophysial shelf and a broad posthypophysial shelf. In *Bruntonichthys*, *Gymnotrachelus*, and *Latocamurus*, both the prehypophysial and posthypophysial shelves are narrow. By contrast, in other arthrodires, such as *Kujdanowiaspis*, *Mulgaspis*, and *Dicksonosteus*, both shelves are broad. A similar condition to that of the first group is present in phyllolepids, such as *Austrophyllolepis* and *Cowralepis*, in which the parasphenoid also bears a narrow prehypophysial shelf and a broad posthypophysial shelf.
+
 230.  Parasphenoid posterolateral process: absent (0); present (1).
 > Gardiner and Miles (1990), Character 22.36; Carr (1991), Character 72; Carr and Hlavin (2010), Character 72; Rücklin *et al*. (2015), Character 72; Zhu Y *et al*. (2016), Character 72; Jobbins *et al*. (2022, 2024), Character 72; Xue *et al*. (2025), Character 136.
+
+> - In some brachythoracids, such as *Torosteus*, *McNamaraspis*, *Eastmanosteus*, *Dunkleosteus*, *Heintzichthys*, and *Bullerichthys*, the parasphenoid bears well-developed posterolateral processes. By contrast, these processes are absent in other placoderms possessing a parasphenoid.
 
 231.  Median hypophysial vein foramen: absent (0); present (1).
 > Gardiner and Miles (1990), Character 22.7; Carr (1991), Character 73; Carr and Hlavin (2010), Character 73; Rücklin *et al*. (2015), Character 73; Zhu Y *et al*. (2016), Character 73; Jobbins *et al*. (2022, 2024), Character 73; Xue *et al*. (2025), Character 137.
