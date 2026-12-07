@@ -1171,12 +1171,12 @@ yes, as are taxa with dorsal nostrils.
 216.  Tritural lower tooth plates: (0) present; (1) absent.
 > Trinajstic et al. (2019), character 11.
 
-> The tritural lower tooth plate is present in some ptyctondonts, including *Ptyctodopsis*, *Denisonodus*, *Campbellodus*, and *Materpiscis*. 
+> - The tritural lower tooth plate is present in some ptyctondonts, including *Ptyctodopsis*, *Denisonodus*, *Campbellodus*, and *Materpiscis*. 
 
 217.  Ventral process on the lower tooth plate: (0) absent; (1) present.
 > Trinajstic et al. (2019), character 27.
 
-> The ventral process of lower tooth plate is present in some ptyctondonts, including *Ctenurella*, *Austroptyctodu*, *Kimbryanodus*, and *Meeksiella*.
+> - The ventral process of lower tooth plate is present in some ptyctondonts, including *Ctenurella*, *Austroptyctodu*, *Kimbryanodus*, and *Meeksiella*.
 
 218.  Pair of tooth plates (anterior supragnathals or vomers) on ethmoidal plate: (0) absent; (1) present.
 > Giles et al. (2015), Character 91; Choo et al. (2017), Character 287; King et al. (2017), Character 367; Castiello (2018), Character 357; Zhu Y. et al. (2022), Character 274; Andreev et al. (2022), Character 91; Brazeau et al. (2023), Character 372. Cui et al. (2023), Character 274.
@@ -1194,15 +1194,17 @@ yes, as are taxa with dorsal nostrils.
 > Long et al. (2015), Character 257; Choo et al. (2017), Character 249; Castiello (2018), Character 354. King et al. (2017), Character 364; Zhu Y. et al. (2022), Character 247; Brazeau et al. (2023), Character 369; Cui et al. (2023), Character 247; Trinajstic et al. (2019), character 6.
 
 >  - **Character 243 in "early gnathostome phylogeny github".**
->  - This character described the morphology of supragnathal plate in ptyctodontids. 
+>  - This character described the morphology of supragnathal plate in ptyctodontids. The deep, high supragnathal bone with durophagous occlusal surface is a synapomorphy of ptyctodontids.
 
 221.  Anterior supragnathal cusps: none (0); lateral (1); lateral and anterior (2).
 > Carr (1991), Character 66; Lelièvre (1995), character 29, modified; Carr and Hlavin (2010), Character 66; Rücklin *et al*. (2015), Character 66; Zhu Y *et al*. (2016), Character 66; Jobbins *et al*. (2022, 2024), Character 66; Xue *et al*. (2025), Character 130.
 
-> - Lelièvre (1995): "Teeth" developed on the occlusal surface of the anterior superognathal:absent (0); present on anterior margin (1); present on anterior and lateral margins (2). 
+> - In taxa lacking an anterior supragnathal plate, this character is scored as inapplicable. Carr (1991) originally introduced this character to describe variation in the morphology of the anterior supragnathal plate among brachythoracids. In dunkleosteioids, such as *Dunkleosteus*, *Kiangyousteus*, and *Elmosteus*, the anterior supragnathal plate bears a well-developed cusp formed by both the lateral and anterior laminae. In some aspinothoracid arthrodires, such as *Gorgonichthys*, *Heintzichthys*, and *Dinichthys*, the cusp is small and formed only by the lateral lamina. By contrast, in other placoderms, including coccosteomorphs, basally branching arthrodires, and *Romundina*, the cusp of the anterior supragnathal plate is absent.
 
 222.  Anterior supragnathal plate with an enclosed lateral face: absent (0); present (1).
-> Carr (1991), Character 67 Carr and Hlavin (2010), Character 67; Rücklin *et al*. (2015), Character 67; Zhu Y *et al*. (2016), Character 67; Jobbins *et al*. (2022, 2024), Character 67; Xue *et al*. (2025), Character 131.
+> Carr (1991), Character 67; Carr and Hlavin (2010), Character 67; Rücklin *et al*. (2015), Character 67; Zhu Y *et al*. (2016), Character 67; Jobbins *et al*. (2022, 2024), Character 67; Xue *et al*. (2025), Character 131.
+
+> -  In taxa lacking an anterior supragnathal plate, this character is scored as inapplicable. This character describes the condition in some aspinothoracid arthrodires, including *Gorgonichthys*, *Heintzichthys*, *Hadrosteus*, and *Dinichthys*, in which the anterior supragnathal plate bears a well-developed, thin lateral lamina that is continuous with the posterior process. By contrast, in other placoderms, this thin lateral lamina is either absent or does not extend continuously into the posterior process.
 
 223.  Anterior supragnathal plate with a dorsal process: absent (0); present (1).
 > Dennis and Miles (1979a), Character 22; Carr (1991), Character 68; Lelièvre (1995), character 28; Carr and Hlavin (2010), Character 68; Rücklin *et al*. (2015), Character 68; Zhu Y *et al*. (2016), Character 68; Jobbins *et al*. (2022, 2024), Character 68; Xue *et al*. (2025), Character 132.
