@@ -1331,36 +1331,39 @@ yes, as are taxa with dorsal nostrils.
 > Castiello (2018), Character 311; Zhu Y. et al. (2022), Character 168; Brazeau et al. (2023), Character 325. Cui et al. (2023), Character 168.
 
 > - **Character 164 in "early gnathostome phylogeny github".**
-> - Ethmoid commissure is present in antiarchs, acanthoracids, and *Brindabellaspis*.
+> - Ethmoid commissure is present on the premedian plate of antiarchs, acanthoracids, and *Brindabellaspis*. By contarst, in other placoderms, the ethmoid commissure is absent.
 
 246.  Supraorbital sensory canals/grooves: absent (0); present (1).
 > King et al. (2017), Character 307; Castiello (2018), Character 299; Zhu Y. et al. (2022), Character 175; Brazeau et al. (2023), Character 312. Cui et al. (2023), Character 175.
 
 > - **Character 171 in "early gnathostome phylogeny github".**
-> - The supraorbital sensory canal is absent in maxillate placoderms, such as *Qilinyu*, *Entelognathus*, and *Bianchengichthys*.
+> - The supraorbital sensory canals are widely present among placoderms, including acanthothoracids, petalichthyids, arthrodires, phyllolepids, and ptyctodontids. By contrast, they are absent in maxillate placoderms, such as *Qilinyu*, *Entelognathus*, and *Bianchengichthys*, and derived antiarchs, such as *Bothriolepis*, *Asterolepis*, and *Yangfanyu*.
 
 247.  Supraorbital sensory canals/grooves: separate (0); meet posteriorly (1).
-> Dupret *et al*. (2009, 2017), Character 15; Zhu *et al*. (2010), Character 15; Xue *et al*. (2025), Character 158.
+> Dupret et al. (2004), Character 13; Dupret *et al*. (2009, 2017), Character 15; Zhu *et al*. (2010), Character 15; Xue *et al*. (2025), Character 158.
+
+> - This character is applicable only to taxa bearing supraorbital sensory grooves. Dupret et al. (2004) introduced this character to describe the condition in *Actinolepis*, in which the supraorbital sensory grooves meet posteriorly on the radiating centre of the fused preorbital plates. A similar condition is also present in other placoderms, although the point of posterior convergence differs among taxa. In wuttagoonaspids, ptyctodontids, and some petalichthyids, the supraorbital sensory grooves meet posteriorly on the nuchal plate. In some acanthothoracids, including *Radotina* and *Sudaspis*, the grooves meet posteriorly between the small tesserae. In *Austrophyllolepis*, the supraorbital sensory grooves meet posteriorly on the centronuchal plate.  
 
 248.  Supraorbital canals/grooves extending posteriorly onto central plate: absent (0); present (1).
 > Carr (1991), Character 84; Carr and Hlavin (2010), Character 84; Rücklin *et al*. (2015), Character 84; Zhu Y *et al*. (2016), Character 84; Jobbins *et al*. (2022, 2024), Character 84; Xue *et al*. (2025), Character 155.
 
-> This character is defined by the supraorbital canal being restricted to the preorbital plate.
+> - This character is applicable only to taxa bearing supraorbital sensory grooves. In most brachythoracids and groenlandaspidids, the supraorbital sensory grooves extend posteriorly onto the central plate. A similar condition is also present in phyllolepids, in which the supraorbital sensory grooves extend posteriorly onto the centronuchal plate. By contrast, in other placoderms, the supraorbital sensory grooves do not extend onto the central plate.
 
 249.  Supraorbital canals/grooves extending posteriorly onto nuchal plate: absent (0); present (1).
-> Xue *et al.* (2025, in pre), Character 190.
+> (New Character)
+
+> - This character is applicable only to taxa bearing supraorbital sensory grooves. In wuttagoonaspids, antarctaspids, ptyctodonts, and *Arabosteus*, the supraorbital sensory grooves extend posteior onto the nuchal plate.
 
 250.  Supraorbital sensory canals/grooves extending to the rostral plate: absent (0); present (1).
 > Lelièvre (1995), Character 43.
 
-251.  Posteriorly converging supraorbital canals: (0) absent; (1) present.
-> Zhu Y. *et al.* (2022), Character 179. Cui *et al.* (2023), Character 179.
-> - **Character 175 in "early gnathostome phylogeny github".** 
+> - This charater is originally described the condition in *Maideria*, in which the supraorbital sensory groove anterior extending to the rostral plate. A similar condition is also present in *Mulgaspis*, *Yujiangolepis*, and *Panjiangosteus*.
 
 251.  Supraorbital canals/grooves and posterior pitlines convergence: absent (0); converge without contact (1); converge with contact (2).
 > Long et al. (2015), Character 256; Choo et al. (2017), Character 248; King et al. (2017), Character 300; Castiello (2018), Character 291; Zhu Y. et al. (2022), Character 180; Brazeau et al. (2023), Character 305. Cui et al. (2023), Character 180; Trinajstic et al. (2019), character 1.
 
 > - **Character 176 in "early gnathostome phylogeny github".**
+> - This character describes variation in the relationship between the supraorbital sensory canals and the posterior pit-lines. In most arthrodires and acanthothoracids, the posterior pit-line comprises two segments positioned on the central and paranuchal plates. In these taxa, the supraorbital sensory canals do not converge with the posterior pit-lines. By contrast, in some antarctaspids, petalichthyids, ptyctodontids, and *Brindabellaspis*, the supraorbital sensory canals and posterior pit-lines converge towards the radiating centre of the nuchal plate. In some petalichthyids, such as *Quasipetalichthys*, *Sinopetalichthys*, and *Macropetalichthys*, the supraorbital sensory canals continue into the posterior pit-lines. A similar condition is also present in ptyctodontids. By contrast, in antarctaspids and some petalichthyids, the supraorbital sensory canals and posterior pit-lines converge towards the radiating centre but do not contact each other.
 
 252.  Supraorbital canal/groove joins infraorbital canal: absent (0); present (1).
 > Modified from King et al. (2017), Character 322; Castiello (2018), Character 314; Zhu Y. et al. (2022), Character 200; Brazeau et al. (2023), Character 327. Cui et al. (2023), Character 200.
