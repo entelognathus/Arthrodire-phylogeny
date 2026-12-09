@@ -1410,41 +1410,38 @@ yes, as are taxa with dorsal nostrils.
 260.  Profundus sensory line: absent (0); present (1).
 > Modified from Johnson *et al*. (2000), Character 12.
 
-> - Johnson *et al*. (2000): "A short segment of the profundus sensory line on the anterior part of the preorbital has been recorded in *Heightingtonaspis anglica* and *Kujdanowiaspis* sp. (White, 1969; Denison, 1958, 1978)."
+> - The profundus sensory line is widely present among basally branching arthrodires, such as *Kujdanowiaspis*, *Bryantolepis*, and *Simblaspis*. A similar condition is also present in some ptyctodontids, such as *Austroptyctodus* and *Campbellodus*, in which the profundus sensory line is present on both the preorbital and postorbital plates. In the acanthothoracid *Palaeacanthaspis*, the postorbital plate bears a small sensory groove, which Dupret et al. (2021) interpreted as a profundus sensory canal. Here, we follow their interpretation.
 
 261.  Position of profundus sensory line: on preorbital (0); on postorbital (1), on both postorbital and preorbital plates (2). 
 > Modified from Johnson *et al*. (2000), Character 22.
 
-> - Character 260 is contingent on Character 259.
-> - The profundus sensory canal of *Bryantolepis* extends from the preorbital plate to the postorbital plate. 
-
-> Johnson *et al*. (2000): "In *Bryantolepis brachycephala* the profundus sensory line is present as a continuous line from the central sensory line on the postorbital to the centre of the preorbital terminating near the supraorbital sensory line (Denison, 1958)."
+> - This character is applicable only to taxa possessing the profundus sensory canal. In most basally branching arthrodires, such as *Bollandaspis*, *Bryantolepis*, *Simblaspis*, *Kujdanowiaspis*, and *Heintzosteus*, the profundus sensory groove is present on both the preorbital and postorbital plates. By contrast, in *Cuanyu*, *Szelepis*, and *Aleosteus*, the profundus sensory canal is present only on the postorbital plate. A peculiar condition occurs in *Heightingtonaspis*, in which the profundus sensory canal is present only on the preorbital plate. 
 
 262.  Profundus sensory line connecting with the infraorbital sensory line: absent (0); present (1).
 > Modified from Johnson *et al*. (2000), Character 24.
 
-> - Character 261 is contingent on Character 259.
-> - In *Kujdanowisaspis podolica*, the short profundus sensory line is not connecting with the optic branch of infraorbital or central sensory lines.
-> Johnson *et al*. (2000): "A small segment of the profundus sensory line branches off the intersection of the central sensory line and the infraorbital sensory line (postorbital branch) in *Aleosteus eganensis*, an arrangement not recorded in any other actinolepid."
+> - This character is applicable only to taxa possessing the profundus sensory canal. In *Cuanyu*, *Szelepis*, *Aleosteus*, *Bryantolepis*, and *Phlyctaenius*, the profundus sensory canal is continuous with the infraorbital sensory canal. By contrast, in other basally branching arthrodires, such as *Kujdanowiaspis*, *Erikaspis*, and *Bollandaspis*, the profundus sensory canal is separate from the infraorbital sensory canal.
+
 
 263.  Condition of profundus sensory line on preorbital and postorbital plates: disconnected segments (0), a continuous line (1).
 > Modified from Johnson *et al*. (2000), Character 23.
 
-> - Character 262 is contingent on Character 260.
-> - Johnson *et al*. (2000): "This character is known only in *Simblaspis cachensis* (Denison, 1958)."
+> - This character is applicable only to taxa possessing the profundus sensory canal. In *Pageauaspis*, *Simblaspis*, and *Heintzosteus*, the profundus sensory canal comprises several small, disconnected segments. By contrast, in other basally branching arthrodires, it forms a continuous line.
 
 264.  Middle pit-line: absent (0); present (1).
-> - The middle pit-line is present in most arthrodires, some acanthothoracids (e.g. *Romundina stellina* and *Kolymaspis siberica*) and petalichthyids (e.g. *Dindongpetalichthys* and *Quasipetalichthys*), and a few ptyctodontids (e.g. *Rhampbodopis threiplandi*).
+> (New Character)
 
-> - In arthrodires, the middle pit-line is always positioned on the center of the central plate, except *Potangosteus* and wuttagoonaspids, in which the middle pit-line extends from the center of the postorbital plate to the nuchal plate.
-
-> - In the Dunkleosteidae, the middle pit-line is absent, such as in *Gorgonichthys* (Dunkle and Bungart, 1940), *Dunkleosteus* (Heintz, 1932), and *Heterosteus ingens*. The middle pit-line is present in the majority of arthrodires, such as in *Kujdanowiaspis* and *Coccosteus*.
+> - The middle pit-line is present in most arthrodires, some acanthothoracids (e.g. *Romundina stellina* and *Kolymaspis siberica*) and petalichthyids (e.g. *Dindongpetalichthys* and *Quasipetalichthys*), and a few ptyctodontids (e.g. *Rhampbodopis threiplandi*).  In arthrodires, the middle pit-line is always positioned on the center of the central plate, except *Potangosteus* and wuttagoonaspids, in which the middle pit-line extends from the center of the postorbital plate to the nuchal plate.  In the Dunkleosteidae, the middle pit-line is absent, such as in *Gorgonichthys* (Dunkle and Bungart, 1940), *Dunkleosteus* (Heintz, 1932), and *Heterosteus ingens*. The middle pit-line is present in the majority of arthrodires, such as in *Kujdanowiaspis* and *Coccosteus*.
 
 265.  Long middle pit-line converging towards the ossification center of nuchal plate: absent (0); present (1).
- >  Zhu *et al.*(2010), Character 66.
+>  Zhu *et al.*(2010), Character 66.
+
+> - Zhu et al. (2010) introduced this character to describe the condition in *Eurycaraspis*, *Potangaspis*, and wuttagoonaspids, in which the middle pit-line is elongated and converges towards the ossification centre of the nuchal plate. However, based on the morphology of the wuttagoonaspid *Yiminosteus*, the so-called nuchal plate in wuttagoonaspids can be interpreted as a compound plate formed by the fusion of the central and nuchal plates. Accordingly, the middle pit-line in wuttagoonaspids does not actually extend onto the nuchal plate. Therefore, this character is coded as absent in wuttagoonaspids in the present matrix. The condition in *Eurycaraspis* differs from that in *Potangaspis*. In *Eurycaraspis*, the middle pit-line extends from the central plate onto the nuchal plate, whereas in *Potangaspis*, it extends from the postorbital plate onto the nuchal plate. *Notopetalichthys* displays a condition similar to that of *Eurycaraspis*, in which the middle pit-line extends from the central plate onto the nuchal plate.
 
 266.  Posterior pit line: absent (0); present (1).
-> - In some clades of Brachythoraci, the posterior pit line is absent, such as in the *Homosteus sulcatus*, *Heterosteus ingens*, *Tafilalichthys lavocati* and *Enseosteus jaekeli*.
+>  (New Character)
+
+> - The posterior pit-line is widely present among placoderms. By contrast, it is absent in some brachythoracid taxa, including *Homosteus sulcatus*, *Heterosteus ingens*, *Tafilalichthys lavocati*, and *Enseosteus jaekeli*.
 
 267.  Number of posterior pit lines: two pairs (0); one pair (1).
 > Dupret *et al*. (2009, 2017), Character 29; Zhu *et al*. (2010), Character 29; Xue *et al*. (2025), Character 161.
