@@ -1369,18 +1369,23 @@ yes, as are taxa with dorsal nostrils.
 > Modified from King et al. (2017), Character 322; Castiello (2018), Character 314; Zhu Y. et al. (2022), Character 200; Brazeau et al. (2023), Character 327. Cui et al. (2023), Character 200.
 
 >  - **Character 196 in "early gnathostome phylogeny github".**
->  - This character is only present in *Wuttagoonaspis*.
+>  - In *Wuttagoonaspis*, the supraorbital sensory canal extends anteriorly beyond the postnasal plate, where it joins the infraorbital canal. This character may represent a synapomorphy of wuttagoonaspids.
 
 253.  Course of supraorbital canal: (0) straight; (1) lyre-shaped.
-> - State 1 is present in some antarctaspids and wuttagoonaspids.
+> Zhu et al. (2009, Character 110), and references therein; Zhu et al. (2013), Character 188; Choo et al. (2017), Character 193; King et al. (2017), Character 291; Castiello (2018), Character 283; Zhu Y. et al. (2022), Character 177; Brazeau et al. (2023), Character 296. Cui et al. (2023), Character 177; Lu et al. (2026), Character 173; Zhu Y. et al. (2026), Character 173.
+
+>  - **Character 173 in "early gnathostome phylogeny github".**
+> - In some antarctaspids and wuttagoonaspids, the anterior end of the supraorbital sensory groove is strongly inflected laterally, forming a lyre-shaped configuration. Dupret et al. (2009) referred to this inflected portion as the rostral sensory groove in *Wuttagoonaspis*. A similar course of the sensory groove is also present in some sarcopterygians, such as *Achoania*.
 
 254.  Supraorbit sensory canal extends to postpineal plate: (0) absent; (1) present.
-> - State 1 is present in acanthoracids.
+> (New Character).
+
+> - This character is applicable only to taxa possessing a postpineal plate. In *Romundina*, the supraorbital sensory canal is positioned on the postpineal plate. A similar condition is present in some antiarchs, including *Chuchinolepis*, *Minicrania*, and *Heteroyunnanolepis*, although the canal is relatively short in these taxa.
 
 255.  Central sensory canal/groove: absent (0); present (1).
 > Dupret *et al*. (2009), Character 31; Dupret *et al*. (2017), Character 31; Zhu *et al*. (2010), Character 31; Xue *et al*. (2025), Character 163.
 
->  - **Character 170 in "early gnathostome phylogeny github".**
+>  -The central sensory canal is present in some antiarchs, acanthothoracids, phyllolepids, and most arthrodires. By contrast, it is absent in ptyctodontids, petalichthyids, and most antiarchs. In some basally branching arthrodires, including *Cuanyu* and *Szelepis*, the central plate is absent.
 
 256.   Central sensory canals/grooves: separate (0); meet posteriorly (1).
 >  Gardiner and Miles (1994), Character 40.
