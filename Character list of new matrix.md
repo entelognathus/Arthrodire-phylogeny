@@ -1385,20 +1385,27 @@ yes, as are taxa with dorsal nostrils.
 255.  Central sensory canal/groove: absent (0); present (1).
 > Dupret *et al*. (2009), Character 31; Dupret *et al*. (2017), Character 31; Zhu *et al*. (2010), Character 31; Xue *et al*. (2025), Character 163.
 
->  -The central sensory canal is present in some antiarchs, acanthothoracids, phyllolepids, and most arthrodires. By contrast, it is absent in ptyctodontids, petalichthyids, and most antiarchs. In some basally branching arthrodires, including *Cuanyu* and *Szelepis*, the central plate is absent.
+> - The central sensory canal is present in some antiarchs, acanthothoracids, phyllolepids, and most arthrodires. By contrast, it is absent in ptyctodontids, petalichthyids, and most antiarchs. In some basally branching arthrodires, including *Cuanyu* and *Szelepis*, the central plate is absent.
 
 256.   Central sensory canals/grooves: separate (0); meet posteriorly (1).
 >  Gardiner and Miles (1994), Character 40.
-> - Central sensory canals meet posterioly on central plates in *Watsonosteus* and *Dickosteus*.
+
+> - This character describes the condition in some coccosteomorph arthrodires, such as *Watsonosteus*, *Dickosteus*, and *Coccosteus*, in which the paired central sensory canals meet posteriorly on the central plate. A similar condition is also present in the aspinothoracid arthrodire *Draconichthys*. By contrast, in other placoderms, the paired central sensory canals remain separate.
 
 257.  Central sensory canals/grooves leaves postorbital plate until radiation center of central plates: no (0); yes (1).
 > Johnson *et al*. (2000), Character 11; Dupret *et al*. (2009, 2017), Character 28; Zhu *et al*. (2010), Character 28; Xue *et al*. (2025), Character 160.
 
+> - Johnson et al. (2000) originally introduced this character to describe the condition in *Proaethaspis*, in which the central sensory canal is restricted to the postorbital plate. A similar condition is also present in some aspinothoracid arthrodires, including *Bungartius*, *Hlavinichthys*, and *Paramylostoma*. In antarctaspids, the central sensory canal leaves the postorbital plate and extends posteriorly towards the radiating centre of the nuchal plate, without passing through the central plate. In *Radotina*, the central sensory canal extends between the small tesserae but does not reach the central plate. By contrast, in other placoderms, including phyllolepids and most arthrodires, the central sensory canal extends from the postorbital plate to the radiating centre of the central plate.
+
 258.  Central canal canal/groove meets supraorbital groove: absent (0); present (1).
 > Carr (1991), Character 76; Carr and Hlavin (2010), Character 76; Rücklin *et al*. (2015), Character 76; Zhu Y *et al*. (2016), Character 76; Jobbins *et al*. (2022, 2024), Character 76; Xue *et al*. (2025), Character 147.
 
+> - This character describes the condition in some coccosteomorph arthrodires, including *Dickosteus*, *Watsonosteus*, and *Incisoscutum*, in which the central sensory canal meets the supraorbital sensory canal on the central plate. A similar condition is also present in *Draconichthys* and *Kendrichthys*.
+
 259.  Central sensory canal/groove converging towards the ossificarion center of nuchal plate: absent (0); present (1).
-> Xue *et al.* (2025, in pre), character 192.
+> (New Character).
+
+> - In antarctaspids, such as *Panjiangosteus*, *Yujiangosteus*, and *Potangaspis*, the central sensory canal converges towards the ossification centre of the nuchal plate. By contrast, in other arthrodires, the central sensory canal extends towards the ossification centre of the central plate. A similar condition is also present in the antiarch *Microbrachius*, in which the central sensory canal extends from the lateral plate towards the ossification centre of the nuchal plate. Miles (1973) described a specimen of *Baringaspis* in which the central sensory canal extends through the central plate towards the ossification centre of the nuchal plate. However, this condition is not observed in other specimens of *Baringaspis*, in which the central sensory canal does not extend onto the nuchal plate. 
 
 260.  Profundus sensory line: absent (0); present (1).
 > Modified from Johnson *et al*. (2000), Character 12.
