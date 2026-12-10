@@ -1463,9 +1463,14 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 > - This character describes the conditon in petalichthyids, ptyctodonts, antarctaspids, *Edgellaspis*, and *Brindabellaspis*, in which the posterior pit line coverging towards the ossification center of nuchal plate.
 
 270.  Orientation of the posterior pitline when supraorbital canals and posterior pitlines converge: posterior pitline extends horizontally (0); posterior pitline extends anteriorly (1); posterior pitline extends posteriorly (2).
+> (New Character)
+
+> - This character is applicable only to taxa in which the posterior pit line converges towards the ossification centre of the nuchal plate. In antarctaspids, ptyctodonts, and most petalichthyids, the posterior pit line extends anteriorly. However, some variation occurs among petalichthyids. In *Tianchia* and *Pampetalichthys*, the posterior pit line extends posteriorly, whereas in *Diandongpetalichthys*, *Eurycaraspis*, and *Guangxipetalichthys*, it extends horizontally.
 
 271.  Posterior pit line: separate (0); meet in midline of skull roof  (1).
 > Modified from Pan et al. (2015), Character 4.
+
+> - In ptyctodonts and most petalichthyids, the paired posterior pit lines converge at the ossification centre of the nuchal plate. By contrast, in other placoderms, the paired posterior pit lines remain separate.
 
 272.  Middle and posterior pit-lines on central plate (postparietal): (0) posteriorly situated; (1) mesially situated.
 > Zhu et al. (2009, Character 107), and references therein; Zhu et al. (2013), Character 185; Choo et al. (2017), Character 190; King et al. (2017), Character 288; Castiello (2018), Character 280; Zhu Y. et al. (2022), Character 165; Brazeau et al. (2023), Character 293. Cui et al. (2023), Character 165.
