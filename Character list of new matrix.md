@@ -1470,7 +1470,7 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 271.  Posterior pit line: separate (0); meet in midline of skull roof  (1).
 > Modified from Pan et al. (2015), Character 4.
 
-> - In ptyctodonts and most petalichthyids, the paired posterior pit lines converge at the ossification centre of the nuchal plate. By contrast, in other placoderms, the paired posterior pit lines remain separate.
+> - In ptyctodonts and most petalichthyids, the paired posterior pit lines meet at the ossification centre of the nuchal plate. By contrast, in other placoderms, the paired posterior pit lines remain separate.
 
 272.  Middle and posterior pit-lines on central plate (postparietal): (0) posteriorly situated; (1) mesially situated.
 > Zhu et al. (2009, Character 107), and references therein; Zhu et al. (2013), Character 185; Choo et al. (2017), Character 190; King et al. (2017), Character 288; Castiello (2018), Character 280; Zhu Y. et al. (2022), Character 165; Brazeau et al. (2023), Character 293. Cui et al. (2023), Character 165.
@@ -1482,30 +1482,30 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 
 >  - **Character 162 in "early gnathostome phylogeny github".**
 
->  - In *Gavinaspis*, the middle and posterior pit lines positioned close to the midline of centronuchal plate.
->  - Castiello (2018) changed Score to ? to 1 for *Eurycaraspis* (Liu, 1991).
+>  - Zhu et al. (2009) originally introduced this character to describe the condition in some osteichthyans, such as *Guiyu* and *Meemannia*, in which the middle and posterior pit lines are positioned close to the midline of the postparietal. In most placoderms, the middle and posterior pit lines are located in the central region of each central plate. A distinctive condition occurs in *Gavinaspis*, in which the middle and posterior pit lines are positioned close to the midline of the centronuchal plate. Castiello (2018) changed the coding for *Eurycaraspis* (Liu, 1991) from unknown (?) to state 1. However, in *Eurycaraspis*, both the middle and posterior pit lines are located in the central region of the central plate, although the middle pit line extends across the central and nuchal plates. Accordingly, we retain the coding of state 1 for *Eurycaraspis* in the present matrix.
 
 274.  Junction of posterior pitline and main lateral line: (0) far in front of posterior margin of skull roof; (1) close to posterior margin of skull roof.
 > Zhu et al. (2013), Character 166; Choo et al. (2017), Character 175; Zhu Y. et al. (2022), Character 167; Brazeau et al. (2023), Character 290. Cui et al. (2023), Character 167.
 
 >  - **Character 163 in "early gnathostome phylogeny github".**
->  - This character can be modified as ：Junction of posterior pitline and main lateral line: (0) far in front of posterior margin of skull roof or on anterior paranuchal plate for Petalichthyida; (1) close to posterior margin of skull roof.
+>  - This character is applicable only to taxa in which the posterior pit line connects with the main lateral line. In maxillate placoderms, acanthothoracids, and petalichthyids, the junction between the posterior pit line and the main lateral line is located on the anterior part of the paranuchal plate, well anterior to the posterior margin of the skull roof. A similar condition is also present in some basally branching arthrodires, such as *Actinolepis*, *Szelepis*, and *Cuanyu*, in which this junction is likewise located well anterior to the posterior margin of the skull roof. By contrast, in derived arthrodires, ptyctodontids, and phyllolepids, the junction is positioned close to the posterior margin of the skull roof.
 
 275.  Posterior pitline and postmarginal canal in contact: (0) absent; (1) present.
 > King et al. (2017), Character 321; Castiello (2018), Character 313; Zhu Y. et al. (2022), Character 199; Brazeau et al. (2023), Character 326. Cui et al. (2023), Character 199.
 
 > - **Character 195 in "early gnathostome phylogeny github".**
-> - This character is only present in *Entelognathus*.
+> - In *Entelognathus*, the posterior pit line is continuous with the postmarginal canal on the anterior part of the paranuchal plate. This condition represents an autapomorphy of *Entelognathus*.
 
 276.  Angle between the postorbital and otic branches of the infraorbital sensory line groove: open posteriorly (i.e. the formed angle is greater than 90°) (0); partially closed (i.e. the formed angle is between 45° and 90°) (1); closed (i.e. the formed angle is less than 45°) (2).
 > Lelièvre *et al*. (1987), Character 5, modified; Carr (1991), Character 75, modified; Carr and Hlavin (2010), Character 75; Rücklin *et al*. (2015), Character 75; Zhu Y *et al*. (2016), Character 75; Jobbins *et al*. (2022, 2024), Character 75; Xue *et al*. (2025), Character 146.
 
+> - This character describes variation in the angle between the postorbital and otic branches of the infraorbital sensory line groove in brachythoracids. In some aspinothoracid arthrodires, such as selenosteids, *Gymnotrachelus*, and *Bruntonichthys*, this angle is acute, measuring less than 45°. In incisoscutoids, such as *Harrytoombsia*, *McNamaraspis*, and *Latocamurus*, the angle is partially closed, measuring between 45° and 90°. By contrast, in basally branching arthrodires, petalichthyids, phyllolepids, acanthothoracids, and *Xiushanosteus*, the angle is open posteriorly and exceeds 90°. In *Entelognathus* and *Qilinyu*, the angle is also partially closed, measuring between 45° and 90°.
 > - Carr and Hlavin (2010): "Carr (1991) noted some uncertainty over whether the closure of the sensory angle (correlated with enlarged orbits) is plesiomorphic or independently derived among several groups within the Aspinothoracidi. Gardiner & Miles (1994) argued that selenosteids clearly share a condition of an angle less than 45° (a synapomorphy of the Selenosteidae, as noted by Lelièvre et al. 1987). However, Lelièvre et al. (1987), Carr (1991), and Gardiner & Miles (1994) concurred that Gy. hydei is the sister group of the Selenosteidae. In a redescription of Gy. hydei, Carr (1994) showed that the angle was smaller than 40°, and, based on other characters, placed this genus as a higher nested member within the Selenosteidae. Carr (1996) corroborated that placement of Gy. hydei within the Selenosteidae in an analysis of Selenosteus Dean, 1901a and Stenosteus Dean, 1901a."
  
 277.  Infraorbital and cephalic main lateral sensory lines run along mesial margin of the marginal plate: no (0); yes (1).
 > Lelièvre (1995), character 45, modified; Dupret *et al*. (2009, 2017), Character 16; Zhu *et al*. (2010), Character 16; Xue *et al*. (2025), Character 159.
 
-> - Lelièvre (1995): Position of the otic branch of the infraorbital sensory line on the marginal plate: near the lateral margin of the plate (0), near the medial  margin of the plate (1).
+> - This character describes the condition in some basally branching arthrodires, such as *Kujdanowiaspis*, *Erikaspis*, and *Baringaspis*, in which the main lateral line runs along the medial margin of the marginal plate. A similar condition is also present in *Romundina*. By contrast, in other placoderms, the main lateral line crosses the ossification centre of the marginal plate.
 
 > - **Character 188 in "early gnathostome phylogeny github".**
 
@@ -1514,13 +1514,17 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 
 > - **Character 168 in "early gnathostome phylogeny github".** 
 
+> - This character was originally introduced to describe the condition in some camuropiscids, in which the postmarginal canal is absent. The postmarginal canal is widely present among placoderms, although it may be absent in ptyctodonts. Among derived arthrodires, the postmarginal canal is absent not only in camuropiscids but also in some aspinothoracid arthrodires, such as *Kendrichthys*, *Brachyosteus*, and *Belosteus*. In some basally branching antiarchs, such as *Chuchinolepis*, *Yunnanolepis*, and *Phymolepis*, the postmarginal canal is present on the postmarginal plate. By contrast, in derived antiarchs, such as *Bothriolepis*, *Asterolepis*, and *Yangfanyu*, the postmarginal canal is absent.
+
 279.  Postmarginal line issued from main lateral line: (0) on marginal (supratemporal); (1) on anterior paranuchal (tabular).
 > Zhu et al. (2016), Character 349; Zhu Y. et al. (2021), Character 315; Zhu Y. et al. (2022), Character 173. Cui et al. (2023), Character 173.
 
 > - **Character 169 in "early gnathostome phylogeny github".**
-> - In *Arabosteus* and *Entelognathus*, postmarginal line branches off from the main lateral line on anterior paranuchal plate.
+> - In most placoderms, the junction between the postmarginal sensory canal and the main lateral line is located on the marginal plate. By contrast, in *Arabosteus* and *Entelognathus*, the postmarginal canal branches off from the main lateral line on the anterior paranuchal plate. In taxa in which the postmarginal sensory canal does not connect with the main lateral line, such as antiarchs, this character is scored as inapplicable.
 
 280.  Postmarginal canal extending to the postmarginal plate: present (0); absent (1).
+> (New Character)
+
 > - In most arthrodires, the postmarginal canal extends to the postmarginal plate, but in some taxa, such as *Baringaspis* and *Yujiangolepis*, the postmarginal canal is limited in the marginal plate.
 > - In those taxa the postmarginal plate or postmarginal canal is absent, this character is scored as 'not applicable'.  
 
