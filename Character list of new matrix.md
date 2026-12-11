@@ -1525,20 +1525,24 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 280.  Postmarginal canal extending to the postmarginal plate: present (0); absent (1).
 > (New Character)
 
-> - In most arthrodires, the postmarginal canal extends to the postmarginal plate, but in some taxa, such as *Baringaspis* and *Yujiangolepis*, the postmarginal canal is limited in the marginal plate.
-> - In those taxa the postmarginal plate or postmarginal canal is absent, this character is scored as 'not applicable'.  
+> - In those taxa the postmarginal plate or postmarginal canal is absent, this character is scored as 'not applicable'.  In most arthrodires, the postmarginal canal extends to the postmarginal plate, but in some taxa, such as *Baringaspis* and *Yujiangolepis*, the postmarginal canal is limited in the marginal plate. In maxillate plaocderms and antiarchs, the postmarginal canal extends on the postmarginal plate. 
 
 281.  Occipital cross commissure on the skull roof: absent (0); present (1). 
+> (New Character)
+
+> - **Character 175 in "early gnathostome phylogeny github".** Sensory line commissure across extrascapular bones (nuchal and paranuchal): (0) absent; (1) present.
+> - The occipital cross commissure on the skull roof is wideley present in placoderms, including antiarchs, ananthothroacids, most arthrodires, and basally branching petalichthyids. By contrast, in ptyctodontids, phyllolepids, and macropetalichthyids, the occipital cross commissure is absent on the skull roof. 
 
 282.  Occipital cross commissure: on both nuchal and paranuchal plates (0); only on paranuchal plates (1).
 > Lelièvre (1995), character 48, modified; Johnson *et al*. (2000), Characters 8 and 9, modified; Dupret *et al*. (2009), Character 36; Dupret *et al*. (2017), Character 36; Zhu *et al*. (2010), Character 36; Xue *et al*. (2025), Character 164.
 
-> - Lelièvre (1995): Orientation of the occipital cross-comissure: directed towards or reaching the nuchal plate (0), directed onto the nuchal gap, and extending on the extrascapular plates, if preserved (1); absent(0).
+> - This character is applicable only to taxa possessing an occipital cross commissure. In most placoderms, the occipital cross commissure is restricted to the paranuchal plate. By contrast, in some taxa belonging to different major placoderm clades, the occipital cross commissure extends across both the paranuchal and nuchal plates.
 
-> - **Character 175 in "early gnathostome phylogeny github".** Sensory line commissure across extrascapular bones (nuchal and paranuchal): (0) absent; (1) present.
 
 283.  Postsuborbital sensory line groove on suborbital plate: absent (0); present (1).
 > Lelièvre (1988), Character 1; Carr (1991), Character 81; Carr and Hlavin (2010), Character 81; Rücklin *et al*. (2015), Character 81; Zhu Y *et al*. (2016), Character 81; Jobbins *et al*. (2022), Character 81; Xue *et al*. (2025), Character 152.
+
+> - This character is applicable only to taxa possessing a suborbital plate. In basally branching brachythoracids, such as *Holonema*, *Parabuchanosteus*, and *Goodradigbeeon*, the postsuborbital sensory groove extends from the postsuborbital plate onto the suborbital plate. A similar condition is also present in *Tianchia* and *Diandongpetalichthys*. By contrast, the postsuborbital sensory groove is absent in other placoderms.
 
 284.  Angle between the suborbital and postorbital branches of the infraorbital sensory line groove (Lelièvre, 1984a): opened (0); closed, measured as less than 90° (1).
 > Carr (1991), Character 82, modified; Lelièvre (1995), Character 53;  Carr and Hlavin (2010), Character 82; Rücklin *et al*. (2015), Character 82; Zhu Y *et al*. (2016), Character 82; Jobbins *et al*. (2022, 2024), Character 82; Xue *et al*. (2025), Character 153.
@@ -1549,18 +1553,19 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 > Lelièvre (1984a); Carr (1991), Character 83; Lelièvre (1995), character 47; Carr and Hlavin (2010), Character 83; Rücklin *et al*. (2015), Character 83; Zhu Y *et al*. (2016), Character 83; Jobbins *et al*. (2022, 2024), Character 83; Xue *et al*. (2025), Character 154.
 
 > - **Character 181 in "early gnathostome phylogeny github".**
-> - In those taxa that the supraoral sensory groove is absent, this character is scored as ‘not applicable’.
+> - In taxa lacking a supraoral sensory groove, this character is scored as inapplicable. In most arthrodires, including basally branching arthrodires, coccosteomorphs, dunkleosteioids, and selenosteids, the supraoral sensory groove is continuous with the postorbital branch of the infraorbital sensory groove. A similar condition is also present in *Entelognathus* and *Romundina*. By contrast, in some basally branching brachythoracids and aspinothoracid arthrodires, such as *Buchanosteus*, *Homostius*, and *Titanichthys*, the postorbital branch of the infraorbital sensory groove is discontinuous with the supraoral sensory groove.
 
 286.  Cutaneous sensory organ on suborbital plate: (0) absent; (1) present.
 > King *et al*. (2016); King *et al*. (2017), Character 240; Castiello (2018), Character 240; Zhu Y. *et al*. (2022), Character 83; Brazeau *et al*. (2023), Character 245; Cui *et al*. (2023), Character 83; Fitzpatrick *et al*. (2024), character 124.
 
-> - Within arthrodires, cutaneous sensory organ pits are most commonly found on the suborbital and postsuborbital plates of eubrachythoracid arthrodires: the suborbital and postsuborbital plates of *Coccosteus* (Stensio 1963; Fig. 5B), *Watsonosteus* (Miles & Westoll 1962), *Goodradigbeeon* (White 1978), *Torosteus* (Gardiner & Miles 1990) and *Plourdosteus* (Ørvig 1960) and the postsuborbital plate of *Harrytoombsia* (Miles  &  Dennis  1979), *Mcnamaraspis* (Long 1995), *Simosteus* (Dennis & Miles 1982), *Compagopiscis* (Gardiner & Miles 1994), *Dickosteus* (Miles & Westoll 1962) and *Kimberleyichthys* (Dennis-Bryan & Miles 1983).
+> - In some derived arthrodires, such as *Coccosteus*, *Parabuchanosteus*, and *Groenlandaspis*, a cutaneous sensory organ is present on the suborbital plate. A similar condition is also present in *Tianchia*. By contrast, this sensory organ is absent in other placoderms.
 
 > - **Character 81 in "early gnathostome phylogeny github".**
 
 287.  Cutaneous sensory organ on postsuborbital plate: (0) absent; (1) present.
 > King *et al*. (2016); King *et al*. (2017), Character 241; Castiello (2018), Character 241; Zhu Y. *et al*. (2022), Character 84; Brazeau *et al*. (2023), Character 246; Cui *et al*. (2023), Character 84; Fitzpatrick *et al*. (2024), character 124.
 
+> - A cutaneous sensory organ on the postsuborbital plate is widely present among coccosteomorph arthrodires, such as *Coccosteus*, *Harrytoombsia*, and *Plourdosteus*. This sensory organ is also present on the postsuborbital plate in *Eastmanosteus calliaspis* and *Goodradigbeeon*.
 > - **Character 82 in "early gnathostome phylogeny github".**
 
 288.  Dorsolateral groove (for accessory line) on anterior dorsolateral plate: absent (0); present (1).
