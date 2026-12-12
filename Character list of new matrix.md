@@ -1571,30 +1571,43 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 288.  Dorsolateral groove (for accessory line) on anterior dorsolateral plate: absent (0); present (1).
 > Dupret *et al*. (2009), Character 46; Dupret *et al*. (2017), Character 46; Zhu *et al*. (2010), Character 46; Xue *et al*. (2025), Character 165.
 
+> - In some arthrodires, such as *Torosteus*, *Kujdanowiaspis*, and *Groenlandaspis*, a small sensory groove extends dorsally from the anterior end of the main lateral line on the anterior dorsolateral plate. This structure has previously been referred to as the dorsolateral groove or accessory line. A similar condition is also present in *Eurycaraspis* and *Austrophyllolepis ritchiei*. However, in *Eurycaraspis*, this sensory groove is considerably longer, whereas in *Austrophyllolepis ritchiei*, it connects with the dorsolateral groove on the median dorsal plate. By contrast, this sensory groove is absent in other placoderms.
+
 289.  Ventral groove of the main lateral line on the anterior dorsolateral plate: absent (0); present (1).
 > Carr (1991), Character 77; Carr and Hlavin (2010), Character 77; Rücklin *et al*. (2015), Character 77; Zhu Y *et al*. (2016), Character 77; Jobbins *et al*. (2022, 2023), Character 77; Xue *et al*. (2025), Character 148.
+
+> - In most coccosteomorph arthrodires, such as *Coccosteus*, *Harrytoombsia*, and *Plourdosteus*, the main lateral line comprises two branches extending horizontally and ventrally, respectively. The ventral branch of the main lateral line is also present in some basally branching brachythoracids, such as *Holonema* and *Buchanosteus*. By contrast, the ventral branch of the main lateral line on the anterior dorsolateral plate is absent in other placoderms.
 
 290.  Main lateral line groove on the posterior dorsolateral plate: absent 0); present (1).
 > Carr (1991), Character 79, modified; Lelièvre (1995), Character 50. Johnson *et al*. (2000), Character 15; Carr and Hlavin (2010), Character 79; Rücklin *et al*. (2015), Character 79; Zhu Y *et al*. (2016), Character 79; Jobbins *et al*. (2022, 2024), Character 79; Xue *et al*. (2025), Character 150.
 
+> - In those taxa that the posterior dorsolateral plate is absent this character is scored as inapplicable. In most placoderms, including anitarchs, acanthothroacids, petalichthyids, and basally branching arthrodires, the main lateral line extends from the anterior dorsolateral plate to the posterior dorsolateral plate. By contrast, in derived arthrodires, such as *Harrytoombsia*, *Heinztosteus*, *Millerostues*, the main lateral line is absent on the posterior dorsolateral plate. 
+
 291.  Dorsal groove of the main lateral line on the posterior dorsolateral plate: absent (0); present (1), distinguished from the main lateral line groove by its dorsal trajectory or its continuation onto the median dorsal plate.
 > Carr (1991), Character 78; Carr and Hlavin (2010), Character 78; Rücklin *et al*. (2015), Character 78; Zhu Y *et al*. (2016), Character 78; Jobbins *et al*. (2022, 2023), Character 78; Xue *et al*. (2025), Character 149.
 
+> - In some coccosteomorph arthrodires, such as *Coccosteus*, *Millerosteus*, and *Watsonosteus*, the main lateral line extends from the anterior dorsolateral plate across the posterior dorsolateral plate and continues dorsally onto the median dorsal plate, where it forms the dorsal groove of the main lateral line. By contrast, in some brachythoracids, such as *Brachyosteus dietrichi* and *Rolfosteus*, the dorsal groove on the posterior dorsolateral plate is discontinuous with both the horizontal branches of the main lateral line and the dorsal groove on the median dorsal plate. A similar condition is also present in the antiarch *Chuchinolepis*, although its dorsal groove is located close to the posterior margin of the posterior dorsolateral plate. A peculiar condition occurs in *Holonema*, in which the dorsolateral groove on the anterior dorsolateral plate extends posteriorly onto the posterior dorsolateral plate and connects with the dorsal groove on the median dorsal plate.
 > - **Character 598 in "early gnathostome phylogeny github**
 
 292.  Dorsal groove of the main lateral line on the median dorsal plate: absent (0); present (1).
 > Carr (1991), Character 80; Lelièvre (1995), Character 51; Carr and Hlavin (2010), Character 80; Rücklin *et al*. (2015), Character 80; Zhu Y *et al*. (2016), Character 80; Jobbins *et al*. (2022, 2024), Character 80; Xue *et al*. (2025), Character 151.
 
+> - In some coccosteomorph arthrodires and dunkleosteioids, the median dorsal plate bears a sensory groove that extends across the plate, parallel to its posterior margin. By contrast, this sensory groove is absent in other placoderms. In the antiarch *Microbrachius*, a pair of sensory grooves extends along the median dorsal crest from the anterior to the posterior median dorsal plate. However, these paired grooves are oriented perpendicular to the posterior margin of the median dorsal plate, rather than parallel to it as in arthrodires. Therefore, the grooves in *Microbrachius* are considered non-homologous to those in arthrodires, and this character is scored as unknown (?) in this taxon.
+
 293.  Anteroventral groove on the ventral surface of the interolateral plate: absent (0); present (1).
 > Zhu Y *et al*. (2016), Character 121; Xue *et al*. (2025), Character 100.
+
+> - In most arthrodires and some petalichthyids, including *Diandongpetalichthys*, *Eurycaraspis*, and *Tianchia*, the ventral surface of the interolateral plate bears a longitudinal groove. A similar sensory groove is also present in the maxillate placoderm *Bianchengichthys*. By contrast, the anteroventral groove is absent in phyllolepids, ptyctodontids, and some derived brachythoracids, such as *Camuropiscis*, *Dunkleosteus*, and *Heintzichthys*.
 
 294.  Ventral sensory canal on the anterior ventrolateral plate: absent (0), present (1).
 > Fitzpatrick *et al*. (2024), Character 131.
 
+> - In those taxa that the anterior ventrolateral plate is absent this character is scored as inapplicable.  In some brachythoracids, excluding aspinothoracid arthrodires, such as *Holonema*, *Coccosteus*, and *Harrytoombsia*, the ventral surface of the anterior ventrolateral plate bears a ventral sensory canal. A similar sensory groove is also present in *Actinolepis spinosa*. By contrast, this sensory groove is absent in other placoderms. 
+
 295.  Inverted V-shaped flexure of the posterior dorsolateral plate sensory canal: no flexure (0), weak flexure, > 110° (1); strong flexure, ≤ 110° (2).  
 > Long (1995); Fitzpatrick *et al*. (2024), Character 126.
-> - Scored not applicable in taxa without a PDL flexure sensory canal.
 
+> - In taxa lacking a posterior dorsolateral plate, this character is scored as inapplicable. This character describes variation in the degree of flexure of the main lateral line on the posterior dorsolateral plate. Among groenlandaspids, the main lateral line on the posterior dorsolateral plate of *Groenlandaspis*, *Africanaspis*, and *Turrisaspis* exhibits a strong flexure, forming an angle greater than 110°. By contrast, in *Mulgaspis* and *Tiaraspis*, the main lateral line exhibits a weaker flexure, forming an angle smaller than 110°. A similar condition is present in some basally branching brachythoracids, such as *Buchanosteus*, *Antineosteus*, and *Taemasosteus*. *Holonema* also exhibits a strong flexure. By contrast, the main lateral line does not flex on the posterior dorsolateral plate in other placoderms.
 > - **Character 599 in "early gnathostome phylogeny github".** Sharp downward bend in posterior dorsolateral plate sensory line: (0) absent; (1) present.
 
 ## Neurocranium
@@ -1602,14 +1615,13 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 > Zhu et al. (2009); Brazeau (2009); Friedman & Brazeau (2010); Davis et al. (2012), Character 57; Choo et al. (2017), Character 56. King et al. (2017), Character 21; Castiello (2018), Character 21; Zhu Y. et al. (2022), Character 385; Andreev et al. (2022), Character 116; Brazeau et al. (2023), Character 24. Cui et al. (2023), Character 385.
 
 >  - **Character 381 in "early gnathostome phylogeny github".**
->  - In placoderms, enlongated olfactory tract is only present in Macropetalichthyids, including *Macropetalichthys* and *Shearsbyaspis*.
+>  - In placoderms, enlongated olfactory tract is only present in Macropetalichthyids, including *Macropetalichthys* and *Shearsbyaspis*. By contrast, other placoderms bear short olfactory tracts.
 
 297.  Olfactory tracts: (0) parallel or near-parallel; (1) significantly diverged.
 > Zhu Y. et al. (2021), Character 342; Zhu Y. et al. (2022), Character 386. Cui et al. (2023), Character 386.
 
 >  - **Character 382 in "early gnathostome phylogeny github".**
->  - The score for *Macropetalichthys* should possibly be revised from 0 to 1.
->  - The score for *Romundina* should possibly be revised from 0 to 1.
+>  - In most placoderms, the olfactory tracts diverge markedly laterally. By contrast, in *Brindabellaspis* and *Jagorina*, the olfactory tracts are parallel or nearly parallel, a condition widely present in osteichthyans.
 
 298.  Link between the two neurocranium components (ethmoid and postethmoid parts): no link (‘loose nose’ fishes) (0); fusion (by osseous trabecles or total fusion) (1).
 > Dupret *et al*. (2009), Character 1; Dupret *et al*. (2017), Character 1; Zhu *et al*. (2010), Character 1; Xue *et al*. (2025), Character 168.
