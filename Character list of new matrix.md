@@ -1651,98 +1651,103 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 302.  Position of foramen for hyomandibular branch of facial nerve in relation to anterior postorbital process: foramen in distal part of the anterior postorbital process (0); foramen in proximoposterior position (1).
 > Dupret *et al*. (2009), Character 2; Dupret *et al*. (2017), Character 2; Zhu *et al*. (2010), Character 2; Xue *et al*. (2025), Character 169.
 
+> - In most placoderms, including acanthothoracids, petalichthyids, and *Entelognathus*, the foramen for the hyomandibular branch of the facial nerve is located near the distal end of the anterior postorbital process. By contrast, in eubrachythoracids, such as *Tapinosteus* and *Trematosteus*, and phlyctaeniids, such as *Dicksonosteus* and *Heintzosteus*, this foramen is positioned more proximally and posteriorly to the anterior postorbital process.
 
 303.  Neurocranial basitrabecular process: absent (0); present (1).
 > Modified by Dupret *et al*. (2009), Character 4; Dupret *et al*. (2017), Character 4; Zhu *et al*. (2010), Character 4; Xue *et al*. (2025), Character 171.
-> - Dupret et al. (2009) referred to this structure as the basal process. Here, we follow the more widely used term basitrabecular process instead of the terminology proposed by Dupret et al. (2009).
+
+> - Dupret et al. (2009) referred to this structure as the basal process. Here, we follow the more widely used term basitrabecular process instead of the terminology proposed by Dupret et al. (2009). The neurocranial basitrabecular process is positioned lateral to the subpituitary fossa at the ventral surface of the endocranium in basally branching arthrodires. In phlyctaenids and brachythoracids, this process is absent. 
 
 304.  Shape of the supravagal process of the neurocranium, indicated by the impression of the channel left by the supravagal process on the visceral surface of the skull roof when the neurocranium is not preserved: near right angled (0); developed laterally to form an acute angle (1).
 > Zhu Y *et al*. (2016), Character 114; Xue *et al*. (2025), Character 167.
+
+> - In basally branching arthrodires, such as *Kujdanowiaspis*, *Dicksonosteus*, and *Panjiangosteus*, the supravagal process of the neurocranium is approximately right-angle. A similar condition is also present in tianchids. By contrast, in homostiids, heterostiids, and eubrachythoracids, the supravagal process is developed laterally to form an acute angle. 
 
 305.  Prominent pre-orbital rostral expansion of the neurocranium: (0) present; (1) absent.
 > Brazeau (2009); Davis et al. (2012), Character 58; Choo et al. (2017), Character 57; Zhu Y. et al. (2022), Character 387; Andreev et al. (2022), Character 117. Cui et al. (2023), Character 387.
 
 >  - **Character 383 in "early gnathostome phylogeny github".**
->  - This character is present in *Romundina*, *Brindabellaspis*, and antiarchs.
+>  - This character describes the condition in antiarchs and acanthothoracids, in which the endocranium extends far anteriorly beyond the nasal capsules, forming a broad, flat expansion. Brazeau's original character definition also included the condition in macropetalichthyids, whereas King et al. (2017) revised the definition to include only the condition present in acanthothoracids and antiarchs (see the remarks for Character 299 for details). This character is present in *Romundina*, *Brindabellaspis*, and antiarchs.
 
 306.  Narrow interorbital septum: (0) absent; (1) present.
 > Brazeau (2009); Davis et al. (2012), Character 68; Choo et al. (2017), Character 67. King et al. (2017), Character 32; Castiello (2018), Character 32; Zhu Y. et al. (2022), Character 393; Andreev et al. (2022), Character 135; Brazeau et al. (2023), Character 35. Cui et al. (2023), Character 393.
 
 >  - **Character 389 in "early gnathostome phylogeny github".**
->  - This character is present in *Austroptyctodus* and antiarchs.
+>  - The narrow interorbital septum is present in *Austroptyctodus* and antiarchs.
 
 307.  Anteriormost articulation for the mandibular arch: (0) located anterior to the nasal capsules, terminal; (1) immediately below or posterior to nasal capsules, subterminal.
 > Zhu et al. (2016), Character 326; Coates et al. (2018), Character 123; Zhu Y. et al. (2021), Character 307; Zhu Y. et al. (2022), Character 397. Cui et al. (2023), Character 397.
 
 >  - **Character 393 in "early gnathostome phylogeny github".**
->  - This character is shared by arthrodires and *Entelognathus*.
+>  - In arthrodires and *Entelognathus*, the articulation for the mandibular arch is located immediately ventral to or posterior to the nasal capsules. By contrast, in antiarchs, ptyctodonts, *Brindabellaspis*, and *Romundina*, this articulation is positioned anterior to the nasal capsules.
 
 308.  Close association of pineal organ and nasal cavities: (0) absent; (1) present.
 > Zhu et al. (2016), Character 328; Zhu Y. et al. (2021), Character 309; Zhu Y. et al. (2022), Character 399. Cui et al. (2023), Character 399.
 
 >  - **Character 395 in "early gnathostome phylogeny github".**
->  - This character is present in acanthoracids and antiarchs.
+>  - This character describes the condition in antiarchs, acanthothoracids, and rhenanids, in which the nasal capsules are closely associated with the pineal organ. 
 
 309.  Eye stalk position: (0) positioned laterally on the orbital wall; (1) positioned ventrally on the subocular shelf wall.
 > Castiello (2018), Character 64; Zhu Y. et al. (2022), Character 403. Cui et al. (2023), Character 403.
 
 >  - **Character 399 in "early gnathostome phylogeny github".**
->  - Castiello (2018): "Character states have been created to highlight the difference between an eye stalk positioned ventrally on the subocular shelf as opposed to on the lateral wall of the orbit. This is an important distinction between taxa that possess similar orientation fo the orbit that have a different position for the eyestalk. As an example, *Brindabellaspis* and *Shearsbyaspis* both possess dorsolaterally placed eyes but the eye stalk in placed laterally or ventrally on the orbital wall, respectively."
+>  - Castiello (2018) introduced this character to distinguish the position of the eyestalk within the orbit, specifically whether it is attached to the ventral surface of the subocular shelf or to the lateral wall of the orbit. This distinction is important because taxa with similarly oriented orbits may differ in the position of the eyestalk. For example, although both *Brindabellaspis* and *Shearsbyaspis* possess dorsolaterally oriented eyes, the eyestalk is attached to the lateral wall of the orbit in the former, whereas it is positioned ventrally on the subocular shelf in the latter. The eyestalk positioned ventrally on the subocular shelf is only present in *Macropetalichthys* and *Shearsbyaspis*. By contrast, in other placoderms, the eye stalk is positioned laterally on the orbital wall.
 
 310.  Developed postorbital cavity: (0) absent; (1) present.
 > Zhu et al. (2013), Character 223; Choo et al. (2017), Character 220; Zhu Y. et al. (2022), Character 410. Cui et al. (2023), Character 410
 
 >  - **Character 405 in "early gnathostome phylogeny github".**
->  - This character is present in arthrodires, *Diandongpetalichthyids*, and *Entelognathus*.
+>  - In arthrodires, tianchids, and *Entelognathus*, the endocranium in the orbital region bears a well-developed postorbital fossa, located anteriorly between the postocular lamina and the anterior postorbital process. This fossa accommodates the foramina for the maxillary and mandibular branches of the profundus nerve, the jugular fossa, and the anterior foramen for the jugular vein. By contrast, this cavity is absent in other placoderms.
 
 311.  Subpituitary fenestra: (0) absent; (1) present.
 > Goujet & Young (1995); Brazeau (2009); Davis et al. (2012), Character 64; Choo et al. (2017), Character 63; King et al. (2017), Character 28; Castiello (2018), Character 94; Zhu Y. et al. (2022), Character 431; Andreev et al. (2022), Character 127; Brazeau et al. (2023), Character 31. Cui et al. (2023), Character 431.
 
 >  - **Character 426 in "early gnathostome phylogeny github".**
->  - This character is a synapomorphy of arthrodires.
+>  - The subpituitary fenestra is widely present among arthrodires and tianchids but is absent in other placoderms.
 
 312.  Nerve VIII bifurcates before entering the labyrinth cavity: (0) bifurcates; (1) does not bifurcate.
 > Zhu Y. et al. (2021), Character 341; Zhu Y. et al. (2022), Character 433. Cui et al. (2023), Character 433.
 
 >  - **Character 428 in "early gnathostome phylogeny github".**
->  - Bifuracted nerve VIII is present only in *Brindabellaspis*
+>  - In most placoderms, cranial nerve VIII does not bifurcate before entering the labyrinth cavity. A bifurcated nerve VIII is present only in *Brindabellaspis*, a condition also found in agnathans, such as osteostracans and galeaspids.
 
 313.  Main trunk of facial nerve (N. VII): (0) elongate and passes anterolaterally through orbital floor; (1) stout and divides within otic capsule at the level of the postorbital process.
 > Brazeau (2009); Davis et al. (2012), Character 71; Choo et al. (2017), Character 68; Zhu Y. et al. (2022), Character 437; Andreev et al. (2022), Character 136. Cui et al. (2023), Character 437.
 
 >  - **Character 432 in "early gnathostome phylogeny github".**
->  - Brazeau (2009): "In *osteostracans*, *Macropetalichthy*, and *Brindabellaspis*, the canal for the facial nerve follows an anterolaterally trending course. In these forms, it opens ventrolateral to the orbit. In chondrichthyans, osteichthyans, and arthrodires, the hyomandibular branch of the facial nerve exits the braincase in a position through or below the post orbital process."
+>  - In *osteostracans*, *Macropetalichthy*, and *Brindabellaspis*, the canal for the facial nerve follows an anterolaterally trending course and opens ventrolateral to the orbit. In arthrodires, the hyomandibular branch of the facial nerve exits the braincase in a position through or below the post orbital process.
+<img width="865" height="527" alt="image" src="https://github.com/user-attachments/assets/8969e3a7-76b4-49d8-a745-b379a643eb44" />
 
 314.  Canal for efferent pseudobranchial artery within basicranial cartilage: (0) absent; (1) present.
 > Brazeau (2009); Davis et al. (2012), Character 79; Choo et al. (2017), Character 75; King et al. (2017), Character 39; Castiello (2018), Character 39; Zhu Y. et al. (2022), Character 440; Andreev et al. (2022), Character 144; Brazeau et al. (2023), Character 42. Cui et al. (2023), Character 440.
 
 >  - **Character 435 in "early gnathostome phylogeny github".**
->  - This character is present in macropetalichthyids and *Brindabellaspis*.
+>  - In macropetalichthyids, including *Macropetalichthys* and *Shearsbyaspis*, and in *Brindabellaspis*, a groove on the ventral surface of the endocranium extends anteriorly from the internal carotid foramen. A similar condition is also present in some chondrichthyans, such as *Ptomacanthus*, *Cladodoides*, and *Debeerius*. By contrast, this groove is absent in other placoderms.
 
 315.  Pituitary vein in a transverse canal connecting the orbit: (0) absent; (1) present.
 > Castiello (2018), Character 93; Zhu Y. et al. (2022), Character 446. Cui et al. (2023), Character 446.
 
 > -  **Character 441 in "early gnathostome phylogeny github".**
-> - This character is present in arthrodires and acanthoracids.
+> - This character is present in arthrodires and acanthothoracids. In arthrodires, the pituitary vein also passes through the subpituitary fenestra.
 
 316.  Position of hyomandibula articulation on neurocranium: (0) below or anterior to orbit, on ventrolateral angle of braincase; (1) posterior to orbit.
 > Coates & Sequeira (2001a, b); Brazeau (2009); Friedman & Brazeau (2010); Davis et al. (2012), Character 95; Choo et al. (2017), Character 76; Zhu Y. et al. (2021), Character 157; Zhu Y. et al. (2022), Character 448; Andreev et al. (2022), Character 161; Brazeau et al. (2023), Character 374. Cui et al. (2023), Character 44.
 
 > -  **Character 443 in "early gnathostome phylogeny github".**
 > -  Davis et al. (2012): "State (1) includes articular surfaces on the postorbital process, the lateral commissure, the otic capsule wall and lateral otic process." Coding errors in Choo et al. (2017), Character 76; Zhu Y. et al. (2022), Character 448.
-> -  In arthrodires, the articulation of hyomandibula is positioned posterior to orbit on the neurocranium. State 0 is present in macropetalichthyids and ptyctodontids.
+> -  In arthrodires, *Romundina*, rhenanids, and *Entelognathus*, the articulation for the hyomandibula is positioned posterior to the orbit on the neurocranium. By contrast, in macropetalichthyids, ptyctodontids, *Brindabellaspis*, and antiarchs, the hyomandibular articulation is positioned below or anterior to the orbit.
 
-317.  Cucullaris fossa (trapezius fossa): (0) open posteriorly; (1) constrained posteriorly.
+317.  Cucullaris fossa (trapezius fossa): (0) large and open posteriorly; (1) small and constrained posteriorly.
 > Zhu et al. (2016), Character 324; Zhu Y. et al. (2021), Character 306; Zhu Y. et al. (2022), Character 457. Cui et al. (2023), Character 456.
 
 > -  **Character 451 in "early gnathostome phylogeny github".**
-> - State 1 is present in acanthoracids, *Brindabellaspis* and *Jagorina*. In other placoderms, such as arthrodires, petalichthyids, and *Microbrachius*, cucullaris fossa opens posteriorly.
+> - In most placoderms, including arthrodires, petalichthyids, ptyctodontids, phyllolepids, and *Microbrachius*, the cucullaris fossa is large and opens posteriorly. By contrast, in acanthothoracids, *Brindabellaspis*, and *Jagorina*, the cucullaris fossa is small and constricted posteriorly.
 
 318.  External (horizontal) semicircular canal: (0) joins the vestibular region dorsal to posterior ampulla; (1) joins level with posterior ampulla.
 > Davis et al. (2012), Character 87; Choo et al. (2017), Character 86; King et al. (2017), Character 49; Castiello (2018), Character 49; Zhu Y. et al. (2022), Character 461; Andreev et al. (2022), Character 152; Brazeau et al. (2023), Character 53. Cui et al. (2023), Character 460.
 
 > -  **Character 455 in "early gnathostome phylogeny github".**
-> -  In placoderms, state 1 is only present in *Romundina*.
+> -  Among placoderms, state 1 is present only in *Romundina*. This state is also widely present among sarcopterygians and chondrichthyans.
 
 319.  Ampullary ends of anterior semicircular canal and external semicircular canal: (0) separated by the bulbous utricular chamber; (1) join before entering utricular chamber.
 > Maisey (2001), Character 25; Zhu Y. et al. (2021), Character 333; Zhu Y. et al. (2022), Character 474. Cui et al. (2023), Character 473.
