@@ -1753,49 +1753,50 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 > Maisey (2001), Character 25; Zhu Y. et al. (2021), Character 333; Zhu Y. et al. (2022), Character 474. Cui et al. (2023), Character 473.
 
 > -  **Character 468 in "early gnathostome phylogeny github".**
-> -  State 1 only present in *Romundina* and *Brindabellaspis*.
+> -  In *Romundina* and *Brindabellaspis*, the ampullary ends of the anterior and external semicircular canals join before entering the utricular chamber. A similar condition is widely present among crown-group gnathostomes. By contrast, in other placoderms, the ampullary ends of these canals remain separate, with the bulbous utricular chamber intervening between them. 
 
 320.  Sacculus position: (0) restricted ventral to external semicircular canal; (1) extends dorsal to semicircular canal.
 > Zhu Y. et al. (2021), Character 335; Zhu Y. et al. (2022), Character 476. Cui et al. (2023), Character 475.
 
 > -  **Character 470 in "early gnathostome phylogeny github".**
-> -  State 0 is only present in *Brindabellaspis*.
+> -  Among placoderms, a sacculus restricted to the region ventral to the external semicircular canal is present only in *Brindabellaspis*, a condition also found in crown-group gnathostomes. By contrast, in other placoderms, the sacculus extends dorsally beyond the level of the external semicircular canal.
 
 321.  Vestibular cavity of the bony labyrinth shape: (0) drum-shaped; (1) irregularly shaped.
 > Zhu Y. et al. (2021), Character 336; Zhu Y. et al. (2022), Character 477. Cui et al. (2023), Character 476.
 
 > -  **Character 471 in "early gnathostome phylogeny github".**
 > -  State 1 only present in *Romundina* and *Brindabellaspis*.
-> -  Zhu Y. et al. (2021): "In taxa such as *Jagorina*, *Kujdanowiaspis*, and *osteostracans*, the saccular cavity resembles a drum, or a flat cylinder, in that it is rounded in lateral view and compressed laterally. This contrasts with the condition in some ‘placoderms’ and crown gnathostomes, where the saccular cavity is bag-like and much more irregular in shape. It is unclear whether in *Romundina* the posteroventral bulge of the vestibular cavity is homologous to the lagena in crown gnathostomes, but even when this part is omitted, the saccular cavity in *Romundina* is still irregularly shaped in lateral view and does not resemble a drum."
+> -  Zhu et al. (2021) distinguished two main morphological conditions of the saccular cavity. In *Jagorina*, *Kujdanowiaspis*, and osteostracans, the saccular cavity is drum-shaped, being rounded in lateral view and compressed laterally. By contrast, in some placoderms and crown-group gnathostomes, the saccular cavity is bag-like and more irregular in shape. In *Romundina*, the saccular cavity is also irregular in lateral view, even when the posteroventral bulge of the vestibular cavity is excluded from consideration. However, whether this bulge is homologous to the lagena of crown-group gnathostomes remains uncertain (Zhu et al., 2021).
 
 322.  Endolymphatic duct distal direction in coronal view: (0) parallelled directed; (1) mesially directed; (2) laterally directed.
 > Zhu Y. et al. (2021), Character 340; Zhu Y. et al. (2022), Character 481. Cui et al. (2023), Character 480.
 
 >  -  **Character 475 in "early gnathostome phylogeny github".**
->  -  State 2 is present in arthrodires and petalichthyids.
+>  -  This character describes variation in the direction of the distal end of the endolymphatic duct in placoderms. In arthrodires and petalichthyids, the distal end of the endolymphatic duct is directed laterally. By contrast, in antiarchs and *Brindabellaspis*, it is directed medially. In *Romundina* and *Jagorina*, the distal end of the duct extends parallel to the sagittal plane.
 
 323.  Endolymphatic sacs: (0) absent; (1) present.
 > Castiello (2018), Character 54; Zhu Y. et al. (2022), Character 483. Cui et al. (2023), Character 482.
 
 >  -  **Character 477 in "early gnathostome phylogeny github".**
->  - In arthrodires, endolymphatic sacs is absent.
+>  - The endolymphatic sac is absent in arthrodires, *Gemuendina*, and *Jagorina*, but is present in other placoderms.
 
 324.  Channel for dorsal aorta and/or lateral dorsal aortae: (0) passes through basicranium: (1) external to basicranium.
 > Schaeffer (1981); Coates & Sequeira (1998); Brazeau (2009), Character 78; Pradel et al. (2011); Brazeau & Friedman (2014); Coates et al. (2017); Coates et al. (2018), Character 201; Choo et al. (2017), Character 77; King et al. (2017), Character 40; Castiello (2018), Character 40; Zhu Y. et al. (2022), Character 498; Andreev et al. (2022), Character 142; Brazeau et al. (2023), Character 43. Cui et al. (2023), Character 497.
 
 >  -  **Character 492 in "early gnathostome phylogeny github".**
+>  -  In arthrodires, *Austroptyctodus*, *Romundina*, and *Entelognathus*, the channels for the lateral dorsal aortae pass external to the endocranium. By contrast, in macropetalichthyids, *Brindabellaspis*, and *Kolymaspis*, these channels pass through the endocranium.
 
-325.  Medial recess of the posteroventral mydome: (0) absent; (1) present.
-> King et al. (2017), Character 89; Castiello (2018), Character 91; Zhu Y. et al. (2022), Character 504; Brazeau et al. (2023), Character 94. Cui et al. (2023), Character 503.
+ 325.  Medial recess of the posteroventral mydome: (0) absent; (1) present.
+> Sansom (2008), Character 35; Sansom (2009), Character 103; King et al. (2017), Character 89; Castiello (2018), Character 91; Zhu Y. et al. (2022), Character 504; Brazeau et al. (2023), Character 94. Cui et al. (2023), Character 503.
 
 >  -  **Character 498 in "early gnathostome phylogeny github".**
->  -  This character is only present in petalichthyids, such as *Ellopetalichthys*,*Macropetalichthys*, and *Shearsbyaspis*.
+>  - Sansom (2008) originally defined this character based on the condition in osteostracans, such as *Aceraspis* and *Zenaspis*, in which the medial end of the posteroventral myodome bears an anteriorly directed recess. Among placoderms, this recess is present only in some macropetalichthyids, such as *Ellopetalichthys*, *Macropetalichthys*, and *Shearsbyaspis*.
 
 326.  Abducens, trigeminal nerves and pituitary vein: (0) opening via different foramina on the orbital wall; (1) sharing the same foramen on the orbital wall.
 > Castiello (2018), Character 92; Zhu Y. et al. (2022), Character 505. Cui et al. (2023), Character 504.
 
 >  -  **Character 499 in "early gnathostome phylogeny github".**
->  -  This character is only present in *Macropetalichthys* and *Shearsbyaspis*.
+>  - In some macropetalichthyids, such as *Macropetalichthys* and *Shearsbyaspis*, the abducens and trigeminal nerves and the pituitary vein share a common foramen on the orbital wall. By contrast, in other placoderms, these structures pass through separate foramina on the orbital wall.
 
 327.  Profundus nerve: (0) emerges from the cranial cavity separately from the trigeminal nerve; (1) emerges together with the trigeminal nerve.
 > Young (1980); King et al. (2017), Character 94; Castiello (2018), Character 98; Zhu Y. et al. (2022), Character 509; Brazeau et al. (2023), Character 98. Cui et al. (2023), Character 508.
