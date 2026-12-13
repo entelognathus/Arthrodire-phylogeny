@@ -1626,27 +1626,31 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 298.  Link between the two neurocranium components (ethmoid and postethmoid parts): no link (‘loose nose’ fishes) (0); fusion (by osseous trabecles or total fusion) (1).
 > Dupret *et al*. (2009), Character 1; Dupret *et al*. (2017), Character 1; Zhu *et al*. (2010), Character 1; Xue *et al*. (2025), Character 168.
 
->- Same as "Optic fissure: present (0): absent (1)".
-
+> - Same as "Optic fissure: present (0): absent (1)".
 > - **Character 368 in "early gnathostome phylogeny github".** Discrete division of the ethmoid and more posterior braincase at the level of the optic tract canal (optic fissure): (0) absent; (1) present.
-
 > - Brazeau et al. (2023) "Optic fissure: (0) present; (1) absent."
+> - In most placoderms, the endocranium comprises two distinct parts: the ethmoid and postethmoid regions. These two regions are fused in *Kolymaspis* and macropetalichthyids. The condition in which the ethmoid and postethmoid regions remain separate is restricted to placoderms. By contrast, these two regions are fused in agnathans, such as osteostracans and galeaspids, as well as in crown-group gnathostomes.
 
 299.  Extended preorbital region between eyes and nasal capsule: (0) absent; (1) present.
 > King et al. (2017), Character 22; , Character 22; Zhu Y. et al. (2022), Character 122; Brazeau et al. (2023), Character 25. Cui et al. (2023), Character 122.
 
 > - **Character 120 in "early gnathostome phylogeny github".**
 
-> - This character is present in macropetalichthyids, *Wuttagoonaspis*, and *Kolymaspis*.
+> - The original definition of this character encompassed the condition in acanthothoracids, antiarchs, and macropetalichthyids, in which a prominent cranial expansion occurs anterior to the nasal capsules. However, the morphological basis of this condition differs between macropetalichthyids and acanthothoracids and antiarchs. In the latter two groups, the expansion results from the posterior position of the nasal capsules, which is associated with anteriorly positioned jaws and their associated attachments. By contrast, in macropetalichthyids, the neurocranium does not extend far anteriorly beyond the nasal capsules. Instead, an elongated region is present between the nasal capsules and the orbits. Recognising that these conditions represent different morphologies, King et al. (2017) revised the character definition to apply only to taxa with very anteriorly positioned nasal capsules, such as macropetalichthyids, while the condition associated with posteriorly positioned nasal capsules was treated separately in another character. A similar elongated preorbital region between the nasal capsules and the orbits is also present in wuttagoonaspids.
 
 300.  Breadth of the orbitotemporal neurocranium, indicated by the breadth between the two inner margins of the supraorbital vaults: wide, defined by the ratio of the breadth of the orbitotemporal neurocranium/the breadth of the skull roof at the level immediately behind the supraorbital vault larger than 0.4 (0); narrow, defined by the ratio of the breadth of the orbitotemporal neurocranium/ the breadth of the skull roof less than 0.4 (1).
 > Zhu Y *et al*. (2016), Character 113; Xue *et al*. (2025), Character 166.
 
+> - This character describes the condition in most eubrachythoracids, such as *Tapinosteus*, *Harrytoombsia*, and *Dunkleosteus*, in which the endocranium is tropibasic, with a narrow orbitotemporal region. This condition may be associated with enlargement of the orbits. By contrast, in basally branching arthrodires and other placoderms, the endocranium is platybasic, with a broad orbitotemporal region.
+
 301.  Neurocranial supraorbital process: absent (0); present (1).
 > Dupret *et al*. (2009), Character 3; Dupret *et al*. (2017), Character 3; Zhu *et al*. (2010), Character 3; Xue *et al*. (2025), Character 170.
 
+> - The supraorbital process of the neurocranium is widely present in arthrodires, but is absent in phlyctaeniids. Among petalichthyids, the neurocranial supraorbital process is present in tianchiids and *Guangxipetalichthys*. By contrast, this process is absent in quasipetalichthyids.
+
 302.  Position of foramen for hyomandibular branch of facial nerve in relation to anterior postorbital process: foramen in distal part of the anterior postorbital process (0); foramen in proximoposterior position (1).
 > Dupret *et al*. (2009), Character 2; Dupret *et al*. (2017), Character 2; Zhu *et al*. (2010), Character 2; Xue *et al*. (2025), Character 169.
+
 
 303.  Neurocranial basitrabecular process: absent (0); present (1).
 > Modified by Dupret *et al*. (2009), Character 4; Dupret *et al*. (2017), Character 4; Zhu *et al*. (2010), Character 4; Xue *et al*. (2025), Character 171.
