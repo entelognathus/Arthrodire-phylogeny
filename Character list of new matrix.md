@@ -1814,6 +1814,7 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 > King et al. (2017), Character 97; Castiello (2018), Character 101; Zhu Y. et al. (2022), Character 512; Brazeau et al. (2023), Character 101. Cui et al. (2023), Character 511.
 
 >  -  **Character 506 in "early gnathostome phylogeny github".**
+>  -  In most placoderms, the posterior postorbital process is forked. By contrast, an unforked posterior postorbital process is present only in brachythoracids, quasipetalichthyids, and *Eurycaraspis*.
 
 330.  Rostral processes: (0) absent; (1) present.
 > King et al. (2017), Character 99; Castiello (2018), Character 102; Zhu Y. et al. (2022), Character 513; Brazeau et al. (2023), Character 103. Cui et al. (2023), Character 512.
