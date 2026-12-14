@@ -1808,7 +1808,7 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 > King et al. (2017), Character 96; Castiello (2018), Character 100; Zhu Y. et al. (2022), Character 511; Brazeau et al. (2023), Character 100. Cui et al. (2023), Character 510.
 
 >  -  **Character 505 in "early gnathostome phylogeny github".**
->  -  This character is shared by antiarchs and acanthoracids.
+>  -  In antiarchs, acanthothoracids, *Brindabellaspis*, and *Xiushanosteus*, the nasal capsules are positioned at the anterolateral corners of the orbits. By contrast, in other placoderms, such as arthrodires, petalichthyids, and ptyctodonts, the nasal capsules are positioned anterior and ventral to the orbits.
 
 329.  Posterior Postorbital process (Vagal process in Giles et al., 2015): (0) forked; (1) unforked.
 > King et al. (2017), Character 97; Castiello (2018), Character 101; Zhu Y. et al. (2022), Character 512; Brazeau et al. (2023), Character 101. Cui et al. (2023), Character 511.
@@ -1819,19 +1819,19 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 > King et al. (2017), Character 99; Castiello (2018), Character 102; Zhu Y. et al. (2022), Character 513; Brazeau et al. (2023), Character 103. Cui et al. (2023), Character 512.
 
 >  -  **Character 507 in "early gnathostome phylogeny github".**
->  -  This character is only present in ptyctodontids.
+>  -  Rostral processes are present in ptyctodontids but absent in other placoderms.
 
 331.  Hypophysial opening in braincase: (0) absent; (1) present.
 > King et al. (2017), Character 114; Castiello (2018), Character 114; Zhu Y. et al. (2022), Character 523; Brazeau et al. (2023), Character 118. Cui et al. (2023), Character 522.
 
 >  -  **Character 517 in "early gnathostome phylogeny github".**
->  -  State 0 only present in *Romundina* and *Brindabellaspis*.
+>  -  The hypophysial opening of the endocranium is widely present among placoderms but is absent in *Brindabellaspis* and *Kolymaspis*.
 
 332.  Stalk-shaped parachordal/occipital region: (0) absent; (1) present.
 > Giles et al. (2015), Character 176; Choo et al. (2017), Character 304; King et al. (2017), Character 86; Castiello (2018), Character 88; Zhu Y. et al. (2022), Character 554; Andreev et al. (2022), Character 174; Brazeau et al. (2023), Character 90. Cui et al. (2023), Character 553.
 
 >  -  **Character 548 in "early gnathostome phylogeny github".**
->  -  This character is present in *Cowralepis*, *Macropetalichthys*, and *Lunaspis*.
+>  -  The stalk-shaped occipital region is present in *Cowralepis*, *Macropetalichthys*, and *Lunaspis*.
 
 333.  Paired occipital condyles: (0) absent; (1) present.
 > Choo et al. (2017), Character 305; Coates et al. (2018), Character 206; King et al. (2017), Character 87; Castiello (2018), Character 89; Andreev et al. (2022), Character 175; Zhu Y. et al. (2022), Character 558. Cui et al. (2023), Character 557.
@@ -1845,51 +1845,27 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 
 > - Dermal ornamentation: (0) smooth; (1) parallel, vermiform ridges; (2) concentric ridges; (3) tuberculate.  **Character 54 in "early gnathostome phylogeny github".**
 
+> - In most placoderms, the dermal plates bear various types of ornamentation, including tubercles, parallel ridges, vermiform ridges, and concentric ridges. By contrast, the dermal ornamentation is absent in some eubrachythoracids, such as *Dunkleosteus terrelli*, *Gorgonichthys*, and *Titanichthys*.
+
 335.  Posterior median dorsal plates covering the tail: absent (0); present (1).
 >  Johnson *et al*. (2000), character 26; Dupret *et al*. (2009, 2017), Character 56.
-> - Posterior median dorsal plates are absent in *Actinolepis*, but are common present in other species (Denison, 1957, 1978; Goujet, 1985; Johnson *et al*., 2000).
-    
+> - This character was originally introduced to describe the condition in some basally branching arthrodires, such as *Sigaspis*, *Kujdanowiaspis*, and *Bollandaspis*, in which a series of posterior median dorsal plates covers the body midline posterior to the median dorsal plate. A similar condition is also present in *Xiushanosteus* and *Entelognathus*. By contrast, posterior median dorsal plates are absent in other placoderms.
 
-##Additionary character##
+336.  Supraorbital crista: absent (0); present (1).
+>  (New Character)
+ 
+> - In some brachythoracids, such as *Dunkleosteus*, *Coccosteus*, and *Dhanguura*, a prominent crista is present on the visceral surface of the skull roof, posterior to the supraorbital vault. By contrast, this crista is absent in other placoderms. 
 
-336.  Sensory lines of the nuchal plate: (0) extend to the posterior margin; (1) do not extend.
-> Trinajstic et al. (2019), character 32.
+337.  Sub-median-dorsal plate: absent (0); present (1).
+> (New Character)
 
-337.  Skull roof posteriroly bears a significant overlap area: (0) absent; (1) present.
-> Zhu Y. et al. (2019), character 377.
+>  - The sub-median dorsal plate is widely present among coccosteomorph arthrodires, such as *Harrytoombsia*, *Camuropiscis*, and *Rolfosteus*, where it articulates with the carinal process of the median dorsal plate. This plate is also present in some dunkleosteioids, including *Eastmanosteus calliaspis*, *Kiangyousteus*, and *Rhachiosteus*. By contrast, the sub-median dorsal plate is absent in other placoderms. The presence or absence of the sub-median dorsal plate may be correlated with the morphology of the ventral ridge of the median dorsal plate. When the ventral ridge is spatulate, its posterior margin is concave and articulates with the sub-median dorsal plate. By contrast, when the ventral ridge is thickened and bears a posterior process, the sub-median dorsal plate is absent.
 
-Lateral plate: absent (0); present (1).
->  - Zhu et al. (2013), Character 157; Choo et al. (2017), Character 167; King et al. (2017), Character 185; Castiello (2018), Character 182; Zhu Y. et al. (2022), Character 153; Brazeau et al. (2023), Character 191. Cui et al. (2023), Character 153.
+338. Dermal contact between posterior lateral and posterior dorsolateral plate: absent (0); present (1).
+>  -  In some camuropiscids, including *Camuropiscis*, *Rolfoste*, and *Fallacosteus*, the posterior lateral plate does not contact the posterior dorsolateral plate on the dermal surface. 
 
->  - >  - **Character 150 in "early gnathostome phylogeny github".**
->  - The lateral plate is a syanpomorphy of antiarchs with a unique topology with neighboring plates. The lateral plate should be homgologous to the postorbital plate of other placoderms (equivalent of the sarcopterygian intertemporal, the actinopterygian dermosphenotic).
-
-338.  Ventral lamina of submarginal (opercular) ossification: (0) absent; (1) present.
-> Zhu et al. (2016), Character 355; Zhu Y. et al. (2021), Character 317; Zhu Y. et al. (2022), Character 232. Cui et al. (2023), Character 232.
-
->  - **Character 228 in "early gnathostome phylogeny github".**
->  - This character is present in antiarcha and *Qilinyu*.
-
-339.  Ventral lamina of suborbital (jugal): (0) absent; (1) present.
-> Zhu et al. (2016), Character 356) Zhu Y. et al. (2021), Character 318; Zhu Y. et al. (2022), Character 233. Cui et al. (2023), Character 233.
-
->  - **Character 229 in "early gnathostome phylogeny github".**
->  - This character is present in antiarcha and *Qilinyu*.
-
-340.  Anterodorsal process of opercular (submarginal) ossification attaching onto skull: (0) absent; (1) present.
-> Zhu et al. (2016), Character 357; Zhu Y. et al. (2021), Character 319; Zhu Y. et al. (2022), Character 235. Cui et al. (2023), Character 235.
-
->  - **Character 231 in "early gnathostome phylogeny github".**
->  - This character is present in antiarcha and *Qilinyu*.
-
-341.  Sub-median-dorsal plate: absent (0); present (1).
->  - The sub-median-dorsal plate is present in some coccosteomorph arthrodires, such as *Harrytoombsia*, *Camuropiscis*, and *Rolfosteus*. It articulates with the carinal process of median dorsal plate.
-
-342. Dermal contact between posterior lateral and posterior dorsolateral plate: absent (0); present (1).
->  -  In some coccosteomorph arthrodires, such as *Camuropiscis*, *Rolfoste*, and *Fallacosteus*, the posterior lateral plate does not contact the posterior dorsolateral plate on the dermal surface.
-
-343.  Dermal contact between anterior and posterior median ventral plate: absent (0); present (1).
->  - The anterior and posterior median ventral plates of *Camuropiscis* and *Fallacosteus* is separated by the anterior ventrolateral plates.
+339.  Dermal contact between anterior and posterior median ventral plate: absent (0); present (1).
+>  - In *Camuropiscis* and *Fallacosteus*, the anterior and posterior median ventral plates are separated by the median contact between the paired ventrolateral plates. A similar condition is also present in some aspinothoracid arthrodires, such as *Brachyosteus* and *Paramylostoma*. A peculiar condition occurs in *Eurycaspis*, in which the anterior and posterior median ventral plates contact each other on the visceral surface of the trunk shield. However, on the external surface of the trunk shield, these plates are separated by the median contact between the paired anterior ventrolateral plates.
 >  - Dennis and Miles 1979b: "In the holotype (P50976) of C. concinnus a long suture between the anterior ventrolaterals widely separates the anterior and posterior median ventrals (Fig. 4). The last character is not found in another specimen of C. concinnus (P51126, evidence of posterior 
 medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
  
@@ -2411,6 +2387,36 @@ separate, this character is scored as 'not applicable'.
 
 538. position of the supraethmoidal crest relative to the pineal plate: posterior (0); or anterior to, or extending across, the pineal plate (1).
 > (New Character)
+
+336.  Sensory lines of the nuchal plate: (0) extend to the posterior margin; (1) do not extend.
+> Trinajstic et al. (2019), character 32.
+
+337.  Skull roof posteriroly bears a significant overlap area: (0) absent; (1) present.
+> Zhu Y. et al. (2019), character 377.
+
+Lateral plate: absent (0); present (1).
+>  - Zhu et al. (2013), Character 157; Choo et al. (2017), Character 167; King et al. (2017), Character 185; Castiello (2018), Character 182; Zhu Y. et al. (2022), Character 153; Brazeau et al. (2023), Character 191. Cui et al. (2023), Character 153.
+
+>  - >  - **Character 150 in "early gnathostome phylogeny github".**
+>  - The lateral plate is a syanpomorphy of antiarchs with a unique topology with neighboring plates. The lateral plate should be homgologous to the postorbital plate of other placoderms (equivalent of the sarcopterygian intertemporal, the actinopterygian dermosphenotic).
+
+338.  Ventral lamina of submarginal (opercular) ossification: (0) absent; (1) present.
+> Zhu et al. (2016), Character 355; Zhu Y. et al. (2021), Character 317; Zhu Y. et al. (2022), Character 232. Cui et al. (2023), Character 232.
+
+>  - **Character 228 in "early gnathostome phylogeny github".**
+>  - This character is present in antiarcha and *Qilinyu*.
+
+339.  Ventral lamina of suborbital (jugal): (0) absent; (1) present.
+> Zhu et al. (2016), Character 356) Zhu Y. et al. (2021), Character 318; Zhu Y. et al. (2022), Character 233. Cui et al. (2023), Character 233.
+
+>  - **Character 229 in "early gnathostome phylogeny github".**
+>  - This character is present in antiarcha and *Qilinyu*.
+
+340.  Anterodorsal process of opercular (submarginal) ossification attaching onto skull: (0) absent; (1) present.
+> Zhu et al. (2016), Character 357; Zhu Y. et al. (2021), Character 319; Zhu Y. et al. (2022), Character 235. Cui et al. (2023), Character 235.
+
+>  - **Character 231 in "early gnathostome phylogeny github".**
+>  - This character is present in antiarcha and *Qilinyu*.
 
 ** Hindmost spino-occipital nerves pierce the occipital region: ventrally (0); dorsally (1).
 >  - This characters is present in Pachyosteomorph arthrodires, such as *Paralciosteus*.
