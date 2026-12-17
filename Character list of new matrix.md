@@ -1840,7 +1840,6 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 >  -  **Character 552 in "early gnathostome phylogeny github".**
 >  -   State 0 is only present in *Entelognathus*.
 
-## Ornamentation
 334.  Dermal ornamentation: absent (0); present (1).
 > Carr and Hlavin (2010), Character 91; Rücklin *et al*. (2015), Character 91; Zhu Y *et al*. (2016), Character 91; Jobbins *et al*. (2022, 2024), Character 91;  Xue *et al*. (2025), Character 172.
 
@@ -1863,52 +1862,92 @@ In some antarctaspids, such as *Yujiangosteus*, the posterior pit line extends f
 >  - The sub-median dorsal plate is widely present among coccosteomorph arthrodires, such as *Harrytoombsia*, *Camuropiscis*, and *Rolfosteus*, where it articulates with the carinal process of the median dorsal plate. This plate is also present in some dunkleosteioids, including *Eastmanosteus calliaspis*, *Kiangyousteus*, and *Rhachiosteus*. By contrast, the sub-median dorsal plate is absent in other placoderms. The presence or absence of the sub-median dorsal plate may be correlated with the morphology of the ventral ridge of the median dorsal plate. When the ventral ridge is spatulate, its posterior margin is concave and articulates with the sub-median dorsal plate. By contrast, when the ventral ridge is thickened and bears a posterior process, the sub-median dorsal plate is absent.
 
 338. Dermal contact between posterior lateral and posterior dorsolateral plate: absent (0); present (1).
+> (New Character)
+
 >  -  In some camuropiscids, including *Camuropiscis*, *Rolfoste*, and *Fallacosteus*, the posterior lateral plate does not contact the posterior dorsolateral plate on the dermal surface. 
 
 339.  Dermal contact between anterior and posterior median ventral plate: absent (0); present (1).
+> (New Character)
+
 >  - In *Camuropiscis* and *Fallacosteus*, the anterior and posterior median ventral plates are separated by the median contact between the paired ventrolateral plates. A similar condition is also present in some aspinothoracid arthrodires, such as *Brachyosteus* and *Paramylostoma*. A peculiar condition occurs in *Eurycaspis*, in which the anterior and posterior median ventral plates contact each other on the visceral surface of the trunk shield. However, on the external surface of the trunk shield, these plates are separated by the median contact between the paired anterior ventrolateral plates.
 >  - Dennis and Miles 1979b: "In the holotype (P50976) of C. concinnus a long suture between the anterior ventrolaterals widely separates the anterior and posterior median ventrals (Fig. 4). The last character is not found in another specimen of C. concinnus (P51126, evidence of posterior 
 medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
  
-344.  Median posterior process: single (0); bicuspid (1).
+340.  Median posterior process: single (0); bicuspid (1).
+> (New Character)
+
+
+>  - This character is applicable only to taxa possessing a median posterior process on the nuchal plate. It describes variation in the morphology of this process. In some brachythoracids, such as *Holonema* and *Camuropiscis*, the median posterior process is bicuspid. By contrast, in most placoderms, this process is single-pointed.
 >  - Dennis and Miles 1979b: "Posterior to these lies the median posterior process, single in P50976 and bicuspid in P50937 (both C. concinnus, Figs 2, 7)."
 
-345.  Internasal plate: absent (0); present (1).
+341.  Internasal plate: absent (0); present (1).
+> (New Character)
 
-346.  supraorbital sensoy canals/grooves extend to the postnasal plate: absent (0); present (1).
+>  - The internasal plate is absent in most placoderms, including antiarchs, maxillate placoderms, phyllolepids, and basally branching arthrodires. By contrast, it is widely present among brachythoracids, where it is positioned ventral to the rostral plate and may form part of the nostril (Miles and Westoll, 1968).The internasal plate is secondarily absent in incisoscutoids and some Bad Wildungen coccosteomorph arthrodires, including *Pholidosteus* and *Tapinosteus*.
 
-347.  Preorbital plate bearing a well-developed descending lamina: absent (0); present (1).
->  - Elongated preorbital plates with broad descending laminae are present in some derived incisoscutoids, such as *Bullerichthys*, *Camuropiscis*, and *Rolfosteus*.
+342.  supraorbital sensoy canals/grooves extend to the postnasal plate: absent (0); present (1).
+> (New Character)
 
-348.  Dermal contact between postsuborbital and marginal plates： absent (0); present (1).
->  - In *Tubonasus*, *Camuropiscis*, *Rolfosteus*, and *Fallacosteus*, the postsuborbital plate sutures with the marginal plate and separates the suborbital from the submarginal plate.
+>  - This character is applicable only to taxa possessing both a supraorbital sensory groove and a postnasal plate. In most arthrodires and *Xiushanosteus*, the supraorbital sensory groove extends anteriorly from the preorbital plate onto the postnasal plate. By contrast, in other placoderms, the groove does not extend onto the postnasal plate. Some variation occurs among arthrodires. In antarctaspids, such as *Yujiangolepis* and *Panjiangosteus*, the supraorbital sensory groove extends anteriorly onto the rostral plate rather than the postnasal plate. A similar condition is also present in *Mulgaspis*. In some brachythoracids, such as *Millerosteus* and *Rolfosteus*, the anterior end of the supraorbital sensory groove terminates on the preorbital plate and does not reach the postnasal plate.
 
-349.  Pre-endolymphatic thickening: absent (0); present (1).
->  - Pre-endolymphatic thickening is present in brachthoracids, such as in *Harrytoombsia*. Stensio (1963b) considered that the pre-endolymphatic thickening is only present in brachythoracids.
+343.  Preorbital plate bearing a well-developed descending lamina: absent (0); present (1).
+> (New Character)
 
-350.  Postbranchial embayment formed by Anterior lateral plate: absent (0); present (1).
->  - This character is widely present in coccosteomorph arthrodires. In basally branching arthrodires, this character is missing.
+>  - This character is applicable only to taxa possessing a preorbital plate (see the discussion of Character 39 for details). In eubrachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Heintzichthys*, the skull roof is longitudinally arched, and the anterior part of the preorbital plate forms well-developed descending laminae. By contrast, in other placoderms, the skull roof is flat, and the preorbital plate lacks descending laminae.
 
-351.  Reduced postmarginal plate: absent (0); present (1).
->  - In coccosteomorph arthrodires, such as *Coccosteus*, *Rolfosteus*, and *Xiantingosteus*, the postmarginal plate is reduced to a small element, which forms the acute posterolateral corner of the skull roof. In other arthrodires, the postmarginal plate is broad.
+344.  Dermal contact between postsuborbital and marginal plates： absent (0); present (1).
+> (New Character)
 
-352.  Supraoral sensory groove: absent (0); present (1).
-> **Character 193 in "early gnathostome phylogeny github".**
+> - In most arthrodires, the postsuborbital plate is separated from the marginal plate by the submarginal plate. By contrast, in *Tubonasus* and *Fallacosteus*, the cheek plate arrangement is modified: the submarginal plate is shortened and positioned posterior to the postsuborbital plate, allowing the marginal plate to contact the postsuborbital plate directly.
 
-353.  Sub-median-dorsal plate tapers posterior: absent (0); present (1).
+345.  Pre-endolymphatic thickening: absent (0); present (1).
+> (New Character)
 
-354.  Dermal contact between postnasal and rostral plates: absent (0); present (1).
->  -  Separated postnasal and rostral plates is present in some incisoscutoids, including *Rolfosteus* and *Incisoscutum ritchiei*. 
->  -  In *Incisoscutum ritchiei*, a small gap is present between postnasal and rostral plate. Dennis and Miles (1981) interpreted this gap representing the largar incurrent opening. Dennis and Miles (1981): "There is no contact between the rostral and postnasal plates due to the large incurrent nasal openings. In *Rolfosteus*, the descending lamina of preorbital plate separates the rostral and postnasal plates.
+>  - This character is applicable only to taxa possessing a central plate. It describes the condition in brachythoracids, such as *Dunkleosteus*, in which the visceral surface of the central plate bears a well-developed thickening. By contrast, this thickening is absent in basally branching arthrodires. Stensiö (1963b) regarded the presence of the pre-endolymphatic thickening as a synapomorphy of brachythoracids.
 
-355.  Posterdorsal process of articular: absent (0); present (1).
+346.  Postbranchial embayment formed by Anterior lateral plate: absent (0); present (1).
+> (New Character)
 
-356.  Postocular crista of suborbital plate： absent (0); present (1).
->  -  absence of postocular crista is present in *Bruntonichthys*, *Bullerichthys*, and *Carolowilhelming*.
+>  - This character describes the condition in some brachythoracids, such as *Coccosteus*, *McNamaraspis*, and *Dunkleosteus*, in which the anterior margin of the anterior lateral plate bears a well-developed embayment, possibly accommodating the posterolateral corner of the skull roof. In some derived aspinothoracid arthrodires, such as *Heintzichthys*, *Gymnotrachelus*, and *Rhinosteus*, the anterior lateral plate is elongate and triangular, with a straight or slightly concave anterior margin, and the postbranchial embayment is absent. By contrast, this embayment is also absent in basally branching arthrodires and other placoderms.
 
-358.  Subocular crista of suborbital plate：absent (0); present (1).
+347.  Reduced postmarginal plate: absent (0); present (1).
+> (New Character)
+
+>  - In most brachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Heterosteus*, the postmarginal plate is reduced to a small, triangular element that forms the acute posterolateral corner of the skull roof. By contrast, in basally branching arthrodires and antiarchs, the postmarginal plate is relatively broad and quadrangular. In maxillate placoderms, the postmarginal plate is large and forms most of the anterolateral region of the skull roof.
+
+348.  Supraoral sensory groove: absent (0); present (1).
+> (New Character)
+
+> - This character is applicable only to taxa possessing a suborbital plate or its homologous element. The supraoral sensory groove is widely present on the suborbital plate in petalichthyids, acanthothoracids, and arthrodires. A similar sensory groove is also present on the jugal of *Entelognathus*. By contrast, the supraoral sensory groove is absent in some derived arthrodires, such as *Fallosteus*, *Parabelosteus*, and *Erromenosteus*.
+> - **Character 193 in "early gnathostome phylogeny github".**
+
+349.  Sub-median-dorsal plate tapers posterior: absent (0); present (1).
+> (New Character)
+
+> - This character is applicable only to taxa possessing a sub-median dorsal plate. In some incisoscutoids, such as *Torosteus*, *Incisoscutum*, and *Rolfosteus*, the sub-median dorsal plate tapers posteriorly and is roughly triangular in shape. By contrast, in other brachythoracids, the sub-median dorsal plate is quadrangular.
+
+350.  Dermal contact between postnasal and rostral plates: absent (0); present (1).
+> (New Character)
+
+>  -  This character is applicable only to taxa possessing both postnasal and rostral plates. In most arthrodires, tianchids, and *Xiushanosteus*, the postnasal plate contacts the rostral plate. By contrast, in *Incisoscutum ritchiei*, a small gap is present between the postnasal and rostral plates. Dennis and Miles (1981) interpreted this gap as representing the larger incurrent opening. In *Qilinyu*, the postnasal plate is positioned ventral to the skull roof, between the lacrimal, premedian, and orbital plates, and does not contact the rostral plate.
+
+351.  Posterdorsal process of articular: absent (0); present (1).
+> (New Character)
+
+>  -  In most coccosteomorph arthrodires, such as *Coccosteus*, *Tapinosteus*, *Harrytoombsia*, and *Eastmanosteus*, the articular bears a small posterior process near its posterior corner. Stensiö (1963) suggested that, in *Tapinosteus*, this process articulates with the detent process of the quadrate. By contrast, this process is absent in aspinothoracid and basally branching arthrodires.
+
+352.  Postocular crista of suborbital plate： absent (0); present (1).
+> (New Character)
+
+>  - This character is applicated in taxa bearing suborbital plate. In most brachythoracids, such as *Coccosteus*, *Harrytoombsia*, and *Dunkleosteus*, the dermal plates surrounding the orbit are thickened to form the supraorbital vault, postocular crista, and subocular crista. By contrast, in basally branching arthrodires, such as *Wuttagoonaspis*, *Bryantolepis*, and *Dicksonosteus*, the postocular and subocular cristae of the suborbital plate are absent. In some brachythoracids, such as *Bruntonichthys*, *Bullerichthys*, *Herasmius*, and *Carolowilhelming*, the postocular crista is secondarily absent.
+
+353.  Subocular crista of suborbital plate：absent (0); present (1).
+> (New Character)
+
+>  - This character is applicable to taxa possessing a suborbital plate. The subocular crista on the suborbital plate is widely present among brachythoracids. A similar crista is also present on the jugal of *Qilinyu*. By contrast, this crista is absent in other placoderms.
 
 359.  Dorsal crista of quadrate: absent (0); present (1).
+> (New Character)
 
 360.  Denticle on ventral surface of parasphenoid: absent (0); present (1).
 
