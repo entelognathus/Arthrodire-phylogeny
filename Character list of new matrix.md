@@ -2016,80 +2016,113 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 
 > - In some incisoscutoids, such as *Mcnamaraspis*, *Incisoscutum*, and *Fallocosteus*, the posterior margin of spinal plate bears a small notch. A similar condition is also present in *Pholidosteus*. By contrast, in other arthrodires and placoderms, this notch is absent.
 
-373.   Interolateral plates anteromesially extend: absent (0); present (1).
+368.   Interolateral plates anteromesially extend: absent (0); present (1).
 > (New Character)
 
 > - In eubrachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Heintzichthys*, the interolateral plates extend anteromedially, forming a convex anteroventral margin of the trunk shield. By contrast, in basally branching arthrodires, the interolateral plates do not extend anteromedially, and the anteroventral margin of the trunk shield is relatively straight. A similar anteromedial extension of the interolateral plates is also present in *Entelognathus* and *Romundina*.
 
-374.   Orbtial autopalatine process：absent (0); present (1).
+369.   Orbtial autopalatine process：absent (0); present (1).
 >  (New Character)
 
-> - In some incisoscutoids, including *Harrytoombsia*, *Torosteus*, and *Mcnamaraspis*, a small process between
+> - In some incisoscutoids, including *Harrytoombsia*, *Torosteus*, and *McNamaraspis*, a small process is present at the junction of the postocular and infraocular cristae of the suborbital plate. Gardiner and Miles (1990) termed this structure the mesial process and suggested that it probably served as an attachment site for a branch of the adductor mandibular muscle. Long (1995) compared this process among different incisoscutoids and suggested that it most probably served as a bracing or attachment point for a lateral ligamentous connection between the autopalatine and the suborbital plate. Accordingly, he proposed the term orbital autopalatine process for this structure. By contrast, this process is absent in other placoderms.
 
-375.  Anterior margin of the rostral plate: straight (0); round (1); strongly point (2). Ordered.
+370.  Anterior margin of the rostral plate: straight (0); round (1); strongly point (2). Ordered.
+>  (New Character)
 
-376.  Midline contact between paired preorbital plates: straight (0); sinuous (1).
+> - In most placoderms, the anterior margin of the rostral plate is straight or rounded. In some brachythoracids, such as *Maideria*, *Camuropiscis*, and *Tubonasus*, the rostral plate is elongate and bears a strongly pointed anterior margin. By contrast, in some antiarchs, such as *Parayunnanolepis*, the anterior margin of the rostral plate is concave.
 
-377.  Nuchal plate embayment of central plate: absent (0); shallow (1); developed (2).
+371.  Midline contact between paired preorbital plates: straight (0); sinuous (1).
+>  (New Character)
 
-378.  Sublingual process of the suborbital plate: absent (0); present (1).
-> - There is no linguiform process in *Mlanosteus*, in contrast to what is known in other brachythoracids (e.g., Dunkleosteus; Heintz, 1932, figs. 21–22; or Pachyosteus bulla, Stensiö, 1963, fig. 99D). The absence of a linguiform process is also observed in Rhinosteus and Microsteus augusticeps (Stensiö, 1963, figs. 100e, 101b)
+> - This character is applicable only to taxa in which the paired preorbital plates meet along the midline. In most placoderms, the median suture between the paired preorbital plates is straight. By contrast, in some brachythoracids, such as camuropiscids, *Arenipiscis*, and *Antineosteus*, this suture is sinuous. A similar condition is also present in some phyllolepids and *Xiushanosteus*. In other placoderms, the median suture is straight.
 
-380.  Postpineal plate: absent (0); present (1).
-> In some groenlandaspids, such as *Groenlandaspis*, *Africanaspis*, and *Turrisaspis*, the pineal plate is divided by a distinct pineal suture into anterior and posterior portions, referred to as the anterior and posterior pineal plates. In *Aficanaspis*, the presence of pineal pit on the visceral surface of posterior pineal plate indicates that it is the real pineal plate. Here, we interpret the posterior pineal plate as pineal plate rather than a true postpineal plate, and therefore consider it non-homologous with the postpineal plate of acanthothoracids.  
+372.  Nuchal plate embayment of central plate: absent (0); shallow (1); developed (2).
+>  (New Character)
 
-381.  Central plate bears a small anteriorly projecting process where the suparorbital sensory groove or canal passes on to the preorbital plate: absent (0); present (1).
+> - In most brachythoracids, such as *Coccosteus*, *Harrytoombsia*, and *Buchanosteus*, the nuchal plate is trapezoidal, with its anterolateral corners extending towards the central plate and forming embayments in the posteromedial margin of the central plate. In some brachythoracids, such as *Eastmanosteus*, *Golshanichthys*, and *Kendrickichthys*, the anterolateral corners of the nuchal plate are more strongly developed, forming deeper embayments along the suture with the central plate.
 
-382.  Postorbital plate bears a posterirly projecting process where the infraorbital sensory line passes on the marginal plate; absent (0); present (1).
+373.  Sublingual process of the suborbital plate: absent (0); present (1).
+>  (New Character)
 
-383.  Incision of subocular ridge: absent (0); present (1).
+> - This character is applicable only to taxa possessing a suborbital plate. In eubrachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Brachyosteus*, the suborbital lamina bears a mesial thickening that forms the sublingual process. By contrast, the sublingual process is absent in basally branching arthrodires and other placoderms. However, in some aspinothoracid arthrodires, including *Stenosteus*, *Gymnotrachelus*, *Rhinosteus*, and *Melanosteus*, the sublingual process is secondarily absent.
 
-384.  Sclerotic plate: absent (0); present (1). 
+374.  Postpineal plate: absent (0); present (1).
+>  (New Character)
+
+> - In plaocderms, the postpineal plate is only present in *Romundina*, *Palaeacanthaspis*, and antiarchs. In other placoderms, this plate is absent. In some groenlandaspids, such as *Groenlandaspis*, *Africanaspis*, and *Turrisaspis*, the pineal plate is divided by a distinct pineal suture into anterior and posterior portions, referred to as the anterior and posterior pineal plates. In *Aficanaspis*, the presence of pineal pit on the visceral surface of posterior pineal plate indicates that it is the real pineal plate. Here, we interpret the posterior pineal plate as pineal plate rather than a true postpineal plate, and therefore consider it non-homologous with the postpineal plate of acanthothoracids.  
+
+375.  Central plate bears a small anteriorly projecting process where the supraorbital sensory groove or canal passes on to the preorbital plate: absent (0); present (1).
+>  (New Character)
+
+> - This character is applicable only to taxa possessing both a central plate and a supraorbital sensory groove. In incisoscutoids, such as *Harrytoombsia*, *Xiantingosteus*, and *Incisoscutum*, the central plate bears a small anteriorly projecting process at the point where the supraorbital sensory groove or canal continues onto the preorbital plate. A similar condition is also present in *Parabelosteus*, *Kendrichthys*, and *Plourdosteus*. By contrast, this process is absent in other placoderms.
+
+376.  Postorbital plate bears a posterirly projecting process where the infraorbital sensory line passes on the marginal plate; absent (0); present (1).
+>  (New Character)
+
+> - This character is applicable only to taxa possessing a postorbital plate. In incisoscutoids, such as *Harrytoombsia*, *Xiantingosteus*, and *Incisoscutum*, the postorbital plate bears a posteriorly projecting process at the point where the infraorbital sensory line continues onto the marginal plate. A similar condition is also present in *Watsonosteus*, *Elmosteus*, and *Bullerichthys*. By contrast, this process is absent in other placoderms.
+
+377.  Incision of subocular ridge: absent (0); present (1).
+>  (New Character)
+
+> - In some eubrachythoracids, such as *Harrytoombsia*, *Eastmanosteus*, and *Bullerichthys*, an incision is present between the anterior end of the suborbital lamina and the sublingual process. By contrast, this incision is absent in some derived aspinothoracid arthrodires, including *Stenosteus*, *Gymnotrachelus*, and *Rhinosteus*.
+
+378.  Sclerotic plate: absent (0); present (1). 
+> Burrow et al. (2011); Giles et al. (2015), Character 52; Choo et al. (2017), Character 277; King et al. (2017), Character 213; Castiello (2018), Character 212; Zhu Y. et al. (2022), Character 207; Andreev et al. (2022), Character 52; Brazeau et al. (2023), Character 218. Cui et al. (2023), Character 207; Lu et al. (2026), Character 203; Zhu Y. et al. (2026), Character 203. Klug et al. (2023), Character 22. Burrow et al. 2016; Coates et al. 2018; Giles, Friedman, et al. 2015; Qiao et al. 2016; Zhu et al. 2016
 
 > **Character 203 in "early gnathostome phylogeny github".**
+> - The sclerotic ring is widely present among placoderms and osteostracans. By contrast, it is absent in galeaspids.
 
-386.  Number of sclerotic plate: four (0); three (1).
-> In arthrodires and ptyctodonts, there have four sclerotic plates. Antiarchs bears three sclerotic plates.
+379.  Number of sclerotic plate: four (0); three (1).
+> Zhu et al. (2009, Character 57), and references therein; Zhu et al. (2013), Character 170; Choo et al. (2017), Character 241; King et al. (2017), Character 204; Castiello (2018), Character 203; Zhu Y. et al. (2022), Character 208; Brazeau et al. (2023), Character 209. Cui et al. (2023), Character 208; Lu et al. (2026), Character 204; Zhu Y. et al. (2026), Character 204. Klug et al. (2023), Character 23. Burrow et al. 2016; Qiao et al. 2016.
 
-> **Modified from Character 204 in "early gnathostome phylogeny github".**
+> -  In arthrodires and ptyctodonts, there have four sclerotic plates. Antiarchs bears three sclerotic plates.
+> -  **Modified from Character 204 in "early gnathostome phylogeny github".**
 
-388.  Sclerotic plate: narrow (0); broad (1).
-    
-389.  Occipital cross commisural sensory canal/groove runs cross the extrascapular: absent (0); present (1).
+380.  Sclerotic plate: narrow (0); broad (1).
+>  (New Character)
 
->  -  This character is present in some coccosteoids
+> - This character described the conditon in some derived eubrachythoarcids, such as *Dunkleosteus*, *Belosteus*, and *Hadrosteus*, in which the sclerotic plate is broad. A similar condition is also present in *Entelognathus*.
 
-> **Character 197 in "early gnathostome phylogeny github".**
+381.  Occipital cross commisural sensory canal/groove runs cross the extrascapular: absent (0); present (1).
+>  (New Character)
 
-387.  Posterior ventrolateral plate with posteriorly directed lateral spine： absent (0); present (1).
->  -  This character is present in some coccosteids, such as *Coccosteus* and *Millerosteus*. A similar condition occurs in *Entelognathus*, in which the posterior spine comprises both dorsal and ventral laminae, whereas in coccosteid arthrodires, the spine consists only of a ventral lamina.
+>  -  In *Eurycaraspis*, *Groenlandaspis*, *Holonema*, and some coccosteoids, the occipital cross commisural sensory canal extends posteriorly cross the extrascapular plate. 
 
-388.  Path of central canal onto central plate: direct (0); with anterior projection before entering central plate (1).
+382.  Posterior ventrolateral plate with posteriorly directed lateral spine： absent (0); present (1).
+>  (New Character)
 
-389.  Paired pits on the internal side of the nuchal plate separated by a median septum：absent (0); present (1).
+>  - This character describes the condition in some coccosteids, including *Coccosteus*, *Watsonosteus*, and *Millerosteus*, in which the posterior ventral plate bears a posteriorly directed lateral spine. A similar condition occurs in *Entelognathus*, where the spine comprises both dorsal and ventral laminae. By contrast, in coccosteid arthrodires, the spine consists only of a ventral lamina, and it is absent in other placoderms.
+
+383.  Path of central sensory canal onto central plate: direct (0); with anterior projection before entering central plate (1).
+>  (New Character)
+
+>  - This character is applicable only to taxa possessing both a central plate and a central sensory canal. In most eubrachythoracids, the central sensory canal extends anteriorly before entering the central plate, forming an anterior projection. By contrast, in non-eubrachythoracid arthrodires and other placoderms, the central sensory canal follows a straight course.
+
+384.  Paired pits on the internal side of the nuchal plate separated by a median septum：absent (0); present (1).
 > -  Miles & Dennis (1979), Character 11; Dennis & Miles (1981), Character 10
-> -  Stensiö (1963) interpreted these pits as attachment sites for the levator muscle. However, several subsequent authors (Miles and Westoll, 1968; Miles, 1971; White and Toombs, 1972; Young, 1979; Long, 2014; Engelman et al., 2025; Xue et al., 2025) did not follow this interpretation and instead suggested that the pits accommodated the dorsal processes of the endocranium.
+
+> -  This character is applicable only to taxa possessing a nuchal plate. In phlyctaeniids and brachythoracids, the visceral surface of the nuchal plate bears a pair of pits separated by a median septum. A similar condition is also present in *Eurycaraspis* and antiarchs. By contrast, these pits are absent in other placoderms. Stensiö (1963) interpreted these pits in arthrodires as attachment sites for the levator muscle. However, several subsequent authors (Miles and Westoll, 1968; Miles, 1971; White and Toombs, 1972; Young, 1979; Long, 2014; Engelman et al., 2025; Xue et al., 2025) did not follow this interpretation and instead suggested that the pits accommodated the dorsal processes of the endocranium.
 
 >  - **Character 147 in "early gnathostome phylogeny github".**  Paired pits on ventral surface of nuchal or median extrascapular plate: (0) absent; (1) present. 
 
-391.  Median posterior process of nuchal plate：absent (0); present (1).
+385.  Median posterior process of nuchal plate：absent (0); present (1).
 
-392.  Pre-endolymphatic thickening: normal or weakly developed (0); strongly developed (1).
+386.  Pre-endolymphatic thickening: normal or weakly developed (0); strongly developed (1).
 
-393.  T-shaped thickening on the visceral surface of anterior median ventral plate: absent (0); present (1).
+387.  T-shaped thickening on the visceral surface of anterior median ventral plate: absent (0); present (1).
 >  - This character is present in *Dunkleosteus* and *Panxiosteus*.
 
-393.  Postnuchal process: small (0); large (1).
+388.  Postnuchal process: small (0); large (1).
 >  -  Weakly developed postnuchal plate is present in some dunkleosteus, such as *Dunkleosteus*, *Westralichthys*, and *Golshanichthys*.
 
-394.  Dermal bone with large overlap areas: absent (0); present (1).
+389.  Dermal bone with large overlap areas: absent (0); present (1).
 >  Lelièvre *et al.* (1981).
 
-395.  Lingual fossa (medial fossae in Lelièvre *et al.*, 1981) on the infragnathal bone: absent (0); present (1).
+400.  Lingual fossa (medial fossae in Lelièvre *et al.*, 1981) on the infragnathal bone: absent (0); present (1).
 >  -  Lebedev et al. (2023) discussed the general morphology and terminology of the gnathal bones in dunkleosteid arthrodires, recognising three principal structures on the lingual surface of the oral division of the infragnathal: the lingual fossa, the Meckelian contact area, and the anterior process of the adductor division. The latter two structures are widely present in the infragnathals of arthrodires. The Meckelian contact area forms a groove on the ventral surface of the oral division. The lingual fossa is located on the lingual surface, between the symphyseal odontoid and the posterior corner, and sometimes forms a slight swelling that overhangs this region. According to Lebedev et al. (2023), this structure is restricted to dunkleosteid arthrodires, including *Dunkleosteus*, *Elmosteus*, and *Golshanichthys*. The lingual fossa is generally divided into anterior and posterior portions by a buttress extending along the intermediate odontoid. The anterior process of the adductor division is situated between the lingual fossa and the Meckelian contact area. Its surface is smooth and slightly concave, whereas this structure is absent or poorly developed in coccosteomorph arthrodires.
 >  -  <img width="459" height="204" alt="image" src="https://github.com/user-attachments/assets/9e3eebaa-8808-4e8f-80a5-cbdfbbab4e5f" />
 
-396.  Semicircular ridge bound posteriorly to the pineal pit on the visceral surface of the pineal plate: absent (0); present (1),
+401.  Semicircular ridge bound posteriorly to the pineal pit on the visceral surface of the pineal plate: absent (0); present (1),
 >  -  This character is present in some pachyosteomorph arthrodires, such as *Dunklesoteus*, *Eastmanosteus*, and *Titanichthys*.
 
 397.  Posterior teeth on the posterior superognathal: absent (0); present (1).
