@@ -2106,59 +2106,78 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 >  - **Character 147 in "early gnathostome phylogeny github".**  Paired pits on ventral surface of nuchal or median extrascapular plate: (0) absent; (1) present. 
 
 385.  Median posterior process of nuchal plate：absent (0); present (1).
+> (New Character)
+
+> - This character is applicable only to taxa possessing a nuchal plate. In phlyctaeniids and brachythoracids, the posterior margin of the nuchal plate bears a median posterior process. Similar processes are also present in *Wijdeaspis*, *Arabosteus*, *Sudaspis*, and *Romundina*. By contrast, this process is absent in other placoderms.
 
 386.  Pre-endolymphatic thickening: normal or weakly developed (0); strongly developed (1).
+> (New Character)
+
+> - This character is applicable only to taxa possessing a pre-endolymphatic thickening. In some dunkleosteioids, including *Golshanichthys*, *Westralichthys*, and *Dunkleosteus*, the pre-endolymphatic thickening is strongly developed. By contrast, in other placoderms, this thickening is weakly developed or moderately developed.
 
 387.  T-shaped thickening on the visceral surface of anterior median ventral plate: absent (0); present (1).
->  - This character is present in *Dunkleosteus* and *Panxiosteus*.
+> (New Character)
+
+> - This character is applicable only to taxa possessing an anterior median ventral plate. In some coccosteomorph arthrodires and dunkleosteioids, the visceral surface of the anterior median ventral plate bears a T-shaped thickening. A similar thickening is also present in some phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*. By contrast, this thickening is absent in other placoderms.
 
 388.  Postnuchal process: small (0); large (1).
->  -  Weakly developed postnuchal plate is present in some dunkleosteus, such as *Dunkleosteus*, *Westralichthys*, and *Golshanichthys*.
+>  (New Character)
+
+> - This character is applicable only to taxa possessing a postnuchal process. In most brachythoracids, such as *Coccosteus*, *Dunkleosteus*, and *Belosteus*, the postnuchal process is small or narrow. By contrast, in some brachythoracids, such as *Millerosteus*, *Rhachiosteus*, and *Torosteus*, the postnuchal process is relatively large and elongate. A similar condition is also present in the basally branching arthrodire *Edgellaspis*.
 
 389.  Dermal bone with large overlap areas: absent (0); present (1).
 >  Lelièvre *et al.* (1981).
 
-400.  Lingual fossa (medial fossae in Lelièvre *et al.*, 1981) on the infragnathal bone: absent (0); present (1).
+> - In most placoderms, the dermal plates of the skull roof exhibit relatively narrow overlapping regions, with comparatively straight sutures between adjacent plates. By contrast, in some brachythoracids, such as *Coccosteus*, *Dhanguura*, and *Eastmanosteus*, the dermal plates exhibit broad overlapping regions, resulting in sinuous sutures between adjacent plates.
+
+390.  Lingual fossa (medial fossae in Lelièvre *et al.*, 1981) on the infragnathal bone: absent (0); present (1).
+> (New Character)
+
 >  -  Lebedev et al. (2023) discussed the general morphology and terminology of the gnathal bones in dunkleosteid arthrodires, recognising three principal structures on the lingual surface of the oral division of the infragnathal: the lingual fossa, the Meckelian contact area, and the anterior process of the adductor division. The latter two structures are widely present in the infragnathals of arthrodires. The Meckelian contact area forms a groove on the ventral surface of the oral division. The lingual fossa is located on the lingual surface, between the symphyseal odontoid and the posterior corner, and sometimes forms a slight swelling that overhangs this region. According to Lebedev et al. (2023), this structure is restricted to dunkleosteid arthrodires, including *Dunkleosteus*, *Elmosteus*, and *Golshanichthys*. The lingual fossa is generally divided into anterior and posterior portions by a buttress extending along the intermediate odontoid. The anterior process of the adductor division is situated between the lingual fossa and the Meckelian contact area. Its surface is smooth and slightly concave, whereas this structure is absent or poorly developed in coccosteomorph arthrodires.
 >  -  <img width="459" height="204" alt="image" src="https://github.com/user-attachments/assets/9e3eebaa-8808-4e8f-80a5-cbdfbbab4e5f" />
 
-401.  Semicircular ridge bound posteriorly to the pineal pit on the visceral surface of the pineal plate: absent (0); present (1),
->  -  This character is present in some pachyosteomorph arthrodires, such as *Dunklesoteus*, *Eastmanosteus*, and *Titanichthys*.
+391.  Semicircular ridge bound posteriorly to the pineal pit on the visceral surface of the pineal plate: absent (0); present (1),
+> (New Character)
 
-397.  Posterior teeth on the posterior superognathal: absent (0); present (1).
->  -  This character is present in dunkleosteus, such as *Dunkleosteus* and *Eastmanosteus*.
+>  -  This character describes the condition in some pachyosteomorph arthrodires, such as *Dunkleosteus*, *Eastmanosteus*, and *Titanichthys*, in which the visceral surface of the pineal plate is thickened to form a semicircular ridge posterior to the pineal pit. A similar condition is also present in some coccosteomorph arthrodires, as well as in *Maideria* and *Shearsbyaspis*. By contrast, this ridge is absent in other placoderms.
 
-398.  Inner arcade of dorsal teeth on the lingual surface of the bitting region of inferognathal: absent (0); present (1).
+392.  Posterior teeth on the posterior superognathal: absent (0); present (1).
+> (New Character)
+
+>  - In some dunkleosteioids, such as *Dunkleosteus* and *Eastmanosteus*, the posterior margin of the lateral lamina of the posterior supragnathal plate bears several small posteriorly directed teeth. By contrast, these teeth are absent in other arthrodires.
+
+393.  Inner arcade of dorsal teeth on the lingual surface of the bitting region of inferognathal: absent (0); present (1).
+
 >  -  The lingual surface of the biting region bears some inner arcade of dorsal teeth near the dorsal margin, as in *Camuropiscis*, *Xiantingosteus*, and the juvenile specimen of *Incisoscutum ritchiei*.
 
-399.  Downward process beneath the symphysisal toothrows: absent (0); present (1).
+394.  Downward process beneath the symphysisal toothrows: absent (0); present (1).
 >  -  The lingual surface of the biting region in *Xiantingosteus* bears some inner arcade of dorsal teeth near the dorsal margin, as in *Camuropiscis* and the juvenile specimen of *Incisoscutum ritchiei*.
 
-400.   Dorsal branch of the main lateral line on the median dorsal plate: medial position (0); posterior position (1).
+395.   Dorsal branch of the main lateral line on the median dorsal plate: medial position (0); posterior position (1).
 >  -  In incisoscutoids, dorsal branch of the main lateral line runs along the posterior margin of the median dorsal plate. In coccosteoids, dorsal branch of the main lateral line is positioned median on the median dorsal plate.
 
-401.   Subglenoid process: absent or negligible (0); present (1).
+396.   Subglenoid process: absent or negligible (0); present (1).
 >  -  In incisoscutoids, subglenoid process is absent or negligible
 
-402.   Roughly circular depression surround the buccohypophysial foramen: absent (0); present (1).
+397.   Roughly circular depression surround the buccohypophysial foramen: absent (0); present (1).
 >  -  This character is present in *Eastmanosteus*. Dennis-Bryan (1987): Lateral to the foramen, at either side, the ventral groove is deeper and wider than elsewhere and forms a roughly circular depression (c.dep). Kulczycki (1956: pl. 1C) also noticed this feature in Dinichthys cf. pustulosus though it is unlabelled in his drawing.
 
-403.   Ventral groove of the main lateral line terminates on the anterior dorsolateral plate: absent (0); present (1).
+398.   Ventral groove of the main lateral line terminates on the anterior dorsolateral plate: absent (0); present (1).
 ![Fig  8](https://github.com/user-attachments/assets/e385a893-f7b4-4697-ac4e-269fa86c0b8b)
 
-404.   Posterior spine of median dorsal plate: absent (0); present (1).
+399.   Posterior spine of median dorsal plate: absent (0); present (1).
 <img width="393" height="391" alt="image" src="https://github.com/user-attachments/assets/0e21220e-d9e4-4507-9185-31360525637c" />
 
-405.   The supraoral and infraorbital sensory grooves are parallel before diverging: absent (0); present (1).
+400.   The supraoral and infraorbital sensory grooves are parallel before diverging: absent (0); present (1).
 >  -  This character is present in *Gymnotrachelus*, *Titanichthys*, and *Homostius*.
 <img width="1199" height="438" alt="image" src="https://github.com/user-attachments/assets/ca4c89fb-3944-47b0-b6e5-eb35c5635578" />
 
-406.   Anteroventral notch of postsuborbital plate: absent (0); present (1).
+401.   Anteroventral notch of postsuborbital plate: absent (0); present (1).
 >  -  Boyle and Ryan (2017): "There is an anteroventral notch that creates a gap between the postsuborbital and suborbital plates, which has also been noted in at least one specimen of *Gymnotrachelus*".
 >  -  This character is also present in  *Bungartius*.
 <img width="557" height="313" alt="image" src="https://github.com/user-attachments/assets/6be3532f-addf-4f73-b266-6fa61f6d3738" />
 
-407.   Dermal contact between submarginal and suborbital plates: absent (0); present (1).
+402.   Dermal contact between submarginal and suborbital plates: absent (0); present (1).
 >  -  In some aspinothoracids, such as *Titanichthys*, *Gymnotrachelus*, and *Bungartius*, the submarginal and suborbital plates are separate by the postsuborbital plate.
 <img width="539" height="194" alt="image" src="https://github.com/user-attachments/assets/b3d78ab8-51fd-469a-8680-b9d283ad7a89" />
 
