@@ -2147,46 +2147,70 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 >  - In some dunkleosteioids, such as *Dunkleosteus* and *Eastmanosteus*, the posterior margin of the lateral lamina of the posterior supragnathal plate bears several small posteriorly directed teeth. By contrast, these teeth are absent in other arthrodires.
 
 393.  Inner arcade of dorsal teeth on the lingual surface of the bitting region of inferognathal: absent (0); present (1).
+> (New Character)
 
 >  - In some incisoscutoids, such as *Camuropiscis*, *Xiantingosteus*, and the juvenile specimen of *Incisoscutum ritchiei*, the lingual surface of the biting region of the inferognathal bears an inner arcade of dorsal teeth near its dorsal margin. By contrast, this teeth is absent in other placoderms.
 
 394.  Downward process beneath the symphysisal toothrows: absent (0); present (1).
->  -  The lingual surface of the biting region in *Xiantingosteus* bears some inner arcade of dorsal teeth near the dorsal margin, as in *Camuropiscis* and the juvenile specimen of *Incisoscutum ritchiei*.
+> (New Character)
+
+> - In coccosteomorph arthrodires, such as *Coccosteus*, *Plourdosteus*, and *Harrytoombsia*, the inferognathal bears a ventrally directed process at its anterior end, beneath the symphysial tooth rows. By contrast, this process is absent in other placoderms.
 
 395.   Dorsal branch of the main lateral line on the median dorsal plate: medial position (0); posterior position (1).
->  -  In incisoscutoids, dorsal branch of the main lateral line runs along the posterior margin of the median dorsal plate. In coccosteoids, dorsal branch of the main lateral line is positioned median on the median dorsal plate.
+> (New Character)
+
+>  - This character is applicable only to taxa in which the median dorsal plate bears the dorsal branch of the main lateral line. In incisoscutoids, such as *Xiantingosteus*, *Rolfosteus*, and *Incisoscutum*, the dorsal branch of the main lateral line runs along the posterior margin of the median dorsal plate. By contrast, in coccosteoids, such as *Coccosteus*, *Millerosteus*, and *Dickosteus*, this branch runs along the midline of the median dorsal plate.
 
 396.   Subglenoid process: absent or negligible (0); present (1).
->  -  In incisoscutoids, subglenoid process is absent or negligible
+> (New Character)
+
+>  - In brachythoracids and phlyctaeniids, the anterior dorsolateral plate bears a neck condyle and, ventral to it, a subglenoid process. By contrast, the subglenoid process is absent in other placoderms. However, in some derived brachythoracids, such as incisoscutoids, the subglenoid process is secondarily absent or only weakly developed.
 
 397.   Roughly circular depression surround the buccohypophysial foramen: absent (0); present (1).
->  -  This character is present in *Eastmanosteus*. Dennis-Bryan (1987): Lateral to the foramen, at either side, the ventral groove is deeper and wider than elsewhere and forms a roughly circular depression (c.dep). Kulczycki (1956: pl. 1C) also noticed this feature in Dinichthys cf. pustulosus though it is unlabelled in his drawing.
+> (New Character)
+
+>  -  This character is only applicated in the taxa bearing parasphenoid. This character is present only in *Eastmanosteus*, including *E. calliaspis* and *E. pustulosus*. Dennis-Bryan (1987) described the parasphenoid of *Eastmanosteus* as having a ventral groove that is deeper and wider on either side of the buccohypophysial foramen, forming a roughly circular depression (c.dep). This feature is also visible in the illustration of *E. pustulosus* provided by Kulczycki (1956: pl. 1C), although it is not labelled. By contrast, this depression is absent in other placoderms.
 
 398.   Ventral groove of the main lateral line terminates on the anterior dorsolateral plate: absent (0); present (1).
+> (New Character)
+
+>  - This character is applicable only to taxa possessing a ventral groove of the main lateral line. In some incisoscutoids and *Buchanosteus*, the ventral groove of the main lateral line is short and does not reach the posteroventral margin of the anterior dorsolateral plate. By contrast, in other coccosteomorph arthrodires, this groove does not terminate on the anterior dorsolateral plate.
 ![Fig  8](https://github.com/user-attachments/assets/e385a893-f7b4-4697-ac4e-269fa86c0b8b)
 
 399.   Posterior spine of median dorsal plate: absent (0); present (1).
+> (New Character)
+
+>  - In some coccosteoids, including *Coccosteus*, *Millerosteus*, *Dickosteus*, and *Protitanichthys*, the median dorsal plate is strongly convex, forming a posterior spine. By contrast, in other placoderms, the posterior spine is absent.
 <img width="393" height="391" alt="image" src="https://github.com/user-attachments/assets/0e21220e-d9e4-4507-9185-31360525637c" />
 
 400.   The supraoral and infraorbital sensory grooves are parallel before diverging: absent (0); present (1).
->  -  This character is present in *Gymnotrachelus*, *Titanichthys*, and *Homostius*.
+> (New Character)
+
+>  - This character is applicable only to taxa possessing a suborbital plate and both supraoral and infraorbital sensory canals. In *Gymnotrachelus*, *Titanichthys*, *Tafilalichthys*, and *Homostius*, the supraoral sensory canal is C-shaped and does not connect with the infraorbital sensory canal. By contrast, in other placoderms, the supraoral and infraorbital sensory grooves run parallel to each other before diverging.
 <img width="1199" height="438" alt="image" src="https://github.com/user-attachments/assets/ca4c89fb-3944-47b0-b6e5-eb35c5635578" />
 
 401.   Anteroventral notch of postsuborbital plate: absent (0); present (1).
->  -  Boyle and Ryan (2017): "There is an anteroventral notch that creates a gap between the postsuborbital and suborbital plates, which has also been noted in at least one specimen of *Gymnotrachelus*".
->  -  This character is also present in  *Bungartius*.
+> (New Character)
+
+>   -This character is applicable only to taxa possessing a postsuborbital plate. In some aspinothoracid arthrodires, such as *Bruntonichthys*, *Titanichthys*, and *Hlavinichthys*, the postsuborbital plate bears an anteroventral notch that creates a gap between the postsuborbital and suborbital plates. By contrast, in other placoderms, this notch is absent.
 <img width="557" height="313" alt="image" src="https://github.com/user-attachments/assets/6be3532f-addf-4f73-b266-6fa61f6d3738" />
 
 402.   Dermal contact between submarginal and suborbital plates: absent (0); present (1).
->  -  In some aspinothoracids, such as *Titanichthys*, *Gymnotrachelus*, and *Bungartius*, the submarginal and suborbital plates are separate by the postsuborbital plate.
+> (New Character)
+
+>  - This character is applicable only to taxa possessing both submarginal and suborbital plates. In most brachythoracids, the submarginal plate is long and narrow and contacts the suborbital plate anteriorly. In some aspinothoracids, such as *Titanichthys*, *Gymnotrachelus*, and *Bungartius*, the submarginal and suborbital plates are separated by the postsuborbital plate. A similar condition is also present in some incisoscutoids and basally branching arthrodires, such as *Fallocosteus* and *Kujdanowiaspis*.
 <img width="539" height="194" alt="image" src="https://github.com/user-attachments/assets/b3d78ab8-51fd-469a-8680-b9d283ad7a89" />
 
 408.   The anterior portion of the inferognathal curves ventromedially: absent (0); present (1).
->  -  This character is present in *Bungartius* and *Titanichthys*, and possibly correlated with their suspension-feeding adaptation.
+>  (New Character)
+
+> -  This character describes the condition present in some derived aspinothoracid arthrodires, such as *Bungartius* and *Titanichthys*, in which the anterior portion of the inferognathal curves ventromedially. This condition is possibly associated with their adaptation to suspension feeding. By contrast, in other placoderms, this condition is absent.
 <img width="546" height="270" alt="image" src="https://github.com/user-attachments/assets/b59bdfc0-3f81-41bb-ba60-0f462c602aba" />
 
-409.   Occlusal surface of infragnathal plate: present (0); absent (1).
->  -  This character is present in *Bungartius* and *Titanichthys*, and possibly correlated with their suspension-feeding adaptation.
+409.   Occlusal surface of inferognathal plate: present (0); absent (1).
+>  (New Character) 
+
+> -  In some derived aspinothoracid arthrodires, including *Hlavinichthys*, *Paramylostoma*, *Bungartius*, and *Titanichthys*, the anterior portion of the inferognathal is smooth and lacks an occlusal surface. This morphology is possibly associated with their adaptation to suspension feeding. By contrast, in other placoderms, the inferognathal typically bears an occlusal surface.
 
 410.   Lateral embayment of median dorsal plate: absent (0); present (1).
 >  -  This character is present in *Bungartius*, *Titanichthys*, and *Bungartius*.
