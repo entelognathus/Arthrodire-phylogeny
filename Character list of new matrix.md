@@ -2148,7 +2148,7 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 
 393.  Inner arcade of dorsal teeth on the lingual surface of the bitting region of inferognathal: absent (0); present (1).
 
->  -  The lingual surface of the biting region bears some inner arcade of dorsal teeth near the dorsal margin, as in *Camuropiscis*, *Xiantingosteus*, and the juvenile specimen of *Incisoscutum ritchiei*.
+>  - In some incisoscutoids, such as *Camuropiscis*, *Xiantingosteus*, and the juvenile specimen of *Incisoscutum ritchiei*, the lingual surface of the biting region of the inferognathal bears an inner arcade of dorsal teeth near its dorsal margin. By contrast, this teeth is absent in other placoderms.
 
 394.  Downward process beneath the symphysisal toothrows: absent (0); present (1).
 >  -  The lingual surface of the biting region in *Xiantingosteus* bears some inner arcade of dorsal teeth near the dorsal margin, as in *Camuropiscis* and the juvenile specimen of *Incisoscutum ritchiei*.
