@@ -694,7 +694,7 @@ yes, as are taxa with dorsal nostrils.
 > - Zhu et al. (2009, Character 29), and references therein; Zhu et al. (2013), Character 167; Choo et al. (2017), Character 176; King et al. (2017), Character 191; Castiello (2018), Character 190; Zhu Y. et al. (2022), Character 209; Brazeau et al. (2023), Character 197. Cui et al. (2023), Character 209; Lu et al. (2026), Character 205; Zhu Y. et al. (2026), Character 205.
 
 > - **Character 205 in "early gnathostome phylogeny github".**
-> - Some arthrodires, including *Groenlandaspis*, *Holonema*, and coccosteomorphs, possess two pairs of extracapular plates. By contrast, other placoderms possess only a single pair of extracapular plates.
+> - Some arthrodires, including *Groenlandaspis*, *Holonema*, and coccosteomorphs, possess one pairs of extracapular plates. By contrast, other placoderms possess only a single extracapular plate.
 
 128.  Number of median dorsal plates: (0) one; (1) two; (2) three.
 > King et al. (2017), Character 445; Castiello (2018), Character 434; Zhu Y. et al. (2022), Character 599; Brazeau et al. (2023), Character 450; Cui et al. (2023), Character 598; Trinajstic et al. (2019), character 3.
