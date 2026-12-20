@@ -2201,98 +2201,107 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 >  - This character is applicable only to taxa possessing both submarginal and suborbital plates. In most brachythoracids, the submarginal plate is long and narrow and contacts the suborbital plate anteriorly. In some aspinothoracids, such as *Titanichthys*, *Gymnotrachelus*, and *Bungartius*, the submarginal and suborbital plates are separated by the postsuborbital plate. A similar condition is also present in some incisoscutoids and basally branching arthrodires, such as *Fallocosteus* and *Kujdanowiaspis*.
 <img width="539" height="194" alt="image" src="https://github.com/user-attachments/assets/b3d78ab8-51fd-469a-8680-b9d283ad7a89" />
 
-408.   The anterior portion of the inferognathal curves ventromedially: absent (0); present (1).
+403.   The anterior portion of the inferognathal curves ventromedially: absent (0); present (1).
 >  (New Character)
 
 > -  This character describes the condition present in some derived aspinothoracid arthrodires, such as *Bungartius* and *Titanichthys*, in which the anterior portion of the inferognathal curves ventromedially. This condition is possibly associated with their adaptation to suspension feeding. By contrast, in other placoderms, this condition is absent.
 <img width="546" height="270" alt="image" src="https://github.com/user-attachments/assets/b59bdfc0-3f81-41bb-ba60-0f462c602aba" />
 
-409.   Occlusal surface of inferognathal plate: present (0); absent (1).
+404.   Occlusal surface of inferognathal plate: present (0); absent (1).
 >  (New Character) 
 
 > -  In some derived aspinothoracid arthrodires, including *Hlavinichthys*, *Paramylostoma*, *Bungartius*, and *Titanichthys*, the anterior portion of the inferognathal is smooth and lacks an occlusal surface. This morphology is possibly associated with their adaptation to suspension feeding. By contrast, in other placoderms, the inferognathal typically bears an occlusal surface.
 
-410.   Lateral embayment of median dorsal plate: absent (0); present (1).
->  -  This character is present in *Bungartius*, *Titanichthys*, and *Bungartius*.
+405.   Lateral embayment of median dorsal plate: absent (0); present (1).
+>  (New Character) 
+
+>  -  In some aspinothoracid arthrodires, such as *Stenosteus*, *Titanichthys*, and *Bungartius*, the lateral margin of the median dorsal plate is concave, forming a well-developed embayment. By contrast, in other placoderms, this lateral embayment is absent.
 <img width="329" height="383" alt="image" src="https://github.com/user-attachments/assets/439bed9a-45b4-4a89-a477-3b6d4aa1467b" />
 
-411.   Median process of median dorsal plate: absent (0); present (1).
+406.   Median process of median dorsal plate: absent (0); present (1).
+>  (New Character) 
+
+>  - In some aspinothoracid arthrodires, such as *Gorgonichthys*, *Heintzichthys*, and *Hlavinichthys*, the anterior margin of the median dorsal plate bears a small anterior directed median process. By contrast, in other placoderms, this process is absent.
 <img width="326" height="387" alt="image" src="https://github.com/user-attachments/assets/2d7bc06c-5b3f-48c8-81c2-581a31773767" />
 
-412.   Posterior lateral plate and median dorsal plate overlap: simple overlap (0); insertion (1).
->  -  Boyle and Ryan (2017): "Unlike any other arthrodires that have a simple overlap with the median dorsal plate, CMNH 50319 has an insertion for the median dorsal plate on the posterior dorsal lateral plate."
->  -  A synapomorph of *Titanichthys*.
+407.   Posterior lateral plate and median dorsal plate overlap: simple overlap (0); insertion (1).
+>  (New Character) 
 
-413.   Rostral plate lacksing contacts with the skull roof: absent (0); present (1).
->  -  Possible a synapomorphy of *Titanichthys*.
->  -  Boyle and Ryan (2017): "However, a lack of contact between the rostral and preorbital plates is known for other species (Rücklin, 2011; Rücklin et al., 2015) and, in general, placoderms have a weak suture between the rostral plate and the head shield (Goujet, 2001)."
+>  - In *Titanichthys*, the posterior lateral plate is inserted into the median dorsal plate. This condition represents a synapomorphy of *Titanichthys*.
 
-414.   Occlusal surface of posterior supragnathal plate: present (0); absent (1).
->  -  Possible a synapomorphy of *Titanichthys*.
+408.   Rostral plate lacksing contacts with the skull roof: absent (0); present (1).
+>  (New Character)
 
-415.   Position of skull roof fenestra: between central plates (0); between central and marginal plates (1).
+>  -  Boyle and Ryan (2017) noted that a lack of contact between the rostral and preorbital plates is also known in other placoderms (Rücklin, 2011; Rücklin et al., 2015) and that the suture between the rostral plate and the head shield is generally weak in placoderms (Goujet, 2001). This condition represents a synapomorphy of *Titanichthys*.
+
+409.   Occlusal surface of posterior supragnathal plate: present (0); absent (1).
+>  (New Character)
+
+>  -  In some aspinothoracid arthrodires, including *Titanichthys*, *Bungartius*, *Hlavinichthys*, and *Paramylostoma*, the posterior supragnathal plate is smooth and lacks an occlusal surface. This morphology is possibly associated with their adaptation to suspension feeding. By contrast, in other arthrodires, the posterior supragnathal plate generally bears an occlusal surface.
+
+410.   Position of skull roof fenestra: between central plates (0); between central and marginal plates (1).
 <img width="416" height="410" alt="image" src="https://github.com/user-attachments/assets/6dd3e910-4540-41f3-88a2-5aeab1401b5f" />
 <img width="534" height="263" alt="image" src="https://github.com/user-attachments/assets/e2183370-2891-4218-84de-da15f0e18fa4" />
 
-416.   Ventral sensory groove/canal on anterior median ventral plate: absent (0); present (1).
+411.   Ventral sensory groove/canal on anterior median ventral plate: absent (0); present (1).
 >  -  In *Xiantingosteus*, the ventral sensory groove terminates medially on the anterior ventrolateral plate, indicating that it does not extend to the anterior median ventral plate, as in other incioscutoids, such as *Harrytoombsia*, *Mcnamaraspis*, and *Torosteus*. This condition contrasts with that in coccosteoids, such as *Coccosteus* and *Millerosteus*, in which the groove extends from the anterior ventrolateral plate to the anterior median ventral plate.
 <img width="234" height="252" alt="5e033a96-6c96-404c-9377-d281ed752b72" src="https://github.com/user-attachments/assets/c62bea18-02e1-4325-b825-5bc4a471fdb0" />
 <img width="291" height="279" alt="image" src="https://github.com/user-attachments/assets/722af5d3-a4dc-4532-8155-6bf9f2e2be37" />
 
-417.   Dorsal groove of main lateral line on the median dorsal plate: continous (0); segmental (1).
+412.   Dorsal groove of main lateral line on the median dorsal plate: continous (0); segmental (1).
 >  -  Character shared by *Gogopiscis* and *Compagopiscis*.
 
-418.   Overlapped area of extrascapular plate on the posterior margin of skull roof (pdl, Posterior descending lamina in Miles and Dennis, 1997): absent (0); present (1).
+413.   Overlapped area of extrascapular plate on the posterior margin of skull roof (pdl, Posterior descending lamina in Miles and Dennis, 1997): absent (0); present (1).
 >  - This character is widely present in coccosteomorph arthrodires. In phlyctaenioid arthrodires, the posterior margin of the skull roof commonly bears an overlapping area or a shallow depression. Although these depressions are similar in lacking ornamentation and in extending along the posterior margin of the skull roof, their origins differ and can be classified into three types. Type A occurs in some phlyctaenids, such as *Dicksonosteus* and *Arctolepis*, where the depression is formed by the overlap of the trunk armour, as suggested by Goujet (1984). Type B is present in coccosteomorph arthrodires, such as *Coccosteus* and *Harrytoombsia*, and is formed by the overlap of the extrascapular plate. Type C occurs in some selenosteids, such as *Paramylostoma* and *Hlavinichthys*, where the depression serves as an area for muscle attachment.
 <img width="234" height="234" alt="image" src="https://github.com/user-attachments/assets/a68d2945-abfa-45f6-ad80-5a6fbe013c94" />
 
-419.   Postorbital branch of the infraorbital sensory groove ends on the postorbital plate: absent(0); present (1).
+414.   Postorbital branch of the infraorbital sensory groove ends on the postorbital plate: absent(0); present (1).
 >  -  This character is present in *Titanichthys*, and *Tafilalichthys lavocati*.
 <img width="683" height="351" alt="image" src="https://github.com/user-attachments/assets/de53b269-9f59-4472-99ac-4617d9df13dc" />
 
-420.   Linguiform process of the suborbital plate: absent (0); present (1).
+415.   Linguiform process of the suborbital plate: absent (0); present (1).
 >  -  The absence of a linguiform process is  observed in *Rhinosteus*, *Microsteus augusticeps* (Stensiö, 1963, figs. 100e, 101b), and *Melanosteus*.
 
-421.  Lateral process of rostral plate: absent (0); present (1).
+416.  Lateral process of rostral plate: absent (0); present (1).
 >  - Stensiö (1963): In Brachyosteus the rostral plate (R) usually possesses a small lateral process (pr.pr.l, figs. 90A, 104C, D, 123C, D;pl. 37, fig. 3; pl. 39, figs. 3, 4) which participates in the anterior boundary of both the incurrent fenestra exonarhina and the incurrent nostril.
  <img width="738" height="494" alt="image" src="https://github.com/user-attachments/assets/382cc666-7708-4fd5-a2cf-905b19c5947c" />
 
-422.  Supraobital vault of postnasal plate (postnasalo-rostral plate in *Holonema*): absent (0); present (1).
+417.  Supraobital vault of postnasal plate (postnasalo-rostral plate in *Holonema*): absent (0); present (1).
 <img width="593" height="476" alt="image" src="https://github.com/user-attachments/assets/9e0643e0-eff1-403c-ad06-acee5d0a33b7" />
 >  - This character may also be present in camuropiscids, such as *Rolfosteus canningensis*, *Tubonasus lennardensis*, and *Fallocosteus turneri*, in which the postnasal plate contributes to the orbital margin.
 
-423.  Median postnasal plate：absent (0); present (1).
+418.  Median postnasal plate：absent (0); present (1).
 >  - Synapomorphy of *Holonema*. In *Holonema*, partial fusion occurs among rostral, postnasal, and pineal plates. In *Holoenma westolli*, the postnasal plates are fused to form a median postnasal plate. In some specimens, this median postnasal plate is further fused with rostral plate, whereas in one specimen, the rostral plate is fused with pineal plate.
 
-424. Posterior pit line comprises two section on the paranuchal plate: absent (0); present (1).
+419. Posterior pit line comprises two section on the paranuchal plate: absent (0); present (1).
 >  - This character is widely present in holonematid, including Wuding *Holonema*.
 
-425.  Infrapostsuborbital plate: absent (0); present (1).
+420.  Infrapostsuborbital plate: absent (0); present (1).
 >  - The infrapostsuborbital plate is present in *Holonema westolli*. Miles (1971) regarded this plate as homologous to the infraprelateral plate of the antiarch *Bothrolepis*.
 
-426. Groove for postbranchial lamina of anterior dorsolateral plate: absent (0); present (1).
+421. Groove for postbranchial lamina of anterior dorsolateral plate: absent (0); present (1).
 >  - This character is widely present in phylctaeniids.
 <img width="446" height="326" alt="image" src="https://github.com/user-attachments/assets/1d989ffd-d5e1-45a8-a791-60b72fc8a1f3" />
 
-427.  Dermal contact between posterior dorsolateral and anterior lateral plates: present (0), absent (1).
+422.  Dermal contact between posterior dorsolateral and anterior lateral plates: present (0), absent (1).
 >  - This character is widely present in basally branch arthrodires and petalichthys, but absent in brachythoracids.
 
-428.  Ventral sensory grooves on anterior ventrolateral and anterior median ventral plates: connected (0); not connect (1).
+423.  Ventral sensory grooves on anterior ventrolateral and anterior median ventral plates: connected (0); not connect (1).
 <img width="1009" height="521" alt="image" src="https://github.com/user-attachments/assets/1f3fe4d9-d06c-4dd2-882d-1250fecfd08c" />
 <img width="625" height="454" alt="image" src="https://github.com/user-attachments/assets/85738fb6-9a89-4557-8308-14d8a87d86b3" />
 
-429.  Submarginal plate forms part of orbit border: absent (0); present (1).
+424.  Submarginal plate forms part of orbit border: absent (0); present (1).
 >  - Synapomorhpy of *Walterosteus*
 >  - The submarginal plate forms a short part of the ventral margin of the orbit, a character shared by *Walterosteus*, *Draconichthys*, *Rhinosteus*, *Microsteus*, *Pachyosteus*, and *Stenosteus*.
 <img width="1769" height="66" alt="image" src="https://github.com/user-attachments/assets/5f884848-e0e7-4e1e-8d09-2fbca37c00a8" />
 <img width="741" height="770" alt="image" src="https://github.com/user-attachments/assets/dcc48b50-4e1f-4adb-bc5d-3bb083f97867" />
 
-430.  Submarginal plate contacts with paranuchal plate: absent (1); present (1). 
+425.  Submarginal plate contacts with paranuchal plate: absent (1); present (1). 
 >  - Synapomorhpy of *Walterosteus* In *Walterosteus*, the postmarginal plate is absnet. The submarginal plate is braod and occupies the position typically held by the marginal plate in other arthrodires. Rücklin (2011) proposed two possible explanations for this condition: either the postmarginal plate is unossified, or it is fused with the submarginal plate. However, neither hypothesis can be tested with the currently available material. Here, we use the contact between the submarginal and paranuchal plates as a proxy to represent this condition. The absence of the postmarginal plate has also been noted in other arthrodires such as *Synauchenia* and *Pholidosteus*. Lelievre et al. (1987) considered the form of the submarginal plate to be an important character (Lelievre et al. 1987, text-fig. 6, character 1).
 
 >  - In maxillate placoderms, such as *Entelognathus*, the postmarginal plate is large and separates the paranuchal plate from the submarginal plate. BIn petalichthyids, however, the postmarginal plate is absent, and the submarginal plate directly contacts the paranuchal plate.
 
-431. Contact between postmarginal and main lateral sensory groove or canal: present (0); absent (1).
+426. Contact between postmarginal and main lateral sensory groove or canal: present (0); absent (1).
 > - Lack contact between postmarginal and main lateral sensory groove of canal is present *Enseosteus jaekeli*, *Enseosteus marocanensis*, and *Walterosteus grossi*.
 <img width="963" height="530" alt="image" src="https://github.com/user-attachments/assets/27c5efce-c070-4975-95af-faaa371537c7" />
 
