@@ -1385,7 +1385,7 @@ yes, as are taxa with dorsal nostrils.
 255.  Central sensory canal/groove: absent (0); present (1).
 > Dupret *et al*. (2009), Character 31; Dupret *et al*. (2017), Character 31; Zhu *et al*. (2010), Character 31; Xue *et al*. (2025), Character 163.
 
-> - The central sensory canal is present in some antiarchs, acanthothoracids, phyllolepids, and most arthrodires. By contrast, it is absent in ptyctodontids, petalichthyids, and most antiarchs. In some basally branching arthrodires, including *Cuanyu* and *Szelepis*, the central plate is absent.
+> - The central sensory canal is present in some antiarchs, acanthothoracids, phyllolepids, and most arthrodires. By contrast, it is absent in ptyctodontids, petalichthyids, and most antiarchs. In some basally branching arthrodires, including *Cuanyu* and *Szelepis*, the central sensory canal is absent.
 
 256.   Central sensory canals/grooves: separate (0); meet posteriorly (1).
 >  Gardiner and Miles (1994), Character 40.
