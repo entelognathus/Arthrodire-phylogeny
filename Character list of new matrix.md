@@ -2312,18 +2312,27 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 <img width="741" height="770" alt="image" src="https://github.com/user-attachments/assets/dcc48b50-4e1f-4adb-bc5d-3bb083f97867" />
 
 422.  Submarginal plate contacts with paranuchal plate: absent (1); present (1). 
+>  (New Character)
+
 >  - The contact between the submarginal and paranuchal plates represents a synapomorphy of *Walterosteus*. In *Walterosteus*, the postmarginal plate is absent, and the submarginal plate is broad, occupying the position typically occupied by the marginal plate in other arthrodires. Rücklin (2011) proposed two possible explanations for this condition: either the postmarginal plate was unossified or it was fused with the submarginal plate. However, neither hypothesis can be tested with the currently available material. Here, we use the contact between the submarginal and paranuchal plates as a proxy for this condition. The absence of the postmarginal plate has also been reported in other arthrodires, such as *Synauchenia* and *Pholidosteus*. Lelièvre et al. (1987, text-fig. 6, character 1) considered the shape of the submarginal plate to be an important character. In maxillate placoderms, such as *Entelognathus*, the postmarginal plate is large and separates the paranuchal plate from the submarginal plate. In petalichthyids, however, the postmarginal plate is absent, and the submarginal plate directly contacts the paranuchal plate. 
 
 423. Contact between postmarginal and main lateral sensory groove or canal: present (0); absent (1).
-> - Lack contact between postmarginal and main lateral sensory groove of canal is present *Enseosteus jaekeli*, *Enseosteus marocanensis*, and *Walterosteus grossi*.
+>  (New Character)
+
+> - This character is applicable only to taxa possessing a postmarginal canal. In most placoderms, the postmarginal and main lateral sensory canals are connected. By contrast, in some derived aspinothoracid arthrodires, including *Enseosteus* and *Walterosteus*, the two canals are separate. A similar condition also is present in some basally branching antiarchs, such as *Chuchinolepis*, *Yunnanolepis*, and *Phymolepis*, in which the postmarginal canal is restricted to the postmarginal plate and does not extend far enough to contact the main lateral line.
+
 <img width="963" height="530" alt="image" src="https://github.com/user-attachments/assets/27c5efce-c070-4975-95af-faaa371537c7" />
 
 424. Anterior median process of rostral plate: absent (0); present (1).
-> -  Anterior median process is widely present in selenosteids and *Titanichthys*.
+>  (New Character)
+
+> -  In some derived aspinothoracid arthrodires, such as *Enseosteus* and *Walterosteus*, the anterior margin of the rostral plate bears a small anterior process. A similar process is also present in *Tapinosteus*. By contrast, in other plaocderms, this process is absent.
 <img width="582" height="657" alt="image" src="https://github.com/user-attachments/assets/437ae448-e28f-46ab-a97f-f3dd314ae474" />
 
 425.  Postorbital branch of the infraorbital sensory line groove on suborbital plate: present (0); absent (1).
-> - The postorbital branch of the infraorbital sensory line groove is absent in the *Wildungenichthys*, *Stenosteus angustopectus*, and trematosteids.
+>  (New Character)
+
+> - This character is only applicated in the taxa bearing suborbital plate. In The postorbital branch of the infraorbital sensory line groove is absent in the *Wildungenichthys*, *Stenosteus angustopectus*, and trematosteids.
 
 426.   Median stuture between central plates: long, measured as the ratio of (contact length)/ (central parasagittal length) > 0.75 (0); short (1).
 > - In *Stenosteus angustopectus*, *Gymnotrachelus*, and *Heintzichthys*, the median stuture between central plates is short. In those taxa that central plates are
