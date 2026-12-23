@@ -2332,46 +2332,41 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 425.  Postorbital branch of the infraorbital sensory line groove on suborbital plate: present (0); absent (1).
 >  (New Character)
 
-> - This character is only applicated in the taxa bearing suborbital plate. In The postorbital branch of the infraorbital sensory line groove is absent in the *Wildungenichthys*, *Stenosteus angustopectus*, and trematosteids.
+> - This character is applicable only to taxa possessing a suborbital plate. In some aspinothoracid arthrodires, such as *Brachyosteus*, *Titanichthys*, and *Erromenosteus*, the postorbital branch of the infraorbital sensory canal is absent. By contrast, in other placoderms, this branch is present.
 
-426.   Median stuture between central plates: long, measured as the ratio of (contact length)/ (central parasagittal length) > 0.75 (0); short (1).
-> - In *Stenosteus angustopectus*, *Gymnotrachelus*, and *Heintzichthys*, the median stuture between central plates is short. In those taxa that central plates are
-separate, this character is scored as 'not applicable'.
+426.   Anterior dorsolateral plate lacking sensory gooves: absent (0); present (1).
+> (New Character)
 
-427.   Adult ornamentation: tubercular (0); reticular (1).
-> Zhang and Young (1992), Character 0; Zhu (1996), Character 33; Jia *et al.* (2010), Character 46; Pan *et al.* (2018), Character 33; Wang and Zhu (2018), Character 1; Liu *et al*. (2023), Character 1; Plax and Lukševičs (2023), Character 1; Luo *et al*. (2025), Character 1.
-> The reticular ornamentation is present in *Driscollaspis* and *Amazichthys*.
+> - In most placoderms, the anterior dorsolateral plate bears the main lateral sensory groove. In some derived aspinothoracid arthrodires, including *Bungartius* and *Paramylostoma*, the anterior dorsolateral plate lacks this groove. A similar condition is also present in some ptyctodontids, including *Ctenurella* and *Kimbryanodus*.
 
-428.   Sensory lines form ridges on the dorsal surface of dermal plate: absent (0); present (1).
-> This character is present in some selenosteids, including *Driscollaspis*, *Amazichthys*, *Stenosteus*, and *Gymnotrachelus*. 
+427. Paranuchal anterior tapers: absent (0); present (1).
+> (New Character)
 
-429.   Lateral flange along the ventral margin of anterior lateral plate: absent (0); present (1).
-> This character is present in *Gorgonichthys*, *Heintzichthys*, and *Titanichthys*.  Dunkle and Bungart (1940): The ventral margin of the posterior expanded part extends forward external to the anterior process. A lateral flange is thus formed along the ventral boreder of the bone. This condiiton is similar to that found in *Stenognathus* and *Titanichthys*, and is marked contrast to the structure of a typical Dinichthyid.
+> - In most homostiids, including *Homostius*, *Taemasosteus*, *Arenipiscis*, *Dhanguura*, and *Tiyosteus*, the paranuchal plate is elongate and tapers anteriorly between the nuchal and central plates. By contrast, in other placoderms, the anterior part of the paranuchal plate is relatively broad. This character potentially represents a synapomorphy of homostiids.
 
-430.   Anterior dorsolateral plate lacking sensory gooves: absent (0); present (1).
->  This character is only present in *Hlavinichthys* and *Bungartius*. 
+428.  Posterolateral process of central plate：absent (0); present (1).
+> (New Character)
 
-439.  Postorbital branch of the infraorbital sensory line groove on postorbital plate: present (0), absent (1).
->  In some trematosteids, such as *Trematosteus*, *Parabelosteus*, and possible *Brachyosteus*, the postorbital branch of infraorbital sensory line groove on postorbital plate is absent. 
+> - In most homostiids, including *Homostius*, *Taemasosteus*, *Arenipiscis*, *Dhanguura*, and *Tiyosteus*, the central plate bears a well-developed posterolateral process that lies between the nuchal and marginal plates. By contrast, in other placoderms, the posterolateral process is short or absent. This character potentially represents a synapomorphy of homostiids.
 
-440. "Coronoid" process of inferognathal: absent (0); present (1).
->  "Coronoid" process is only present in some trematosteids, including *Parabelosteus* and *Brachyosteus*. Miles (1969) considered that this process parallels the corresponding structure in coelacanths and actinopterygians.
+429.  Marginal plate enlongate: absent (0); present (1).
+> (New Character)
 
-441. Anterior margin of anterior ventrolateral plate: straight (0); concave (1).
->  In aspinothoracids and *Dunkleosteus*, the anterior margin of anterior ventrolateral plate is concave.
+> - In homostiids, such as *Homostius*, *Dhanguura*, and *Antineosteus*, the marginal plate is elongate. A similarly elongate marginal plate is also present in *Heterostius* and *Parabuchanosteus*. By contrast, in other placoderms, the marginal plate is relatively short. Lelièvre (1984) suggested that the elongation of the occipital region of the skull roof in homostiids is correlated with the elongation of the nuchal, paranuchal, and marginal plates.
 
-442. Paranuchal anterior tapers: absent (0); present (1).
->  This character is potentially a synapomorphy of homostiids.
+430. Anterior margin of anterior ventrolateral plate: straight (0); concave (1).
+> (New Character)
 
-443.  Posterolateral process of central plate：absent (0); present (1).
->  This character is potentially a synapomorphy of homostiids.
+> - This character is applicable only to taxa possessing an anterior ventrolateral plate. In some aspinothoracids and *Dunkleosteus*, the anterior margin of the anterior ventrolateral plate is concave. By contrast, in other placoderms, this margin is straight.
 
-444.  Postbranchial crest on the visceral surface of anterolateral plate (cr.pt.br in Lelièvre, 1984): absent (0); present (1).
+429.  Postbranchial crest on the visceral surface of anterolateral plate (cr.pt.br in Lelièvre, 1984): absent (0); present (1).
+> (New Character)
 
-445.  Marginal plate enlongate: absent (0); present (1).
->  Lelièvre (1984) suggested that elongation of the occipital region of the skull roof in homosteids is correlated with elongation of the nuchal, paranuchal, and marginal plates.
+> - In phlyctaeniids and brachythoracids, the visceral surface of the anterolateral plate bears a well-developed postbranchial crest along its anterior margin. By contrast, in basally branching arthrodires and other placoderms, the postbranchial crest is absent. The groove formed between the postbranchial crest and the dermal lamina of the anterolateral plate possibly served as the site of attachment for the cucullaris muscle (Miles and Westoll 1968).
 
-446.  Posterior margin of anterior ventrolateral plate: convex (0); straight (1).
+430.  Posterior margin of anterior ventrolateral plate: convex (0); straight (1).
+> (New Character)
+
 >  Lelièvre (1984) suggested that the monophyly of homosteids is supported by characters: a short trunk armor, characterized by a short and broad median dorsal plate and an anterior ventrolateral plate with a straight posterior margin (reflecting the absence of a posterior ventrolateral plate); a skull roof possessing elongate nuchal, paranuchal, and marginal plates (character 6, fig. 19).
 
 > However, a straight posterior margin of the anterior ventrolateral plate is also present in maxillate placoderms and antiarchs, despite the presence of a posterior ventrolateral plate in these groups.
@@ -2614,6 +2609,29 @@ Lateral plate: absent (0); present (1).
 
 420.  Infrapostsuborbital plate: absent (0); present (1).
 >  - The infrapostsuborbital plate is present in *Holonema westolli*. Miles (1971) regarded this plate as homologous to the infraprelateral plate of the antiarch *Bothrolepis*.
+
+
+426.   Median stuture between central plates: long, measured as the ratio of (contact length)/ (central parasagittal length) > 0.75 (0); short (1).
+> - In *Stenosteus angustopectus*, *Gymnotrachelus*, and *Heintzichthys*, the median stuture between central plates is short. In those taxa that central plates are
+separate, this character is scored as 'not applicable'.
+
+427.   Adult ornamentation: tubercular (0); reticular (1).
+> Zhang and Young (1992), Character 0; Zhu (1996), Character 33; Jia *et al.* (2010), Character 46; Pan *et al.* (2018), Character 33; Wang and Zhu (2018), Character 1; Liu *et al*. (2023), Character 1; Plax and Lukševičs (2023), Character 1; Luo *et al*. (2025), Character 1.
+> The reticular ornamentation is present in *Driscollaspis* and *Amazichthys*.
+
+428.   Sensory lines form ridges on the dorsal surface of dermal plate: absent (0); present (1).
+> This character is present in some selenosteids, including *Driscollaspis*, *Amazichthys*, *Stenosteus*, and *Gymnotrachelus*. 
+
+429.   Lateral flange along the ventral margin of anterior lateral plate: absent (0); present (1).
+> This character is present in *Gorgonichthys*, *Heintzichthys*, and *Titanichthys*.  Dunkle and Bungart (1940): The ventral margin of the posterior expanded part extends forward external to the anterior process. A lateral flange is thus formed along the ventral boreder of the bone. This condiiton is similar to that found in *Stenognathus* and *Titanichthys*, and is marked contrast to the structure of a typical Dinichthyid.
+
+427.  Postorbital branch of the infraorbital sensory line groove on postorbital plate: present (0), absent (1).
+> (New Character)
+
+>  In some trematosteids, such as *Trematosteus*, *Parabelosteus*, and possible *Brachyosteus*, the postorbital branch of infraorbital sensory line groove on postorbital plate is absent. By contrast, this groove is widely present in plaocderms.
+
+440. "Coronoid" process of inferognathal: absent (0); present (1).
+>  "Coronoid" process is only present in some trematosteids, including *Parabelosteus* and *Brachyosteus*. Miles (1969) considered that this process parallels the corresponding structure in coelacanths and actinopterygians.
 
 ** Hindmost spino-occipital nerves pierce the occipital region: ventrally (0); dorsally (1).
 >  - This characters is present in Pachyosteomorph arthrodires, such as *Paralciosteus*.
