@@ -2298,7 +2298,7 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 >  - This character is applicable only to taxa possessing both posterior dorsolateral and anterior lateral plates. In acanthothoracids, petalichthyids, and non-brachythoracid arthrodires, the posterior dorsolateral plate contacts the anterior lateral plate. By contrast, in brachythoracids and maxillate placoderms, the posterior dorsolateral and anterior lateral plates are separated by the contact between the posterior lateral and anterior dorsolateral plates.
 
 420.  Ventral sensory grooves on anterior ventrolateral and anterior median ventral plates: connected (0); not connect (1).
-
+>  (New Character)
 
 >  - This character is applicable only to taxa bearing ventral sensory grooves on both the anterior ventrolateral and anterior median ventral plates. In *Coccosteus* and *Millerosteus*, the ventral sensory grooves on the anterior ventrolateral and anterior median ventral plates are connected, forming a continuous line. By contrast, in *Paramylostoma*, these grooves are disconnected, forming two separate lines.
 <img width="1009" height="521" alt="image" src="https://github.com/user-attachments/assets/1f3fe4d9-d06c-4dd2-882d-1250fecfd08c" />
@@ -2359,19 +2359,19 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 
 > - This character is applicable only to taxa possessing an anterior ventrolateral plate. In some aspinothoracids and *Dunkleosteus*, the anterior margin of the anterior ventrolateral plate is concave. By contrast, in other placoderms, this margin is straight.
 
-429.  Postbranchial crest on the visceral surface of anterolateral plate (cr.pt.br in Lelièvre, 1984): absent (0); present (1).
+431.  Postbranchial crest on the visceral surface of anterolateral plate (cr.pt.br in Lelièvre, 1984): absent (0); present (1).
 > (New Character)
 
 > - In phlyctaeniids and brachythoracids, the visceral surface of the anterolateral plate bears a well-developed postbranchial crest along its anterior margin. By contrast, in basally branching arthrodires and other placoderms, the postbranchial crest is absent. The groove formed between the postbranchial crest and the dermal lamina of the anterolateral plate possibly served as the site of attachment for the cucullaris muscle (Miles and Westoll 1968).
 
-430.  Posterior margin of anterior ventrolateral plate: convex (0); straight (1).
+432.  Posterior margin of anterior ventrolateral plate: convex (0); straight (1).
 > (New Character)
 
->  Lelièvre (1984) suggested that the monophyly of homosteids is supported by characters: a short trunk armor, characterized by a short and broad median dorsal plate and an anterior ventrolateral plate with a straight posterior margin (reflecting the absence of a posterior ventrolateral plate); a skull roof possessing elongate nuchal, paranuchal, and marginal plates (character 6, fig. 19).
+>  Lelièvre (1984) suggested that the monophyly of homosteids is supported by characters: a short trunk armor, characterized by a short and broad median dorsal plate and an anterior ventrolateral plate with a straight posterior margin (reflecting the absence of a posterior ventrolateral plate); a skull roof possessing elongate nuchal, paranuchal, and marginal plates (character 6, fig. 19). However, a similar straight posterior margin of the anterior ventrolateral plate is also present in maxillate placoderms and antiarchs, despite the presence of a posterior ventrolateral plate in these groups.
 
-> However, a straight posterior margin of the anterior ventrolateral plate is also present in maxillate placoderms and antiarchs, despite the presence of a posterior ventrolateral plate in these groups.
+433.  The position of the junction between postmarginal and main lateral sensory grooves: normal, located in the central region of marginal plate (0); posteriorly, close to the posterior margin of marginal plate (1).
+> (New Character)
 
-447.  The position of the junction between postmarginal and main lateral sensory grooves: normal, located in the central region of marginal plate (0); posteriorly, close to the posterior margin of marginal plate (1).
 >  This character is potentially a synapomorphy of homostiids.
 
 448. Orbital articulation (Orbital process) of palatoquadrate: at the anterior end of dorsal arch (0); at the top of dorsal arch (1).
