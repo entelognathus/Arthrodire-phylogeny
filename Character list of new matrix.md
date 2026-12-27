@@ -2367,27 +2367,42 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 432.  Posterior margin of anterior ventrolateral plate: convex (0); straight (1).
 > (New Character)
 
->  Lelièvre (1984) suggested that the monophyly of homosteids is supported by characters: a short trunk armor, characterized by a short and broad median dorsal plate and an anterior ventrolateral plate with a straight posterior margin (reflecting the absence of a posterior ventrolateral plate); a skull roof possessing elongate nuchal, paranuchal, and marginal plates (character 6, fig. 19). However, a similar straight posterior margin of the anterior ventrolateral plate is also present in maxillate placoderms and antiarchs, despite the presence of a posterior ventrolateral plate in these groups.
+> - Lelièvre (1984) suggested that the monophyly of homosteids is supported by characters: a short trunk armor, characterized by a short and broad median dorsal plate and an anterior ventrolateral plate with a straight posterior margin (reflecting the absence of a posterior ventrolateral plate); a skull roof possessing elongate nuchal, paranuchal, and marginal plates (character 6, fig. 19). However, a similar straight posterior margin of the anterior ventrolateral plate is also present in maxillate placoderms and antiarchs, despite the presence of a posterior ventrolateral plate in these groups.
 
 433.  The position of the junction between postmarginal and main lateral sensory grooves: normal, located in the central region of marginal plate (0); posteriorly, close to the posterior margin of marginal plate (1).
 > (New Character)
 
->  This character is potentially a synapomorphy of homostiids.
+> - In some basally branching brachythoracids, particularly homostiids such as *Tityosteus*, *Antineosteus*, and *Homostius*, the marginal plate is elongated, with the junction between the postmarginal and main lateral sensory grooves located close to the posterior margin of the marginal plate. By contrast, in other placoderms, this junction is located at the geometric centre of the marginal plate. This position is possibly related to the position of the centre of radiation of the marginal plate.
 
-448. Orbital articulation (Orbital process) of palatoquadrate: at the anterior end of dorsal arch (0); at the top of dorsal arch (1).
-> In non-brachythoracid arthrodires, such as *Dicksonosteus* and *Kujdanowiaspis*, the orbital articulation of the palatoquadrate is situated at the anterior end of the dorsal arch and articulates with the endocranium via an articular pit on the ventral surface of the ectethmoid process. In contrast, in brachythoracids such as *Tapinosteus*, the orbital articulation is positioned at the apex of the dorsal arch and attaches to an articular area on the lateral surface of the endocranium. Goujet (1978) suggested that this derived condition excludes the anterior lamina from participation in the orbital floor. In brachythoracids, the dermal suborbital plate surrounding the orbit develops prominent reinforcing ridges, including the suborbital and postorbital cristae. These structures likely assumed the supportive role previously provided by the anterior lamina, forming a rigid dermal framework beneath the orbit and contributing to stabilization of the eyeball. Such a reorganization of the orbital architecture may be associated with increased mobility of the branchial region, reducing the extent to which the endoskeletion participated in supporting the orbital floor. Consequently, orbital support appears to have shifted from the endoskeletal anterior lamina to the dermal cheek skeleton, potentially decoupling eye stabilization from movements of the visceral skeleton.  
+434. Orbital articulation (Orbital process) of palatoquadrate: at the anterior end of dorsal arch (0); at the top of dorsal arch (1).
+> (New Character)
 
-449. Articular area for orbital process of palatoquadrate: on the ventral surface of endocranium (0); on the lateral surface of endocranium (1).
+> -  In non-brachythoracid arthrodires, such as *Dicksonosteus* and *Kujdanowiaspis*, the orbital articulation of the palatoquadrate is situated at the anterior end of the dorsal arch and articulates with the endocranium via an articular pit on the ventral surface of the ectethmoid process. In contrast, in brachythoracids such as *Tapinosteus*, the orbital articulation is positioned at the apex of the dorsal arch and attaches to an articular area on the lateral surface of the endocranium. Goujet (1978) suggested that this derived condition excludes the anterior lamina from participation in the orbital floor. In brachythoracids, the dermal suborbital plate surrounding the orbit develops prominent reinforcing ridges, including the suborbital and postorbital cristae. These structures likely assumed the supportive role previously provided by the anterior lamina, forming a rigid dermal framework beneath the orbit and contributing to stabilization of the eyeball. Such a reorganization of the orbital architecture may be associated with increased mobility of the branchial region, reducing the extent to which the endoskeletion participated in supporting the orbital floor. Consequently, orbital support appears to have shifted from the endoskeletal anterior lamina to the dermal cheek skeleton, potentially decoupling eye stabilization from movements of the visceral skeleton.  
 
-450. Attachment of adductir mandibulae muscle: to the palatoquadrate (0); to the suborbital plate (1).
+435. Articular area for orbital process of palatoquadrate: on the ventral surface of endocranium (0); on the lateral surface of endocranium (1).
+> (New Character)
 
-451. Overlap relationship of anterior and posterior median ventral plate: anterior one overlaps posterior one (0); posterior one overlap anterior one (1).
->  - The posterior median ventral plate overlaps anterior is present in *Phlyctaenius* and *Dicksonosteus*. Goujet (1973):On the plastron (fig. 5 B), the anterior (AMV) and posterior (PMV) median ventral plates are broad; they separate the long anterior ventrolateral plates (AVL). It is rather difficult to compare them to those of Arctolepis in so far as, in the latter, only the internal sutures have been described. Compared to *Phlyctaenius* (see HEINTZ, 1933, fig. 6), the external surface of the median ventral plates is slightly wider, but, as in that genus, the posterior one overlaps the anterior one.
+> - In basally branching arthrodires, such as *Kujdanowiaspis*, *Dicksonosteus*, and *Arctolepis*, the articular area for the orbital process of the palatoquadrate is located on the ventral surface of the endocranium, lateral to the parasphenoid. A similar condition is also present in the quasipetalichthyid *Pauropetalichthys*, but the articular area is located close to the anterolateral corner of the endocranium. By contrast, in eubrachythoracids, such as *Tapinosteus*, the articular area for the orbital process is located on the lateral surface of the endocranium. This condition is also present in *Romundina* and *Brindabellaspis*.
 
-452. Converge keels on the ventrolateral plate: absent (0); present (1).
->  - This characters is present in some phlyctaeniids, such as *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*.
+436. Attachment of adductor mandibulae muscle: to the palatoquadrate (0); to the suborbital plate (1).
+> (New Character)
 
-453. Dorsal articular lamina (lateral articular lamina) of skull roof: absent (0); present (1).
+> - This character describes the condition in *Romundina*, in which the adductor mandibulae muscle attaches to the suborbital plate. This condition possibly represents an autapomorphy of *Romundina*. By contrast, in other placoderms, this muscle attaches to the palatoquadrate.
+
+437. Overlap relationship of anterior and posterior median ventral plate: anterior one overlaps posterior one (0); posterior one overlap anterior one (1).
+> (New Character)
+
+> - This character is applicable only to taxa bearing both anterior and posterior median ventral plates. In *Phlyctaenius* and *Dicksonosteus*, the posterior median ventral plate overlaps the anterior median ventral plate. A similar condition is also present in some basally branching arthrodires, including *Bollandaspis* and *Eskimaspis*. By contrast, in other placoderms, the anterior median ventral plate overlaps the posterior median ventral plate.
+
+438. Converge keels on the anterior ventrolateral plate: absent (0); present (1).
+> (New Character)
+
+> - In some phlyctaeniids, such as *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the dermal surface of the anterior ventrolateral plate bears three converging keels. A similar condition is also present in tianchids. By contrast, these converging keels are absent in other placoderms.
+
+439. Dorsal articular lamina (lateral articular lamina) of skull roof: absent (0); present (1).
+> (New Character)
+
+> - In Spitsbergen phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the neck joint is characterised by an additional lateral articular lamina on the paranuchal plate. This lamina articulates with the articular pit on the trunk armour. By contrast, this lamina is absent in other placoderms. This condition possibly represents a synapomorphy of Spitsbergen phlyctaeniids.
 
 454. Thoracic articular pit on the trunk armour: absent (0); present (1).
 > - The dorsal articular lamina inserts into the thoracic articular pit at the ginglymoid articulation, a condition known only in phlyctaeniids. Goujet (1973) suggested that this morphology would have made movements between the skull and trunk armour more difficult.
