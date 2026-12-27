@@ -2417,35 +2417,43 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 442. Postorbital processes appear narrow ventrally: absent (0); present (1).
 > (New Character)
 
-> - In ventral view, the anterior and posterior postorbital processes are expressed as narrow, dorsoventrally high crests, contrasting with their broader appearance in dorsal view. Goujet (1984) observed that this morphology produces a T-shaped cross-section and regarded it as a potential synapomorphy of phlyctaeniids. 
+> - In Spitsbergen phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the anterior and posterior postorbital processes of the endocranium are developed as narrow, dorsoventrally high crests, despite appearing broader in dorsal view. Goujet (1984) noted that this morphology produces a T-shaped cross-section and regarded it as a potential synapomorphy of phlyctaeniids. A similar condition is also present in the acanthothoracid *Palaeacanthaspis*.
 
 443.  Lateral embayment of nuchal plate: absent (0); present (1).
-> - This character is present in some holonematids, gorenlandaspids, and *Denisonosteus*.
+> (New Character)
+
+> - In *Aethaspis*, the nuchal plate bears a pair of lateral embayments. A similar condition is also present in *Kimaspis* and some antiarchs. By contrast, the nuchal plate lacks lateral embayments in other placoderms.
 
 444. Mesial process of paranuchal plate: absent (0); present (1).
-> - In some actinolepidoids, such as *Kujdanowiaspis*, *Sigaspis*, and *Proaethapis*, a process is present medial to the main lateral sensory groove, extending anteriorly to contact the postorbital plate and thereby separating the marginal and central plates. However, Goujet (1984) considered that this character has little systematic value, beacuse both states are present in the two closely related species *Aethaspis major* and *Aethaspis utahensis*
+> (New Character)
 
-459. Rostral sensory groove: absent (0); present (1).
-> -  This sensory groove is present in wuttagoonaspids and *Dicksonosteus*, where it extends medioventrally from the supraorbital sensory groove on the postnasal plate.
+> - In some actinolepidoids, such as *Kujdanowiaspis*, *Sigaspis*, and *Proaethapis*, a process is present medial to the main lateral sensory groove. This process extends anteriorly to contact the postorbital plate, thereby separating the marginal and central plates. A similar condition is also present in the acanthothoracid *Romundina*. However, Goujet (1984) considered this character to have little systematic value because both states are present in the two closely related species *Aethaspis major* and *Aethaspis utahensis*.
 
-460. Position of mid-pit line: anterior to the postmarginal sensroy groove (0); at the level of postmarginal sensroy groove (1).
- > -  This sensory groove is present in phlycatenids, such as *Dicksonosteus*, *Arctolepis*, and *Tiaraspis*.
+445. Rostral sensory groove: absent (0); present (1).
+> (New Character)
+
+> - The rostral sensory groove is present in *Dicksonosteus*, *Edgellaspis*, and *Wuttagoonaspis*, where it is located on the postnasal plate and extends medioventrally from the supraorbital sensory groove. Dupret et al. (2009) interpreted the lateral extension of the supraorbital plate onto the rostral plate in *Yujiangosteus* as the rostral sensory groove. However, because this structure is located on the rostral plate rather than the postnasal plate, *Yujiangosteus* is considered here to lack the rostral sensory groove. In phyllolepids, the postnasal plate bears a V-shape sensory groove, 
+
+446. Position of mid-pit line: anterior to the postmarginal sensroy groove (0); at the level of postmarginal sensroy groove (1).
+> (New Character)
+
+> -  This sensory groove is present in phlycatenids, such as *Dicksonosteus*, *Arctolepis*, and *Tiaraspis*.
  
-461.  Posterior annular groove of the trunk armuor (sap, sillon annulaire postérieur de l'armure du tronc in Goujet, 1984): absent (0); present (1).
+447.  Posterior annular groove of the trunk armuor (sap, sillon annulaire postérieur de l'armure du tronc in Goujet, 1984): absent (0); present (1).
 <img width="571" height="479" alt="image" src="https://github.com/user-attachments/assets/2b49d4e0-ae88-4f31-bc0a-3b03e6584b0a" />
 
-462. Ventral lateral ridge of trunk armour (cr.vl, crete ventrolaterale in Goujet, 1984): absent (0); present (1).
+448. Ventral lateral ridge of trunk armour (cr.vl, crete ventrolaterale in Goujet, 1984): absent (0); present (1).
 
-463. Lateral ridge on posterior lateral plate (cr.l, crete laterale in Goujet, 1984): absent (0); present (1).
+449. Lateral ridge on posterior lateral plate (cr.l, crete laterale in Goujet, 1984): absent (0); present (1).
 
-464. Supraspinal lamina of anterior lateral plate (la.ssp, Goujet, 1984): absent (0); present (1); developed (2).
+450. Supraspinal lamina of anterior lateral plate (la.ssp, Goujet, 1984): absent (0); present (1); developed (2).
 
-465.  Occipital cross commissure on the nuchal and paranuchal plates: continuous (0); discontinuous (1).
+451.  Occipital cross commissure on the nuchal and paranuchal plates: continuous (0); discontinuous (1).
 
-466. Well marked external marginal groove on spinal plate: absent (0); present (1).
+452. Well marked external marginal groove on spinal plate: absent (0); present (1).
 <img width="369" height="398" alt="image" src="https://github.com/user-attachments/assets/776cff31-1a89-495a-8feb-8b8fb54469b2" />
  
-467. Posterior lateral plate embayment of posterior dorsolateral plate: absent (0); shallow (1); developed (2).
+453. Posterior lateral plate embayment of posterior dorsolateral plate: absent (0); shallow (1); developed (2).
 > - The state 2 is present in groenlandaspidis and phlycatenids.
 
 468.  Dorsal margin of posterior lateral plate: straight (0); convex (1).
