@@ -2404,19 +2404,25 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 
 > - In Spitsbergen phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the neck joint is characterised by an additional lateral articular lamina on the paranuchal plate. This lamina articulates with the articular pit on the trunk armour. By contrast, this lamina is absent in other placoderms. This condition possibly represents a synapomorphy of Spitsbergen phlyctaeniids.
 
-454. Thoracic articular pit on the trunk armour: absent (0); present (1).
-> - The dorsal articular lamina inserts into the thoracic articular pit at the ginglymoid articulation, a condition known only in phlyctaeniids. Goujet (1973) suggested that this morphology would have made movements between the skull and trunk armour more difficult.
+440. Thoracic articular pit on the trunk armour: absent (0); present (1).
+> (New Character)
 
-455. Dorsal occipital process: absent (0); present (1).
-> - This characters, correponding to the paired pit on the visceral surface of skull roof, is widely present in some phlyctaeniids and brachythoracids. 
+> - This character corresponds to Character 439 (see the discussion of Character 439 for details). The dorsal articular lamina inserts into the thoracic articular pit at the ginglymoid articulation, a condition known only in Spitsbergen phlyctaeniids. Goujet (1973) suggested that this morphology would have restricted movement between the skull and trunk armour. By contrast, the thoracic articular pit on the trunk armour is absent in other placoderms.
 
-456. Postorbital processes appear narrow ventrally: absent (0); present (1).
-> - In ventral view, the anterior and posterior postorbital processes are expressed as narrow, dorsoventrally high crests, contrasting with their broader appearance in dorsal view. Goujet (1984) observed that this morphology produces a T-shaped cross-section and regarded it as a potential synapomorphy of phlyctaeniids.
+441. Dorsal occipital process: absent (0); present (1).
+> (New Character)
 
-457.  Lateral embayment of nuchal plate: absent (0); present (1).
+> - In some phlyctaeniids and brachythoracids, the occipital region of the endocranium bears a pair of dorsal processes. A similar condition is also present in *Eurycaraspis*, *Qilinyu*, and some antiarchs. By contrast, these processes are absent in other placoderms. The paired processes correspond to a pair of pits on the visceral surface of the skull roof.
+
+442. Postorbital processes appear narrow ventrally: absent (0); present (1).
+> (New Character)
+
+> - In ventral view, the anterior and posterior postorbital processes are expressed as narrow, dorsoventrally high crests, contrasting with their broader appearance in dorsal view. Goujet (1984) observed that this morphology produces a T-shaped cross-section and regarded it as a potential synapomorphy of phlyctaeniids. 
+
+443.  Lateral embayment of nuchal plate: absent (0); present (1).
 > - This character is present in some holonematids, gorenlandaspids, and *Denisonosteus*.
 
-458. Mesial process of paranuchal plate: absent (0); present (1).
+444. Mesial process of paranuchal plate: absent (0); present (1).
 > - In some actinolepidoids, such as *Kujdanowiaspis*, *Sigaspis*, and *Proaethapis*, a process is present medial to the main lateral sensory groove, extending anteriorly to contact the postorbital plate and thereby separating the marginal and central plates. However, Goujet (1984) considered that this character has little systematic value, beacuse both states are present in the two closely related species *Aethaspis major* and *Aethaspis utahensis*
 
 459. Rostral sensory groove: absent (0); present (1).
