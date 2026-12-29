@@ -2437,27 +2437,50 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 446. Position of mid-pit line: anterior to the postmarginal sensroy groove (0); at the level of postmarginal sensroy groove (1).
 > (New Character)
 
-> -  This sensory groove is present in phlycatenids, such as *Dicksonosteus*, *Arctolepis*, and *Tiaraspis*.
+> - This character is applicable only to taxa bearing both a mid-pit line and a postmarginal sensory groove. In phlyctaeniids, such as *Dicksonosteus*, *Arctolepis*, and *Tiaraspis*, the mid-pit line is situated at the same level as the junction between the postmarginal and main lateral sensory grooves. By contrast, in most placoderms, the mid-pit line is situated anterior to this junction. In some antiarchs, the mid-pit line is situated posterior to this junction.
  
 447.  Posterior annular groove of the trunk armuor (sap, sillon annulaire postérieur de l'armure du tronc in Goujet, 1984): absent (0); present (1).
+> (New Character)
+
+> - In Spitsbergen phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the dermal surface of the posterior dermal plates of the trunk shield bears an annular groove near the posterior margin of the shield. This groove is possibly associated with the mesial annular thickening. A similar condition is also present in antiarchs. By contrast, both the groove and the thickening are absent in other placoderms.
 <img width="571" height="479" alt="image" src="https://github.com/user-attachments/assets/2b49d4e0-ae88-4f31-bc0a-3b03e6584b0a" />
 
 448. Ventral lateral ridge of trunk armour (cr.vl, crete ventrolaterale in Goujet, 1984): absent (0); present (1).
+> (New Character)
+
+> - In some phlyctaeniids, such as *Dicksonosteus*, *Phlyctaenius*, and *Groenlandaspis*, the boundary between the ventral and lateral surfaces of the trunk shield forms an anteroposteriorly extending ridge. A similar condition is also present in some petalichthyids, such as *Tianchia* and *Eurycaraspis*. By contrast, this ridge is absent in other placoderms. 
 
 449. Lateral ridge on posterior lateral plate (cr.l, crete laterale in Goujet, 1984): absent (0); present (1).
+> (New Character)
+
+> -  In phlyctaeniids, with the exception of groenlandaspids, such as *Dicksonosteus*, *Phlyctaenius*, and *Elvaspis*, the lateral surface of the trunk shield bears an anteroposteriorly extending ridge running from the centre of radiation of the anterior lateral plate to the posterior lateral plate. A similar ridge is also present in some petalichthyids and antiarchs. By contrast, this ridge is absent in other placoderms.
 
 450. Supraspinal lamina of anterior lateral plate (la.ssp, Goujet, 1984): absent (0); present (1); developed (2).
+> (New Character)
+
+> -  In basally branching arthrodires, such as *Kujdanowiaspis*, *Actinolepis*, and *Phlyctaenius*, the anterior lateral plate bears a posteriorly extending process that contacts the spinal plate. A similar condition is also present in *Xiushanosteus*, petalichthyids, and maxillate placoderms. In Spitsbergen phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, this process is particularly elongated and well developed. 
 
 451.  Occipital cross commissure on the nuchal and paranuchal plates: continuous (0); discontinuous (1).
+> (New Character)
+
+> - This character is applicable only to taxa in which the occipital cross commissure is present on both the nuchal and paranuchal plates. In some basally branching arthrodires, including *Yiminaspis* and *Actinolepis*, the occipital cross commissure forms a continuous line extending from the paranuchal plate to the nuchal plate. A similar condition is also present in some antiarchs, such as *Parayunnanolepis*, *Minicrania*, and *Microbrachius*. By contrast, in some Spitsbergen phlyctaeniids, including *Heintzosteus* and *Arctolepis*, the occipital cross commissure comprises several small segments. 
 
 452. Well marked external marginal groove on spinal plate: absent (0); present (1).
+> (New Character)
+
+> - In some Spitsbergen phlyctaeniids, including *Dicksonosteus*, *Heintzosteus*, and *Arctolepis*, the dorsal surface of the spinal plate bears a groove extending along its longitudinal axis. By contrast, in other placoderms, this groove is absent.
+
 <img width="369" height="398" alt="image" src="https://github.com/user-attachments/assets/776cff31-1a89-495a-8feb-8b8fb54469b2" />
  
 453. Posterior lateral plate embayment of posterior dorsolateral plate: absent (0); shallow (1); developed (2).
-> - The state 2 is present in groenlandaspidis and phlycatenids.
+> (New Character)
 
-468.  Dorsal margin of posterior lateral plate: straight (0); convex (1).
-> - This character is possibly a synapomorphy of groenlandaspidids.
+> - This character is applicable only to taxa bearing both posterior lateral and posterior dorsolateral plates. In basally branching arthrodires, such as *Wuttagoonaspis*, *Baringaspis*, and *Aethaspis*, the posterior lateral plate bears a shallow embayment along its contact with the posterior dorsolateral plate. A similar condition is also present in some petalichthyids, such as *Tianchia*, *Eurycaraspis*, and *Diandongpetalichthys*. In phlyctaeniids, such as *Dicksonosteus*, *Phlyctaenius*, and *Groenlandaspis*, this embayment is deep. By contrast, in brachythoracids and some antiarchs, the suture between the posterior dorsolateral and posterior lateral plates is straight.
+
+468.  Dorsal margin of posterior dorsolateral plate: straight (0); convex (1).
+> (New Character)
+
+> - In some groenlandaspids, such as *Mulgaspis*, *Turrisaspis*, and *Groenlandaspis*, the dorsal margin of the posterior dorsolateral plate is convex. A similar condition is also present in *Qilinyu*, *Bianchengichthys*, and some antiarchs. By contrast, the dorsal margin of this plate is straight in other placoderms.
 
 469.  Median dorsal plate proportionally higher than long: absent (0); present (1).
 > - This character is present in *Africanaspis* and *Tiaraspis*.
