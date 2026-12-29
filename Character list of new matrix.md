@@ -2477,43 +2477,56 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 
 > - This character is applicable only to taxa bearing both posterior lateral and posterior dorsolateral plates. In basally branching arthrodires, such as *Wuttagoonaspis*, *Baringaspis*, and *Aethaspis*, the posterior lateral plate bears a shallow embayment along its contact with the posterior dorsolateral plate. A similar condition is also present in some petalichthyids, such as *Tianchia*, *Eurycaraspis*, and *Diandongpetalichthys*. In phlyctaeniids, such as *Dicksonosteus*, *Phlyctaenius*, and *Groenlandaspis*, this embayment is deep. By contrast, in brachythoracids and some antiarchs, the suture between the posterior dorsolateral and posterior lateral plates is straight.
 
-468.  Dorsal margin of posterior dorsolateral plate: straight (0); convex (1).
+454.  Dorsal margin of posterior dorsolateral plate: straight (0); convex (1).
 > (New Character)
 
 > - In some groenlandaspids, such as *Mulgaspis*, *Turrisaspis*, and *Groenlandaspis*, the dorsal margin of the posterior dorsolateral plate is convex. A similar condition is also present in *Qilinyu*, *Bianchengichthys*, and some antiarchs. By contrast, the dorsal margin of this plate is straight in other placoderms.
 
-469.  Median dorsal plate proportionally higher than long: absent (0); present (1).
-> - This character is present in *Africanaspis* and *Tiaraspis*.
+455.  Median dorsal plate proportionally higher than long: absent (0); present (1).
+> (New Character)
 
-470.  Dorsolateral groove (for accessory line) extends to median dorsal plate: absent (0); present (1).
-> - This character is present in some phyllolepids, such as *Phyllolepis*, *Placolepis*, and *Austrophyllolepis*.
+> - In some groenlandaspids, such as *Mulgaspis*, *Turrisaspis*, and *Groenlandaspis*, the dorsal margin of the posterior dorsolateral plate is convex. A similar condition is also present in *Qilinyu*, *Bianchengichthys*, and some antiarchs. By contrast, the dorsal margin of this plate is straight in other placoderms.
 
-471.  Inferognathal comprises a tooth-covered dorsal occlusal lamina and a smooth, vertical anterolateral lamina：absent (0); present (1).
-> - This character is present in some phyllolepids.
+456.  Dorsolateral groove (for accessory line) extends to median dorsal plate: absent (0); present (1).
+> (New Character)
 
-472.  Entry point of the main lateral line canal on the paranuchal plate: lateral (0); close to the medial margin (1).
-> - This character is present in *Placolepis* and *Cowralepis*. Ritchie (2005) and Long & Daeschler (2013) regarded this character as phylogenetically informative and used it to infer relationships within phyllolepids.
+> -In some phyllolepids, such as *Phyllolepis*, *Placolepis*, and *Austrophyllolepis*, the median dorsal plate bears a pair of dorsolateral sensory grooves extending from its anterolateral corners to its centre of radiation. By contrast, these grooves are absent in other placoderms. These sensory grooves differ from the dorsal branch of the main lateral line on the median dorsal plate of coccosteomorph arthrodires in that they are situated anterior to the centre of radiation of the plate, whereas the dorsal branch of the main lateral line in coccosteomorph arthrodires is situated posterior to the centre of radiation. This distinction is used here to distinguish the two conditions without implying their homology.
 
-473.  Postorbital and postnasal: separate (0); contact (1).
+457.  Ventral pit line: absent (0); present (1).
+> (New Character)
+
+> - In *Austrophyllolepis* and *Cowralepis*, the ventral surface of the anterior ventrolateral plate bears a sensory groove extending from its posterolateral corner to its centre of radiation. By contrast, this groove is absent in other placoderms. These sensory grooves differ from the ventral sensory groove on the anterior ventrolateral plate of some coccosteomorph arthrodires in that they are situated posterior to the centre of radiation of the plate, whereas the ventral sensory groove in coccosteomorph arthrodires is situated near or anterior to the centre of radiation. This distinction is used here to distinguish the two conditions without implying their homology.
+
+459.  Inferognathal comprises a tooth-covered dorsal occlusal lamina and a smooth, vertical anterolateral lamina：absent (0); present (1).
+> (New Character)
+
+> - In phyllolepids, the inferognathal comprises a tooth-covered dorsal occlusal lamina and a smooth, vertical anterolateral lamina. This condition possibly represents a synapomorphy of phyllolepids.
+
+459.  Entry point of the main lateral line canal on the paranuchal plate: lateral (0); close to the medial margin (1).
+> (New Character)
+
+> - In *Placolepis* and *Cowralepis*, the entry point of the main lateral line canal on the paranuchal plate is close to the medial margin of the plate. Ritchie (2005) and Long & Daeschler (2013) regarded this character as phylogenetically informative and used it to infer relationships within phyllolepids.
+
+460.  Postorbital and postnasal: separate (0); contact (1).
 > - This character is present in actinolepids.
 
-474.  Main sensory line demarcates a dorsal and a lateral laminae of skull roof: absent (0); present (1).
+460.  Main sensory line demarcates a dorsal and a lateral laminae of skull roof: absent (0); present (1).
 > - This character is present in *Kujdanowiaspis*, *Heightingtonaspis*, and *Eskimaspis*.
 
-475.  Contact between preorbital plate and central plate：preorbital plate contacts the ipsilateral central plate only (0); one preorbital plate contacts the contralateral central plate across the midline (1).
+461.  Contact between preorbital plate and central plate：preorbital plate contacts the ipsilateral central plate only (0); one preorbital plate contacts the contralateral central plate across the midline (1).
 > - This character is present in kujdanowiaspids, such as in *Kujdanowiaspis*, *Heightingtonaspis*, and *Eskimaspis*.
 <img width="704" height="566" alt="image" src="https://github.com/user-attachments/assets/63ba37e6-d98c-4eaf-9c88-e79138024072" />
 
-476.  Main lateral lane ends on the posterior lateral plate: absent (0); present (1).
+462.  Main lateral lane ends on the posterior lateral plate: absent (0); present (1).
 > - This character is present in kujdanowiaspis and some phlycatenids.
 
-477.  Constricted contact between rostral and pineal plate: absent (0); present (1).
+463.  Constricted contact between rostral and pineal plate: absent (0); present (1).
 > - This character is present in wuttagoonaspids, *Bryantolepis*, and *Anarthraspis*.
 
-478.  Posterior median depression of median doesal plate: absent (0); present (1).
+464.  Posterior median depression of median doesal plate: absent (0); present (1).
 > - This character is present in diandongpetalichthyids.
 
-479.  Ventral pit on the visceral surface of median dorsal plate: absent (0); present (1).
+465.  Ventral pit on the visceral surface of median dorsal plate: absent (0); present (1).
 > -  Zhu (1990) suggeted that the ventral pit on the visceral surface of median dorsal plate is a synapomorphy of petalithchyids.
 
 480.  Overlapping relationship between posterior ventrolateral plates: left over right (0); right over left (1).
