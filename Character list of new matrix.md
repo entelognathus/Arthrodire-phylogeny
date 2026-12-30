@@ -2508,7 +2508,9 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 > - In *Placolepis* and *Cowralepis*, the entry point of the main lateral line canal on the paranuchal plate is close to the medial margin of the plate. Ritchie (2005) and Long & Daeschler (2013) regarded this character as phylogenetically informative and used it to infer relationships within phyllolepids.
 
 460.  Postorbital and postnasal: separate (0); contact (1).
-> - This character is present in actinolepids.
+> (New Character)
+
+> - In *Actinolepis*, the postorbital plate is enlongated, anteriorly contacting with the postnasal plate. In other placoderms 
 
 460.  Main sensory line demarcates a dorsal and a lateral laminae of skull roof: absent (0); present (1).
 > - This character is present in *Kujdanowiaspis*, *Heightingtonaspis*, and *Eskimaspis*.
