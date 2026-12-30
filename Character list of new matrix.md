@@ -2510,58 +2510,62 @@ medianventral plate) or in C. Laidlawi (Figs 6, 15C)."
 460.  Postorbital and postnasal: separate (0); contact (1).
 > (New Character)
 
-> - In *Actinolepis*, the postorbital plate is enlongated, anteriorly contacting with the postnasal plate. In other placoderms 
+> - In *Actinolepis*, the postorbital plate is elongated and contacts the postnasal plate anteriorly. By contrast, the postorbital plate is separated from the postnasal plate in other placoderms. In some phyllolepids, such as *Cowralepis*, *Placolepis*, and *Austrophyllolepis*, the postnasal plate contacts the postorbital plate, thereby separating the preorbital and postorbital plates.
 
-460.  Main sensory line demarcates a dorsal and a lateral laminae of skull roof: absent (0); present (1).
-> - This character is present in *Kujdanowiaspis*, *Heightingtonaspis*, and *Eskimaspis*.
+461.  Main sensory line demarcates a dorsal and a lateral laminae of skull roof: absent (0); present (1).
+> (New Character)
 
-461.  Contact between preorbital plate and central plate：preorbital plate contacts the ipsilateral central plate only (0); one preorbital plate contacts the contralateral central plate across the midline (1).
+> - In some basally branching arthrodires, such as *Kujdanowiaspis*, *Heightingtonaspis*, and *Eskimaspis*, the skull roof is medially elevated, forming a raised dorsal lamina and a non-elevated lateral lamina. The main sensory line marks the boundary between the two laminae. A similar condition is also present in some acanthothoracids, *Qilinyu*, and some antiarchs. By contrast, the skull roof lacks such a medial elevation in other placoderms.
+
+462.  Contact between preorbital plate and central plate：preorbital plate contacts the ipsilateral central plate only (0); one preorbital plate contacts the contralateral central plate across the midline (1).
+> (New Character)
+
 > - This character is present in kujdanowiaspids, such as in *Kujdanowiaspis*, *Heightingtonaspis*, and *Eskimaspis*.
 <img width="704" height="566" alt="image" src="https://github.com/user-attachments/assets/63ba37e6-d98c-4eaf-9c88-e79138024072" />
 
-462.  Main lateral lane ends on the posterior lateral plate: absent (0); present (1).
+463.  Main lateral lane ends on the posterior lateral plate: absent (0); present (1).
 > - This character is present in kujdanowiaspis and some phlycatenids.
 
-463.  Constricted contact between rostral and pineal plate: absent (0); present (1).
+464.  Constricted contact between rostral and pineal plate: absent (0); present (1).
 > - This character is present in wuttagoonaspids, *Bryantolepis*, and *Anarthraspis*.
 
-464.  Posterior median depression of median doesal plate: absent (0); present (1).
+465.  Posterior median depression of median doesal plate: absent (0); present (1).
 > - This character is present in diandongpetalichthyids.
 
-465.  Ventral pit on the visceral surface of median dorsal plate: absent (0); present (1).
+466.  Ventral pit on the visceral surface of median dorsal plate: absent (0); present (1).
 > -  Zhu (1990) suggeted that the ventral pit on the visceral surface of median dorsal plate is a synapomorphy of petalithchyids.
 
-480.  Overlapping relationship between posterior ventrolateral plates: left over right (0); right over left (1).
+467.  Overlapping relationship between posterior ventrolateral plates: left over right (0); right over left (1).
 > - State 1 is present in *Willamaspis* and tianchids, and Zhu (1990) regarded this condition as a synapomorphy of tianchids. However, this character is also present in some arthrodires, such as *Proaethaspis* and *Aethaspis*. 
 
-481.  Number of median dorsal ridge on the median dosral plate: one (0); two (1).
+468.  Number of median dorsal ridge on the median dosral plate: one (0); two (1).
 > - State 1 is present in *Diandongpetalichthys*, *Lunaspis*, and *Tianchia*
 
-482.  Ventral nuchal lamella (Stensio, 1969, fig. 83): absent (0); present (1).
+469.  Ventral nuchal lamella (Stensio, 1969, fig. 83): absent (0); present (1).
 > - This character is present in petalichthyids and *Panjiangosteus*.
 
-483.  Central plate separate preorbital and postorbital plates: absent (0); present (1).
+470.  Central plate separate preorbital and postorbital plates: absent (0); present (1).
 > - State 1 is a synapomorphy of macropetalichthyids.
 
-484.  Preorbital recess: absent (0); present (1).
+471.  Preorbital recess: absent (0); present (1).
 > This character is present in some macropetalichthyids. A similarly termed recess is also present in antiarchs, but differs in being unpaired and located anterior to the orbital fenestra. The recesses in macropetalichthyids and antiarchs are considered to be non-homologous based on their differing morphology and position
 
-485.  Anterior lateral plate bears developed postbranchial lamina: absent (0); present (1).
+472.  Anterior lateral plate bears developed postbranchial lamina: absent (0); present (1).
 > This character is present in *Guangxipetalichthy*.
 
-486.  Transeverse thickening on the visceral surface of median dorsal plate: absent (0); present (1); developed (2).
+473.  Transeverse thickening on the visceral surface of median dorsal plate: absent (0); present (1); developed (2).
 > This character is widely present petalichthyids and antiarchs. Similar thickening is also presen in some actinolepoids, such as *Sigaspis*, *Actinolepis*, and *Erikaspis*. Also present in *Millerosteus*
 
-497.  Central thickening on the visceral surface of nuchal plate: absent (0); present (1).
+474.  Central thickening on the visceral surface of nuchal plate: absent (0); present (1).
 > In quasipetalichthyids, the visceral surface of the nuchal plate bears a prominent central thickening, which possibly corresponds to the occipital fontanel of the endocranium. In *Pauropetalichthys*, some remnants of the endocranial perichondral bone are preserved surrounding the central thickening, providing further support for its correspondence with the occipital fontanel.
 
-498.  Suborbital process of marginal plate: absent (0); present (1).
+475.  Suborbital process of marginal plate: absent (0); present (1).
 > This character is possibly a synapomorphy of ptyctodonts.     
 
-499.  Median gap between preorbital plates: absent (0); present (1).
+476.  Median gap between preorbital plates: absent (0); present (1).
 > In some ptyctodonts, such as *Austroptyctodus*, *Campbellodus*, and *Rhynchodus*, the preorbital plates are separated by a longitudinal midline gap, whereas in other placoderms they are separated by median dermal plates, such as the rostral, pineal, or rostropineal plates.
 
-500. Posterior pit line extending onto nuchal plate through central plate: absent (0); present (1).
+477. Posterior pit line extending onto nuchal plate through central plate: absent (0); present (1).
 > This character is possibly a synapomorphy of ptyctodonts. In ptyctodonts, the posterior pit line extends from the paranuchal plate to the nuchal plate through the central plate. In other placoderms it does not through the central plate. This condition is possibly related to the expansion of the central plate in ptyctodonts, with the central plate separating the paranuchal and nuchal plates.
 
 501.  Ventral process of marginal plate: absent (0); present (1).
